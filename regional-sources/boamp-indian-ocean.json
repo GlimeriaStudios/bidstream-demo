@@ -1,6 +1,45 @@
 {
-  "checkedAt": "2026-11-28T10:54:27.990257+00:00",
+  "checkedAt": "2026-11-29T11:00:08.746854+00:00",
   "notices": [
+    {
+      "id": "boamp-indian-ocean-590345b04ae9ed680a59",
+      "title": "26DGDEA356_Marché de fourniture, livraison et maintenance de mini-composteurs",
+      "country": "Réunion",
+      "buyer": "Communauté d'Agglomération Territoire de la Côte Ouest (974)",
+      "source": "BOAMP Indian Ocean",
+      "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-115118",
+      "published": "2026-11-29",
+      "deadline": "2027-01-12T08:00:00+00:00",
+      "type": "Tender notice",
+      "description": "BOAMP / DILA 26-115118",
+      "language": "fr"
+    },
+    {
+      "id": "boamp-indian-ocean-16420618bb4d1f76e110",
+      "title": "Marché de maîtrise d’œuvre pour la construction de la Maison Départementale de l’Entre-Deux",
+      "country": "Réunion",
+      "buyer": "DEPARTEMENT DE LA REUNION",
+      "source": "BOAMP Indian Ocean",
+      "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-115130",
+      "published": "2026-11-29",
+      "deadline": "2027-01-14T11:00:00+00:00",
+      "type": "Tender notice",
+      "description": "BOAMP / DILA 26-115130",
+      "language": "fr"
+    },
+    {
+      "id": "boamp-indian-ocean-d227be14756388f5454c",
+      "title": "Acquisition de véhicules neufs pour les services de la Région Réunion",
+      "country": "Réunion",
+      "buyer": "La Région Réunion",
+      "source": "BOAMP Indian Ocean",
+      "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-115155",
+      "published": "2026-11-29",
+      "deadline": "2027-01-11T08:00:00+00:00",
+      "type": "Tender notice",
+      "description": "BOAMP / DILA 26-115155",
+      "language": "fr"
+    },
     {
       "id": "boamp-indian-ocean-0e568767f55cd7a2b2c5",
       "title": "TRAVAUX DE MAÇONNERIE POUR LA CREATION DE MURS POUR LA COMMUNE DU TAMPON",
@@ -1520,6 +1559,19 @@
       "deadline": "2028-05-19T09:00:00+00:00",
       "type": "Tender notice",
       "description": "BOAMP / DILA 24-31969",
+      "language": "fr"
+    },
+    {
+      "id": "boamp-indian-ocean-7fe00b21ff7ad63c3620",
+      "title": "Accord Cadre aménagement et équipement de salles de réunion en infrastructures et systèmes de visioconférence professionnels",
+      "country": "Mayotte",
+      "buyer": "Ville de Mamoudzou (976)",
+      "source": "BOAMP Indian Ocean",
+      "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-115219",
+      "published": "2026-11-29",
+      "deadline": "2027-01-13T09:00:00+00:00",
+      "type": "Tender notice",
+      "description": "BOAMP / DILA 26-115219",
       "language": "fr"
     },
     {

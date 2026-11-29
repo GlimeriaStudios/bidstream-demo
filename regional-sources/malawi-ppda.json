@@ -1,6 +1,32 @@
 {
-  "checkedAt": "2026-11-28T10:53:59.108158+00:00",
+  "checkedAt": "2026-11-29T10:59:34.220328+00:00",
   "notices": [
+    {
+      "id": "malawi-ppda-848a501297225a4b6e58",
+      "title": "Reconstruction of Selected Small and Medium Scale Bridges, Culverts, and Road Sections in the Southern Region",
+      "country": "Malawi",
+      "buyer": "Roads Authority",
+      "source": "Malawi PPDA",
+      "url": "https://ppda.mw/storage/documents/opentenders/SPN_Small_and_Medium_Scale_Bridges_20261119.pdf",
+      "published": "2026-11-29",
+      "deadline": "2027-01-14",
+      "type": "Tender notice",
+      "description": "MW-RA- 404712-CW-RFB -CW-RFB",
+      "language": ""
+    },
+    {
+      "id": "malawi-ppda-fdfcb80192cda492b4ed",
+      "title": "SUPPLY AND DELIVERY OF MEDICAL SUPPLIES 95",
+      "country": "Malawi",
+      "buyer": "Mzuzu Central Hospital",
+      "source": "Malawi PPDA",
+      "url": "https://ppda.mw/storage/documents/opentenders/Request%20for%20Quotations%20-%20Medical%20Supplies%2095.pdf",
+      "published": "2026-11-28",
+      "deadline": "2026-12-03",
+      "type": "Tender notice",
+      "description": "031/MZCH/2026-27/95",
+      "language": ""
+    },
     {
       "id": "malawi-ppda-f83b0cb1d68e3caa94e0",
       "title": "Minor civil works-concealment of surface-mounted electrical conducts",

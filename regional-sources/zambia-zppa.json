@@ -1,6 +1,19 @@
 {
-  "checkedAt": "2026-11-28T10:54:13.303012+00:00",
+  "checkedAt": "2026-11-29T10:59:55.008617+00:00",
   "notices": [
+    {
+      "id": "zambia-zppa-303db0f4a0d2a8552840",
+      "title": "TENDER FOR THE SUPPLY, DELIVERY AND INSTALLATION OF BILLBOARDS IN SELECTED PARLIAMENTARY CONSTITUENCY OFFICES AND NINE (9) NATIONAL ASSEMBLY PROVINCIAL OFFICES",
+      "country": "Zambia",
+      "buyer": "",
+      "source": "Zambia ZPPA",
+      "url": "https://eprocure.zppa.org.zm/epps/notices/viewPublishedContractNotice.do?resourceId=33094891&documentId=33095013&noticeType=302&extId=33095010&lang=en&noticeId=33095010&isNational=false",
+      "published": "2026-11-28",
+      "deadline": "",
+      "type": "Tender notice",
+      "description": "",
+      "language": ""
+    },
     {
       "id": "zambia-zppa-5cd80bc1ac695f315781",
       "title": "CONSULTING SERVICE FOR AN INDEPENDENT AUDIT OF MOBILE NETWORK OPERATOR'S BILLING PLATFORMS, A COMPREHENSIVE TECHNICAL AUDIT OF MOBILE NETWORK OPERATOR'S NETWORKS AND DEVELOPMENT OF TARIFF VALIDATION AND MARKET SURVEILLANCE TOOLS FOR THE ICT SECTOR IN ZAMBIA",
