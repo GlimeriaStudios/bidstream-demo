@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-11-28T11:45:02.292Z",
+  "checkedAt": "2026-11-29T11:56:29.025Z",
   "notices": [
     {
       "id": "ke-ppip-314677",
@@ -4898,18 +4898,6 @@
       "description": "TW-NGCDF-2026-2027-036"
     },
     {
-      "id": "ke-ppip-315116",
-      "title": "Proposed Supply and Delivery of 1No. New 51- seater Bus diesel engine for Kiriba Secondary School",
-      "country": "Kenya",
-      "buyer": "NGCDF CHEPALUNGU",
-      "source": "Kenya PPIP",
-      "url": "https://tenders.go.ke/tenders/315116",
-      "published": "2026-11-26 00:00:00",
-      "deadline": "2026-12-10 11:00:00",
-      "type": "Goods",
-      "description": "CHEP/NG-CDF/BUS/01/2026- 2027"
-    },
-    {
       "id": "ke-ppip-314344",
       "title": "MULTINATIONAL: KENYA - SOUTH SUDAN ROAD CORRIDOR LESSERU\u0002KITALE AND MORPUS-LOKICHAR ROAD UPGRADING PROJECT PHASE 1 PROJECT CONSULTANCY SERVICES FOR THE MANAGEMENT OF GENDER  RELATED SOCIAL RISKS – GENDER BASED VIOLENCE (GBV), SEXUAL  EXPLOITATION AND ABUSE (SEA)/SEXUAL HARASSMENT (SH), FEMALE  GENITAL MUTILATION (FGM) AND EARLY AND CHILD MARRIAGES  ASSOCIATED WITH CIVIL WORKS",
       "country": "Kenya",
@@ -4956,6 +4944,18 @@
       "deadline": "2026-12-11 10:00:00",
       "type": "Works",
       "description": "KCO/NG-CDF/TRT/OT/02/2026-2027"
+    },
+    {
+      "id": "ke-ppip-315116",
+      "title": "Proposed Supply and Delivery of 1No. New 51- seater Bus diesel engine for Kiriba Secondary School",
+      "country": "Kenya",
+      "buyer": "NGCDF CHEPALUNGU",
+      "source": "Kenya PPIP",
+      "url": "https://tenders.go.ke/tenders/315116",
+      "published": "2026-11-26 00:00:00",
+      "deadline": "2026-12-11 10:00:00",
+      "type": "Goods",
+      "description": "CHEP/NG-CDF/BUS/01/2026- 2027"
     },
     {
       "id": "ke-ppip-315115",
@@ -5964,6 +5964,18 @@
       "deadline": "2027-02-03 11:00:00",
       "type": "Works",
       "description": "NCC/B&SCA/T/148/2025-2026"
+    },
+    {
+      "id": "ke-ppip-313936",
+      "title": "SUPPLY AND DELIVERY OF KITCHEN EQUIPMENTS",
+      "country": "Kenya",
+      "buyer": "Geothermal Development Company",
+      "source": "Kenya PPIP",
+      "url": "https://tenders.go.ke/tenders/313936",
+      "published": "2026-06-09 00:00:00",
+      "deadline": "2027-06-23 11:30:00",
+      "type": "Goods",
+      "description": "GDC/891/0029/2025-26"
     },
     {
       "id": "ke-ppip-311393",
