@@ -1,7 +1,16 @@
 {
-  "asOf": "2026-11-29",
+  "asOf": "2026-11-30",
   "preview": {
     "All industries": [
+      {
+        "id": "OP00482683",
+        "title": "Procurement and Contract Management Specialist",
+        "buyer": "Ministry of Labor and Skill",
+        "deadline": "2026-12-03",
+        "published": "2026-11-29",
+        "source": "World Bank",
+        "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00482683"
+      },
       {
         "id": "OP00483618",
         "title": "Consultancy service for Feasibility Study & Detail Designs for Small Dam for Water Supply and Sanitation Purpose for El-ogaden, Mubarak, Marsin, Filtu, Dollo-bay & Aware project Woredas",
@@ -37,15 +46,6 @@
         "published": "2026-11-17",
         "source": "World Bank",
         "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00482248"
-      },
-      {
-        "id": "OP00482250",
-        "title": "Procurement of Consultancy Service for Feasibility Study & Detail Designs for 4 gravel access roads in Dassenech, Benatsemay, Kolango-Zuria, and Salamago Woredas; and 3 bridges in Kolango-Zuriya, Maale, and Salamago woredas.",
-        "buyer": "Southern Ethiopia RPCU",
-        "deadline": "2026-12-02",
-        "published": "2026-11-17",
-        "source": "World Bank",
-        "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00482250"
       }
     ],
     "Digital & IT": [],
@@ -144,6 +144,15 @@
       }
     ],
     "Finance & procurement": [
+      {
+        "id": "OP00482683",
+        "title": "Procurement and Contract Management Specialist",
+        "buyer": "Ministry of Labor and Skill",
+        "deadline": "2026-12-03",
+        "published": "2026-11-29",
+        "source": "World Bank",
+        "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00482683"
+      },
       {
         "id": "OP00482248",
         "title": "Procurement of Consultancy Service for Feasibility Study & Detail Designs for Weito Pumped Small Scale Irrigation from surface water source in Kolango-Zuriya Woreda [100 Ha]",
