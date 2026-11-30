@@ -1,6 +1,45 @@
 {
-  "checkedAt": "2026-11-29T10:59:55.008617+00:00",
+  "checkedAt": "2026-11-30T12:20:39.097457+00:00",
   "notices": [
+    {
+      "id": "zambia-zppa-4bb3d05581330bcae0c3",
+      "title": "TENDER FOR THE PROPOSED CONSTRUCTION OF AN ORTHOPEDIC WARD (PHASE-1 CLINIC AND WORKSHOP) AT KITWE TEACHING HOSPITAL IN KITWE-COPPERBELT PROVINCE FUNDED UNDER CHRISTIAN BLIND MISSION (CBM) OF GERMANY.",
+      "country": "Zambia",
+      "buyer": "",
+      "source": "Zambia ZPPA",
+      "url": "https://eprocure.zppa.org.zm/epps/notices/viewPublishedContractNotice.do?resourceId=33167579&documentId=33174646&noticeType=302&extId=33174643&lang=en&noticeId=33174643&isNational=false",
+      "published": "2026-11-30",
+      "deadline": "",
+      "type": "Tender notice",
+      "description": "",
+      "language": ""
+    },
+    {
+      "id": "zambia-zppa-b0629027904a00f7acb5",
+      "title": "TENDER FOR THE SUPPLY, DELIVERY, INSTALLATION AND COMMISSIONING OF ONE (01) GENERATOR SET AT NATIONAL SAVINGS AND CREDIT BANK (NATSAVE)",
+      "country": "Zambia",
+      "buyer": "",
+      "source": "Zambia ZPPA",
+      "url": "https://eprocure.zppa.org.zm/epps/notices/viewPublishedContractNotice.do?resourceId=33146830&documentId=33166206&noticeType=302&extId=33166203&lang=en&noticeId=33166203&isNational=false",
+      "published": "2026-11-30",
+      "deadline": "",
+      "type": "Tender notice",
+      "description": "",
+      "language": ""
+    },
+    {
+      "id": "zambia-zppa-718719b6bfc2c05483fe",
+      "title": "TENDER FOR THE DESIGN, IMPLEMENTATION AND COMMISSIONING OF A CENTRALISED CCTV CONTROL ROOM AT NATSAVE",
+      "country": "Zambia",
+      "buyer": "",
+      "source": "Zambia ZPPA",
+      "url": "https://eprocure.zppa.org.zm/epps/notices/viewPublishedContractNotice.do?resourceId=33144501&documentId=33157660&noticeType=302&extId=33157657&lang=en&noticeId=33157657&isNational=false",
+      "published": "2026-11-30",
+      "deadline": "",
+      "type": "Tender notice",
+      "description": "",
+      "language": ""
+    },
     {
       "id": "zambia-zppa-303db0f4a0d2a8552840",
       "title": "TENDER FOR THE SUPPLY, DELIVERY AND INSTALLATION OF BILLBOARDS IN SELECTED PARLIAMENTARY CONSTITUENCY OFFICES AND NINE (9) NATIONAL ASSEMBLY PROVINCIAL OFFICES",

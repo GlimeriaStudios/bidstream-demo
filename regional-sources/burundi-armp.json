@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-11-28T10:54:01.368566+00:00",
+  "checkedAt": "2026-11-30T12:20:28.280605+00:00",
   "notices": [
     {
       "id": "burundi-armp-7c7b08bd1c9b9c2df219",
@@ -1701,58 +1701,6 @@
       "published": "2026-10-16",
       "deadline": "",
       "type": "Fournitures",
-      "description": "",
-      "language": "fr"
-    },
-    {
-      "id": "burundi-armp-5f0e1cb8c12ada13393d",
-      "title": "Avis d’Appel d’Offres Ouvert National N° DNCMP/30/T/2026-2027 pour les travaux de construction d’une clôture de l’hôpital GIHOFI, Lot 2",
-      "country": "Burundi",
-      "buyer": "",
-      "source": "Burundi ARMP",
-      "url": "https://armp.gov.bi/archives/12240",
-      "published": "2026-10-15",
-      "deadline": "",
-      "type": "Travaux",
-      "description": "",
-      "language": "fr"
-    },
-    {
-      "id": "burundi-armp-2f8c6f34f0ef857bf838",
-      "title": "AVIS D’APPEL D’OFFRES OUVERT NATIONAL Nᵒ DNCMP/235/F/2026-2027 POUR LA FOURNITURE DU MATÉRIEL DE BUREAU",
-      "country": "Burundi",
-      "buyer": "",
-      "source": "Burundi ARMP",
-      "url": "https://armp.gov.bi/archives/12265",
-      "published": "2026-10-15",
-      "deadline": "",
-      "type": "Fournitures",
-      "description": "",
-      "language": "fr"
-    },
-    {
-      "id": "burundi-armp-2d6650cee46e79e06ccd",
-      "title": "AVIS D’APPEL D’OFFRES OUVERT NATIONAL Nº DNCMP/31/T/2026-2027 RELATIF AUX TRAVAUX DE PAVAGE DU PARKING INTERNE DE L’ONPR",
-      "country": "Burundi",
-      "buyer": "",
-      "source": "Burundi ARMP",
-      "url": "https://armp.gov.bi/archives/12271",
-      "published": "2026-10-15",
-      "deadline": "",
-      "type": "Travaux",
-      "description": "",
-      "language": "fr"
-    },
-    {
-      "id": "burundi-armp-2a211a812c39565575f7",
-      "title": "DOSSIER D’APPEL D’OFFRES OUVERT NATIONAL Nᵒ DNCMP/40/S/2026-2027 POUR LE MARCHÉ DE FOURNITURE, INSTALLATION D’UNE PLATEFORME DE MESSAGERIE PROFESSIONNELLE",
-      "country": "Burundi",
-      "buyer": "",
-      "source": "Burundi ARMP",
-      "url": "https://armp.gov.bi/archives/12252",
-      "published": "2026-10-14",
-      "deadline": "",
-      "type": "Services",
       "description": "",
       "language": "fr"
     }

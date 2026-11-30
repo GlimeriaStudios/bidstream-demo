@@ -1,6 +1,58 @@
 {
-  "checkedAt": "2026-11-29T10:59:34.220328+00:00",
+  "checkedAt": "2026-11-30T12:20:22.744722+00:00",
   "notices": [
+    {
+      "id": "malawi-ppda-fde1176532259bfdee55",
+      "title": "PROCUEREMENT OF VARIOUS NON-CONSULTANCY SERVICES",
+      "country": "Malawi",
+      "buyer": "Chiradzulu Teachers Training College",
+      "source": "Malawi PPDA",
+      "url": "https://ppda.mw/storage/documents/opentenders/ADVERT%20FOR%202026%20BIDS.pdf",
+      "published": "2026-11-30",
+      "deadline": "2026-12-30",
+      "type": "Tender notice",
+      "description": "(CZTTC/SS/2026-2027/NCB/001) (CZTTC/LS/2026-2027/NCB/001)(CZTTC/CS/2026-2027/NCB/001)",
+      "language": ""
+    },
+    {
+      "id": "malawi-ppda-20893e845b19f9a053c4",
+      "title": "SUPPLY AND DELIVERY OF LABORATORY REAGENTS 96",
+      "country": "Malawi",
+      "buyer": "Mzuzu Central Hospital",
+      "source": "Malawi PPDA",
+      "url": "https://ppda.mw/storage/documents/opentenders/Request%20for%20Quotations%20-%20LABORATORY%20REAGENTS%2096.pdf",
+      "published": "2026-11-30",
+      "deadline": "2026-12-07",
+      "type": "Tender notice",
+      "description": "031/MZCH/2026-27/96",
+      "language": ""
+    },
+    {
+      "id": "malawi-ppda-de06c6ab3b2f182be606",
+      "title": "PROVISION OF SECURITY SERVICES TO THE NAC",
+      "country": "Malawi",
+      "buyer": "National Aids Commission",
+      "source": "Malawi PPDA",
+      "url": "https://ppda.mw/storage/documents/opentenders/PROVISION%20OF%20SECURITY%20SERVICES%20TO%20NAC.pdf",
+      "published": "2026-11-30",
+      "deadline": "2026-12-04",
+      "type": "Tender notice",
+      "description": "NAC/2627/ADMIN-SEC/RFQ/NCS/F20",
+      "language": ""
+    },
+    {
+      "id": "malawi-ppda-8e87101e48bca688d5e5",
+      "title": "IMBSP BALAKA REQUEST FOR QUOTATIONS",
+      "country": "Malawi",
+      "buyer": "Balaka District Council",
+      "source": "Malawi PPDA",
+      "url": "https://ppda.mw/storage/documents/opentenders/2026-2027%20BALAKA%20DC%20IMBSP%20GOODS%20ADVERT.pdf",
+      "published": "2026-11-30",
+      "deadline": "2026-12-07",
+      "type": "Tender notice",
+      "description": "BLKDC/IMBSP/DEM/2026-2027/0003",
+      "language": ""
+    },
     {
       "id": "malawi-ppda-848a501297225a4b6e58",
       "title": "Reconstruction of Selected Small and Medium Scale Bridges, Culverts, and Road Sections in the Southern Region",
@@ -197,19 +249,6 @@
       "language": ""
     },
     {
-      "id": "malawi-ppda-2f99c0b0ac5a98e498ea",
-      "title": "Fumigation for third quarter",
-      "country": "Malawi",
-      "buyer": "Zomba Mental Hospital",
-      "source": "Malawi PPDA",
-      "url": "https://ppda.mw/storage/documents/opentenders/RFQ%20FOR%20PROVISION%20OF%20FUMIGATION%20SERVICES.pdf",
-      "published": "2026-11-25",
-      "deadline": "2026-11-30",
-      "type": "Tender notice",
-      "description": "ZMH/RFQ/FUMI/26/01",
-      "language": ""
-    },
-    {
       "id": "malawi-ppda-4b5ba78cad164071825e",
       "title": "PROVISION OF PRINT MANAGEMENT SYSTEM",
       "country": "Malawi",
@@ -233,19 +272,6 @@
       "deadline": "2026-12-02",
       "type": "Tender notice",
       "description": "MUST/SC/2685/2026",
-      "language": ""
-    },
-    {
-      "id": "malawi-ppda-20f97071eb9351620649",
-      "title": "PROCUREMENT OF AIRCONDITIONER",
-      "country": "Malawi",
-      "buyer": "Public Procurement and Disposal of Assets Authority",
-      "source": "Malawi PPDA",
-      "url": "https://ppda.mw/storage/documents/opentenders/RFQ%20MOVABLE%20AIRCORN.pdf",
-      "published": "2026-11-25",
-      "deadline": "2026-11-30",
-      "type": "Tender notice",
-      "description": "PPDA/AIRCON/11/2026",
       "language": ""
     },
     {
@@ -288,32 +314,6 @@
       "language": ""
     },
     {
-      "id": "malawi-ppda-47834a297fd9e08d448d",
-      "title": "SUPPLY AND DELIVERY OF SPARES AND CONSUMABLES FOR MINDRAY CHEMISTRY ANALYSER",
-      "country": "Malawi",
-      "buyer": "Mzuzu Central Hospital",
-      "source": "Malawi PPDA",
-      "url": "https://ppda.mw/storage/documents/opentenders/Request%20for%20Quotations%20-%20Spares%20and%20Consumables%20for%20Mindray%20Chemistry%20Analyser.pdf",
-      "published": "2026-11-24",
-      "deadline": "2026-11-30",
-      "type": "Tender notice",
-      "description": "031/MZCH/2026-27/90",
-      "language": ""
-    },
-    {
-      "id": "malawi-ppda-ae96dff8e719688ddc54",
-      "title": "Construction of 600 mm (2 Foot) High Protective Splash Plinth around Police Office",
-      "country": "Malawi",
-      "buyer": "National Cancer Centre",
-      "source": "Malawi PPDA",
-      "url": "https://ppda.mw/storage/documents/opentenders/RFQ%2053%20Construction%20of%20600%20mm%20(2%20Foot)%20High%20Protective%20Splash%20Plinth%20around%20Police%20Office.pdf",
-      "published": "2026-11-24",
-      "deadline": "2026-11-30",
-      "type": "Tender notice",
-      "description": "31/IPDC/NCC/W/26-27/053",
-      "language": ""
-    },
-    {
       "id": "malawi-ppda-c6096a7148b309b13d06",
       "title": "Consultancy Services for Design Review and Construction Supervision of Three Road Toll Plazas in the Southern Region of Malawi",
       "country": "Malawi",
@@ -324,58 +324,6 @@
       "deadline": "2026-12-08",
       "type": "Tender notice",
       "description": "RA/DEV/CON/BT-CZ-BK/2026-27/07",
-      "language": ""
-    },
-    {
-      "id": "malawi-ppda-c17442b00e9515a209aa",
-      "title": "SUPPLY AND DELIVERY OF CHAUFFEUR",
-      "country": "Malawi",
-      "buyer": "Mzuzu Central Hospital",
-      "source": "Malawi PPDA",
-      "url": "https://ppda.mw/storage/documents/opentenders/Request%20for%20Quotations%20-%20Chuffer.pdf",
-      "published": "2026-11-24",
-      "deadline": "2026-11-30",
-      "type": "Tender notice",
-      "description": "031/MZCH/2026-27/91",
-      "language": ""
-    },
-    {
-      "id": "malawi-ppda-c523cc97db9ca4de4997",
-      "title": "PROCUREMENT OF CURTAINS AND CURTAIN RAILS - RFQ",
-      "country": "Malawi",
-      "buyer": "Malawi Prison Service",
-      "source": "Malawi PPDA",
-      "url": "https://ppda.mw/storage/documents/opentenders/RFQ%20CURTAINS.pdf",
-      "published": "2026-11-24",
-      "deadline": "2026-11-30",
-      "type": "Tender notice",
-      "description": "MPS/DEVT/RFQ/26/27/23",
-      "language": ""
-    },
-    {
-      "id": "malawi-ppda-321b57b83343736e9604",
-      "title": "PROCUREMENT OF LAPTOP COMPUTER (RFQ)",
-      "country": "Malawi",
-      "buyer": "Malawi Prison Service",
-      "source": "Malawi PPDA",
-      "url": "https://ppda.mw/storage/documents/opentenders/LAPTOP%20RESEARCH%20(RFQ).pdf",
-      "published": "2026-11-24",
-      "deadline": "2026-11-30",
-      "type": "Tender notice",
-      "description": "MPS/RP/ORT/RFQ/26/27/120",
-      "language": ""
-    },
-    {
-      "id": "malawi-ppda-f6af00c537c74c87f1a0",
-      "title": "SUPPLY AND DELIVERY OF MOTOR BIKES",
-      "country": "Malawi",
-      "buyer": "Salima District Council",
-      "source": "Malawi PPDA",
-      "url": "https://ppda.mw/storage/documents/opentenders/Standard%20Bidding%20Document%20for%20Request%20For%20motor%20BikeQoutation%20for%20Goods_053047%20-%20Copy_030246.pdf",
-      "published": "2026-11-23",
-      "deadline": "2026-11-30",
-      "type": "Tender notice",
-      "description": "SA/IPDC/WORKS/RCDF/2026/27/200",
       "language": ""
     },
     {
@@ -402,19 +350,6 @@
       "deadline": "2026-12-11",
       "type": "Tender notice",
       "description": "NCB 090/IPDC/DPSS/G/2026-27/02",
-      "language": ""
-    },
-    {
-      "id": "malawi-ppda-42c41ffc4df883c4d25c",
-      "title": "SUPPLY OF MEDICINE AND SURGICALS",
-      "country": "Malawi",
-      "buyer": "Mzuzu Central Hospital",
-      "source": "Malawi PPDA",
-      "url": "https://ppda.mw/storage/documents/opentenders/Request%20for%20Quotations-%20Medicine%20&%20Surgicals.pdf",
-      "published": "2026-11-21",
-      "deadline": "2026-11-30",
-      "type": "Tender notice",
-      "description": "031/MzCH/2026-27/88a",
       "language": ""
     },
     {
@@ -493,19 +428,6 @@
       "deadline": "2026-12-07",
       "type": "Tender notice",
       "description": "CRWB/W/KK/SP/2026",
-      "language": ""
-    },
-    {
-      "id": "malawi-ppda-ab398fa0d3e2cdc4548e",
-      "title": "DISPOSAL OF CONFISCATED ABSOLUTE ITEMS",
-      "country": "Malawi",
-      "buyer": "Mining and Minerals Regulatory Authority-MMRA",
-      "source": "Malawi PPDA",
-      "url": "https://ppda.mw/storage/documents/opentenders/ADVERT%20FOR%20PUBLIC%20AUCTION%20CONFISCATED%20EQUIPMENT%20AND%20TOOLS%20BOARD%20OFF.pdf",
-      "published": "2026-11-13",
-      "deadline": "2026-11-30",
-      "type": "Tender notice",
-      "description": "MMRA/BOARD OFF/IPDC/2026-2027/01",
       "language": ""
     },
     {
