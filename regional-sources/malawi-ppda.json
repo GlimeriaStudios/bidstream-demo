@@ -1,6 +1,32 @@
 {
-  "checkedAt": "2026-11-30T12:20:22.744722+00:00",
+  "checkedAt": "2026-12-01T19:55:43.618506+00:00",
   "notices": [
+    {
+      "id": "malawi-ppda-065f7f6067e18e94735f",
+      "title": "PROCUREMENT OF RCDF CONSTITUENCY GOODS",
+      "country": "Malawi",
+      "buyer": "Balaka District Council",
+      "source": "Malawi PPDA",
+      "url": "https://ppda.mw/storage/documents/opentenders/2026-2027%20BALAKA%20DC%20RCDF%20GOODS%20ADVERT.pdf",
+      "published": "2026-12-01",
+      "deadline": "2026-12-07",
+      "type": "Tender notice",
+      "description": "BLKDC/RCDF/ADMIN/G/2026-2027/002",
+      "language": ""
+    },
+    {
+      "id": "malawi-ppda-a96887abd4a22dcc83ab",
+      "title": "Supply and delivery of medical drug and supplies",
+      "country": "Malawi",
+      "buyer": "Kamuzu Central Hospital",
+      "source": "Malawi PPDA",
+      "url": "https://ppda.mw/storage/documents/opentenders/Kamuzu%20Central%20Hospital%20-RFQ-(164).pdf",
+      "published": "2026-12-01",
+      "deadline": "2026-12-04",
+      "type": "Tender notice",
+      "description": "031/KCH/G/2026-2027/160",
+      "language": ""
+    },
     {
       "id": "malawi-ppda-fde1176532259bfdee55",
       "title": "PROCUEREMENT OF VARIOUS NON-CONSULTANCY SERVICES",
@@ -51,6 +77,19 @@
       "deadline": "2026-12-07",
       "type": "Tender notice",
       "description": "BLKDC/IMBSP/DEM/2026-2027/0003",
+      "language": ""
+    },
+    {
+      "id": "malawi-ppda-e4b045ace5a47832dd5a",
+      "title": "SUPPLY AND DELIVERY OF MOTOR VEHICLES AND GRADER",
+      "country": "Malawi",
+      "buyer": "Dowa District Council",
+      "source": "Malawi PPDA",
+      "url": "https://ppda.mw/storage/documents/opentenders/Advert%202%20grader%20dowa.pdf",
+      "published": "2026-11-30",
+      "deadline": "2026-12-18",
+      "type": "Tender notice",
+      "description": "DADC/RCDF/MOTORVEHICLE/2627",
       "language": ""
     },
     {
@@ -129,19 +168,6 @@
       "deadline": "2026-12-02",
       "type": "Tender notice",
       "description": "ZCH/RFQ/MAT-OBS/11/26",
-      "language": ""
-    },
-    {
-      "id": "malawi-ppda-71bf4208b15b32cd5b39",
-      "title": "RFQ: ADDITONAL CONSTRUCTION MATERIALS FOR FEMALE BARRACK",
-      "country": "Malawi",
-      "buyer": "Malawi Prison Service",
-      "source": "Malawi PPDA",
-      "url": "https://ppda.mw/storage/documents/opentenders/FEMALE%20BARRACK%20ADDITIONAL%20MATERIALS%20(1)_124534.pdf",
-      "published": "2026-11-27",
-      "deadline": "2026-12-01",
-      "type": "Tender notice",
-      "description": "CHIL2/PR/Y2/02",
       "language": ""
     },
     {
@@ -272,19 +298,6 @@
       "deadline": "2026-12-02",
       "type": "Tender notice",
       "description": "MUST/SC/2685/2026",
-      "language": ""
-    },
-    {
-      "id": "malawi-ppda-dc09c6a45f44430b7ecc",
-      "title": "STATIONERY FOR IIC, STORES, PRINTING SECTION, LAW ENFORCEMENT UNIT AND TONNER FOR FINANCE DEPARTMENT",
-      "country": "Malawi",
-      "buyer": "Blantyre City Council",
-      "source": "Malawi PPDA",
-      "url": "https://ppda.mw/storage/documents/opentenders/advert%20for%20STATIONERY%20FOR%20IIC,%20STORES,%20PRINTING%20SECTION,%20LAW%20ENFORCEMENT%20UNIT%20AND%20TONNER%20FOR%20FINANCE%20DEPARTMENT.pdf",
-      "published": "2026-11-25",
-      "deadline": "2026-12-01",
-      "type": "Tender notice",
-      "description": "BCC/GOODS/01/11/16",
       "language": ""
     },
     {
