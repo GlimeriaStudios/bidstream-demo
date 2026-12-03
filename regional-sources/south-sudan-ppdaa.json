@@ -1,4 +1,18 @@
 {
-  "checkedAt": "2026-12-01T19:55:59.310370+00:00",
-  "notices": []
+  "checkedAt": "2026-12-03T01:05:15.843004+00:00",
+  "notices": [
+    {
+      "id": "south-sudan-ppdaa-b66665217d88c103547d",
+      "title": "Multinational: South Sudan - Ethiopia - Djibouti: Transport Corridor Project - Phase II",
+      "country": "South Sudan",
+      "buyer": "",
+      "source": "South Sudan PPDAA",
+      "url": "https://tenderportal.ppdaa.gov.ss/bid/491/multinational-south-sudan-ethiopia-djibouti-transport-corridor-project-phase-ii",
+      "published": "",
+      "deadline": "2026-12-23T11:00:00Z",
+      "type": "Tender notice",
+      "description": "",
+      "language": ""
+    }
+  ]
 }

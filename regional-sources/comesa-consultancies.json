@@ -1,6 +1,19 @@
 {
-  "checkedAt": "2026-12-01T19:56:10.667004+00:00",
+  "checkedAt": "2026-12-03T01:05:27.665824+00:00",
   "notices": [
+    {
+      "id": "comesa-consultancies-cefb6eab1f33c215b2aa",
+      "title": "CONSULTANCY: Estimating Investment Needs for the Power Sector in the African Countries",
+      "country": "COMESA region",
+      "buyer": "COMESA Secretariat",
+      "source": "COMESA Consultancies",
+      "url": "https://www.comesa.int/consultancy-estimating-investment-needs-for-the-power-sector-in-the-african-countries/",
+      "published": "2026-12-02",
+      "deadline": "",
+      "type": "Consultancy",
+      "description": "",
+      "language": ""
+    },
     {
       "id": "comesa-consultancies-40e47c84d7680addd819",
       "title": "RFP: Individual Consultant – End-Term Review of the RAERESA Strategic Plan 2017–2026",

@@ -1,6 +1,19 @@
 {
-  "checkedAt": "2026-12-01T19:55:57.160294+00:00",
+  "checkedAt": "2026-12-03T01:05:24.869368+00:00",
   "notices": [
+    {
+      "id": "seychelles-ntb-304113ff2e50f14908d9",
+      "title": "CONSTRUCTION OFUNDERGROUND DRAINAGE SYSTEM AT MONT BUXTON",
+      "country": "Seychelles",
+      "buyer": "",
+      "source": "Seychelles NTB",
+      "url": "https://www.ntb.sc/tenders/construction-ofunderground-drainage-system-at-mont-buxton",
+      "published": "2026-12-01",
+      "deadline": "",
+      "type": "Tender notice",
+      "description": "",
+      "language": ""
+    },
     {
       "id": "seychelles-ntb-3be3a09394670bcb4208",
       "title": "CONSTRUCTION OF A MOTORABLE ACCESS ROAD AT GREENWICH, MT. BUXTON",
@@ -47,6 +60,19 @@
       "buyer": "",
       "source": "Seychelles NTB",
       "url": "https://www.ntb.sc/tenders/procurement-of-one-1-3-tonne-tipper-truck",
+      "published": "2026-11-27",
+      "deadline": "",
+      "type": "Tender notice",
+      "description": "",
+      "language": ""
+    },
+    {
+      "id": "seychelles-ntb-9e621570401b48cbabac",
+      "title": "CONSTRUCTION OF GROUND PLUS THREE BARRACKS AND BOUNDARY WALL AT ILE PERSEVERANCE - PHASE I (GROUND F...",
+      "country": "Seychelles",
+      "buyer": "",
+      "source": "Seychelles NTB",
+      "url": "https://www.ntb.sc/tenders/construction-of-ground-plus-three-barracks-and-boundary-wall-at-ile-perseverance-phase-i-ground-floor-and-external-works",
       "published": "2026-11-27",
       "deadline": "",
       "type": "Tender notice",
@@ -125,32 +151,6 @@
       "buyer": "",
       "source": "Seychelles NTB",
       "url": "https://www.ntb.sc/tenders/procurement-of-portable-ground-operations-radios-and-accessories-for-the-seychelles-international-airport",
-      "published": "2026-11-18",
-      "deadline": "",
-      "type": "Tender notice",
-      "description": "",
-      "language": ""
-    },
-    {
-      "id": "seychelles-ntb-a7edea526f2e4a631c6d",
-      "title": "CONSTRUCTION OF CRECHE ROUND ROOF AT ANSE ROYALE",
-      "country": "Seychelles",
-      "buyer": "",
-      "source": "Seychelles NTB",
-      "url": "https://www.ntb.sc/tenders/construction-of-creche-round-roof-at-anse-royale",
-      "published": "2026-11-18",
-      "deadline": "",
-      "type": "Tender notice",
-      "description": "",
-      "language": ""
-    },
-    {
-      "id": "seychelles-ntb-fb30dd6d1ef39ca915ed",
-      "title": "CONSTRUCTION OF 16 AFFORDABLE HOUSING UNITS AT MARIE JEANNE, BAIE STE ANNE, PRASLIN",
-      "country": "Seychelles",
-      "buyer": "",
-      "source": "Seychelles NTB",
-      "url": "https://www.ntb.sc/tenders/construction-of-16-affordable-housing-units-at-marie-jeanne-baie-ste-anne-praslin",
       "published": "2026-11-18",
       "deadline": "",
       "type": "Tender notice",

@@ -1,6 +1,45 @@
 {
-  "checkedAt": "2026-12-01T19:56:20.990357+00:00",
+  "checkedAt": "2026-12-03T01:05:32.577635+00:00",
   "notices": [
+    {
+      "id": "boamp-indian-ocean-5d993f96121b94392e88",
+      "title": "FOURNITURES ET PRESTATIONS DE SERVICES POUR L'ORGANISATION DE MIEL VERT 2027 - 2EME PROCEDURE",
+      "country": "Réunion",
+      "buyer": "COMMUNE DU TAMPON",
+      "source": "BOAMP Indian Ocean",
+      "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-116238",
+      "published": "2026-12-02",
+      "deadline": "2026-12-10T08:00:00+00:00",
+      "type": "Tender notice",
+      "description": "BOAMP / DILA 26-116238",
+      "language": "fr"
+    },
+    {
+      "id": "boamp-indian-ocean-ab2b07eb93fb737aeee7",
+      "title": "Nettoyage courant et désinfection des locaux, des sanitaires, du mobilier, des équipements et des vitrages au sein du Collège de Dembéni",
+      "country": "Réunion, Mayotte",
+      "buyer": "Collège de Dembéni",
+      "source": "BOAMP Indian Ocean",
+      "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-116253",
+      "published": "2026-12-02",
+      "deadline": "2027-01-04T11:00:00+00:00",
+      "type": "Tender notice",
+      "description": "BOAMP / DILA 26-116253",
+      "language": "fr"
+    },
+    {
+      "id": "boamp-indian-ocean-2ab4b0727c200fb3d7bd",
+      "title": "Accord-cadre d'acquisition de consommables d'impression pour les besoins de la CIVIS",
+      "country": "Réunion",
+      "buyer": "CIVIS",
+      "source": "BOAMP Indian Ocean",
+      "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-116543",
+      "published": "2026-12-02",
+      "deadline": "2027-01-12T12:00:00+00:00",
+      "type": "Tender notice",
+      "description": "BOAMP / DILA 26-116543",
+      "language": "fr"
+    },
     {
       "id": "boamp-indian-ocean-5a201f8a4dcd1a835243",
       "title": "Réalisation de vidéos timelapse dans le cadre de la construction du lycée des métiers du tourisme et de l'hôtellerie",
@@ -1367,19 +1406,6 @@
       "language": "fr"
     },
     {
-      "id": "boamp-indian-ocean-fb1bee438a752de00568",
-      "title": "Fourniture, installation et maintenance d'équipements de traitement thermique des biodéchets ainsi que la collecte et le traitement du séchât dans lycées publics de la Réunion - 03 lots",
-      "country": "Réunion",
-      "buyer": "Région Réunion",
-      "source": "BOAMP Indian Ocean",
-      "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-103418",
-      "published": "2026-10-25",
-      "deadline": "2026-12-02T08:00:00+00:00",
-      "type": "Tender notice",
-      "description": "BOAMP / DILA 26-103418",
-      "language": "fr"
-    },
-    {
       "id": "boamp-indian-ocean-953896de45d6836982ee",
       "title": "Revitalisation du littoral touristique de Langevin - Création d'une aire de loisirs aqualudiques (marché n° 26PA008)",
       "country": "Réunion",
@@ -1481,19 +1507,6 @@
       "deadline": "2026-12-18T09:00:00+00:00",
       "type": "Tender notice",
       "description": "BOAMP / DILA 26-114819",
-      "language": "fr"
-    },
-    {
-      "id": "boamp-indian-ocean-d3dc26591cb3d8a22eba",
-      "title": "MAITRE D’ŒUVRE PARTIELLE DES TRAVAUX DE RESTAURATION DU BATIMENT « LA CASERNE » DU MUSEE DE MAYOTTE",
-      "country": "Mayotte",
-      "buyer": "Département-Région de Mayotte",
-      "source": "BOAMP Indian Ocean",
-      "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-114835",
-      "published": "2026-11-27",
-      "deadline": "2026-12-02T09:00:00+00:00",
-      "type": "Tender notice",
-      "description": "BOAMP / DILA 26-114835",
       "language": "fr"
     },
     {
