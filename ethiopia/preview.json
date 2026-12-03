@@ -1,7 +1,16 @@
 {
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-03",
   "preview": {
     "All industries": [
+      {
+        "id": "OP00485013",
+        "title": "Consultancy Services for Construction Supervision of Belewa–Serkema–Bura-Cheme Gravel Access Road (14.129 km) in Biyoawalle Woreda (Lot 1) and Adigafelema–Hulahulul Gravel Access Road (6.007 km) in Aseliso Woreda (Lot 2)",
+        "buyer": "Diredawa RPCU",
+        "deadline": "2026-12-21",
+        "published": "2026-12-01",
+        "source": "World Bank",
+        "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00485013"
+      },
       {
         "id": "OP00482683",
         "title": "Procurement and Contract Management Specialist",
@@ -37,19 +46,19 @@
         "published": "2026-11-18",
         "source": "World Bank",
         "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00482262"
-      },
-      {
-        "id": "OP00482248",
-        "title": "Procurement of Consultancy Service for Feasibility Study & Detail Designs for Weito Pumped Small Scale Irrigation from surface water source in Kolango-Zuriya Woreda [100 Ha]",
-        "buyer": "Southern Ethiopia RPCU",
-        "deadline": "2026-12-02",
-        "published": "2026-11-17",
-        "source": "World Bank",
-        "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00482248"
       }
     ],
     "Digital & IT": [],
     "Transport & infrastructure": [
+      {
+        "id": "OP00485013",
+        "title": "Consultancy Services for Construction Supervision of Belewa–Serkema–Bura-Cheme Gravel Access Road (14.129 km) in Biyoawalle Woreda (Lot 1) and Adigafelema–Hulahulul Gravel Access Road (6.007 km) in Aseliso Woreda (Lot 2)",
+        "buyer": "Diredawa RPCU",
+        "deadline": "2026-12-21",
+        "published": "2026-12-01",
+        "source": "World Bank",
+        "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00485013"
+      },
       {
         "id": "OP00482871",
         "title": "Consultancy Services for Study and Detailed Design for Rial Malow gravel access road (15KM) in Lare Woreda, Gier - Pior gravel access road (27KM) in Makuey Woreda, Matar town - Pibor gravel access road (25KM) in Wantuwo & Jikow Woreda, Akula - Wankay grav",
@@ -58,24 +67,6 @@
         "published": "2026-11-20",
         "source": "World Bank",
         "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00482871"
-      },
-      {
-        "id": "OP00482250",
-        "title": "Procurement of Consultancy Service for Feasibility Study & Detail Designs for 4 gravel access roads in Dassenech, Benatsemay, Kolango-Zuria, and Salamago Woredas; and 3 bridges in Kolango-Zuriya, Maale, and Salamago woredas.",
-        "buyer": "Southern Ethiopia RPCU",
-        "deadline": "2026-12-02",
-        "published": "2026-11-17",
-        "source": "World Bank",
-        "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00482250"
-      },
-      {
-        "id": "OP00481445",
-        "title": "Procurement for the Consultancy services of FS & DD of Rural Access Road Lot I Key kokab -Kelt 30Km & Duku Tulgit- Haro 20Km Lot II Nada-Shallo 50Km & Shasha- Aduba 35Km & Lot III Turga River Medium span bridge 16m & Kibish River Large span bridge 70m",
-        "buyer": "South Western Ethiopia RPCU",
-        "deadline": "2026-12-01",
-        "published": "2026-11-13",
-        "source": "World Bank",
-        "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00481445"
       },
       {
         "id": "OP00481449",
@@ -116,15 +107,6 @@
         "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00482262"
       },
       {
-        "id": "OP00482248",
-        "title": "Procurement of Consultancy Service for Feasibility Study & Detail Designs for Weito Pumped Small Scale Irrigation from surface water source in Kolango-Zuriya Woreda [100 Ha]",
-        "buyer": "Southern Ethiopia RPCU",
-        "deadline": "2026-12-02",
-        "published": "2026-11-17",
-        "source": "World Bank",
-        "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00482248"
-      },
-      {
         "id": "OP00481449",
         "title": "Consultancy Service for Construction Supervision for Construction of Goma water supply & sanitation subproject from borehole Water",
         "buyer": "South Western Ethiopia RPCU",
@@ -141,6 +123,15 @@
         "published": "2026-11-13",
         "source": "World Bank",
         "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00481408"
+      },
+      {
+        "id": "OP00481417",
+        "title": "Consultancy service for Feasibility Study & Detail Designs for Nine (9) Groundwater Investigation for Borehole Drilling of Bilcilbur,Dagahmadow,Goljano,Shabeley, Danot(two sites),Kohle, Mula & Daror project woredas",
+        "buyer": "Somali Regional Project Coordination Unit",
+        "deadline": "2026-12-04",
+        "published": "2026-11-13",
+        "source": "World Bank",
+        "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00481417"
       }
     ],
     "Finance & procurement": [
@@ -152,33 +143,6 @@
         "published": "2026-11-29",
         "source": "World Bank",
         "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00482683"
-      },
-      {
-        "id": "OP00482248",
-        "title": "Procurement of Consultancy Service for Feasibility Study & Detail Designs for Weito Pumped Small Scale Irrigation from surface water source in Kolango-Zuriya Woreda [100 Ha]",
-        "buyer": "Southern Ethiopia RPCU",
-        "deadline": "2026-12-02",
-        "published": "2026-11-17",
-        "source": "World Bank",
-        "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00482248"
-      },
-      {
-        "id": "OP00482250",
-        "title": "Procurement of Consultancy Service for Feasibility Study & Detail Designs for 4 gravel access roads in Dassenech, Benatsemay, Kolango-Zuria, and Salamago Woredas; and 3 bridges in Kolango-Zuriya, Maale, and Salamago woredas.",
-        "buyer": "Southern Ethiopia RPCU",
-        "deadline": "2026-12-02",
-        "published": "2026-11-17",
-        "source": "World Bank",
-        "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00482250"
-      },
-      {
-        "id": "OP00481445",
-        "title": "Procurement for the Consultancy services of FS & DD of Rural Access Road Lot I Key kokab -Kelt 30Km & Duku Tulgit- Haro 20Km Lot II Nada-Shallo 50Km & Shasha- Aduba 35Km & Lot III Turga River Medium span bridge 16m & Kibish River Large span bridge 70m",
-        "buyer": "South Western Ethiopia RPCU",
-        "deadline": "2026-12-01",
-        "published": "2026-11-13",
-        "source": "World Bank",
-        "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00481445"
       }
     ],
     "Skills & employment": []
