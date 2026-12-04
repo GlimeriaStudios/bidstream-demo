@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-03T01:05:03.000123+00:00",
+  "checkedAt": "2026-12-04T03:35:29.226978+00:00",
   "notices": [
     {
       "id": "malawi-ppda-9ba51cf9b20caf6bfb5d",
@@ -12,6 +12,84 @@
       "deadline": "2026-12-22",
       "type": "Tender notice",
       "description": "MJDC/IPDC/2627/04/RCDF",
+      "language": ""
+    },
+    {
+      "id": "malawi-ppda-49d9bb015b70f2b5f634",
+      "title": "PROCUREMENT OF DESK TOP COMPUTER SETS",
+      "country": "Malawi",
+      "buyer": "Nkhotakota District Council",
+      "source": "Malawi PPDA",
+      "url": "https://ppda.mw/storage/documents/opentenders/DESK%20TOP%20COMPUTER.pdf",
+      "published": "2026-12-03",
+      "deadline": "2026-12-10",
+      "type": "Tender notice",
+      "description": "KKDC/RCDF/DESKTOPCOMPUTERSET/RCDF/GOODS/26-27",
+      "language": ""
+    },
+    {
+      "id": "malawi-ppda-590396b73494f86141cc",
+      "title": "Construction of Toll Plaza Stations in Chiradzulu, Balaka and Blantyre District",
+      "country": "Malawi",
+      "buyer": "Roads Authority",
+      "source": "Malawi PPDA",
+      "url": "https://ppda.mw/storage/documents/opentenders/Advert%20Specific%20Procurement%20Notice3Toll%20Plazas_02%2012%2026.pdf",
+      "published": "2026-12-03",
+      "deadline": "2027-01-06",
+      "type": "Tender notice",
+      "description": "RA/DE/2026-27/TOLL/CZ/08, RA/DEV/2026-27/ TOLL/BT /07, RA/DEV/2026-27/TOLL/BLK/ 09",
+      "language": ""
+    },
+    {
+      "id": "malawi-ppda-e8201ee313226e02e0c2",
+      "title": "RFQ-ANIMAL FEED(MADEYA)",
+      "country": "Malawi",
+      "buyer": "Malawi Prison Service",
+      "source": "Malawi PPDA",
+      "url": "https://ppda.mw/storage/documents/opentenders/ANIMAL%20FEEDS%20(MADEYA)%202026.pdf",
+      "published": "2026-12-03",
+      "deadline": "2026-12-08",
+      "type": "Tender notice",
+      "description": "RFQ-PRIS-FM-2026-2027-48",
+      "language": ""
+    },
+    {
+      "id": "malawi-ppda-d326295c2dd4e6ffb31f",
+      "title": "RFQ-EMPTY SACKS",
+      "country": "Malawi",
+      "buyer": "Malawi Prison Service",
+      "source": "Malawi PPDA",
+      "url": "https://ppda.mw/storage/documents/opentenders/EMPTY%20SACKS.pdf",
+      "published": "2026-12-03",
+      "deadline": "2026-12-08",
+      "type": "Tender notice",
+      "description": "RFQ-PRIS-FM/2026-2027-46",
+      "language": ""
+    },
+    {
+      "id": "malawi-ppda-cd814f76f8547f4313de",
+      "title": "RFQ-BUILDING MATERIALS",
+      "country": "Malawi",
+      "buyer": "Malawi Prison Service",
+      "source": "Malawi PPDA",
+      "url": "https://ppda.mw/storage/documents/opentenders/KASAMA%20BUILDING%20MATERIALS.pdf",
+      "published": "2026-12-03",
+      "deadline": "2026-12-08",
+      "type": "Tender notice",
+      "description": "RFQ-PRIS-FM-2026-2027-47",
+      "language": ""
+    },
+    {
+      "id": "malawi-ppda-4cbab2ace81cd67bd525",
+      "title": "Rehabilitation of Drainage Canals and Reinforcement of Crossbars",
+      "country": "Malawi",
+      "buyer": "Zomba Central Hospital",
+      "source": "Malawi PPDA",
+      "url": "https://ppda.mw/storage/documents/opentenders/RFQ%20FOR%20REHABILITATION%20%20OF%20DRAINAGES%20CANALS%20AND%20REINFORCEMENT%20OF%20CROSSBARS,%202026.pdf",
+      "published": "2026-12-03",
+      "deadline": "2026-12-14",
+      "type": "Tender notice",
+      "description": "ZCH/RFQ/DRAIN-CANALS/12/26",
       "language": ""
     },
     {
@@ -535,19 +613,6 @@
       "language": ""
     },
     {
-      "id": "malawi-ppda-de06c6ab3b2f182be606",
-      "title": "PROVISION OF SECURITY SERVICES TO THE NAC",
-      "country": "Malawi",
-      "buyer": "National Aids Commission",
-      "source": "Malawi PPDA",
-      "url": "https://ppda.mw/storage/documents/opentenders/PROVISION%20OF%20SECURITY%20SERVICES%20TO%20NAC.pdf",
-      "published": "2026-11-30",
-      "deadline": "2026-12-04",
-      "type": "Tender notice",
-      "description": "NAC/2627/ADMIN-SEC/RFQ/NCS/F20",
-      "language": ""
-    },
-    {
       "id": "malawi-ppda-8e87101e48bca688d5e5",
       "title": "IMBSP BALAKA REQUEST FOR QUOTATIONS",
       "country": "Malawi",
@@ -587,16 +652,16 @@
       "language": ""
     },
     {
-      "id": "malawi-ppda-f83b0cb1d68e3caa94e0",
-      "title": "Minor civil works-concealment of surface-mounted electrical conducts",
+      "id": "malawi-ppda-6c44da48bf49432a5ec5",
+      "title": "PROCUREMENT OF FLEET - GRADER, AMBULANCES & MOTOR CYCLES",
       "country": "Malawi",
-      "buyer": "National Cancer Centre",
+      "buyer": "Nkhotakota District Council",
       "source": "Malawi PPDA",
-      "url": "https://ppda.mw/storage/documents/opentenders/RFQ%2052%20REPAIR%20AND%20REINSTATEMENT%20OF%20FLOOR%20AND%20WALL%20TILES.pdf",
+      "url": "https://ppda.mw/storage/documents/opentenders/Procurement%20of%20Fleet%20-%20Grader,%20Ambulances%20&%20Motor%20Cycle.pdf",
       "published": "2026-11-27",
-      "deadline": "2026-12-04",
+      "deadline": "2027-01-07",
       "type": "Tender notice",
-      "description": "31/IPDC/NCC/W/26-27/052",
+      "description": "KKDC/IPDC/FLEET-RCDF/2026/26/002",
       "language": ""
     },
     {
@@ -610,19 +675,6 @@
       "deadline": "2027-01-04",
       "type": "Tender notice",
       "description": "MPC/POST/BANK/2026/11",
-      "language": ""
-    },
-    {
-      "id": "malawi-ppda-0809207ed848e0e4ad06",
-      "title": "PROCUREMENT OF MOTORCYCLES UNDER RCDF",
-      "country": "Malawi",
-      "buyer": "Phalombe District Council",
-      "source": "Malawi PPDA",
-      "url": "https://ppda.mw/storage/documents/opentenders/ADVERT%20OF%20PROCUREMENT%20OF%20MOTORCYCLES.pdf",
-      "published": "2026-11-26",
-      "deadline": "2026-12-04",
-      "type": "Tender notice",
-      "description": "PEDC/Planning/RCDF/G/2026-27/22",
       "language": ""
     },
     {
