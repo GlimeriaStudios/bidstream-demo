@@ -1,7 +1,16 @@
 {
-  "asOf": "2026-12-03",
+  "asOf": "2026-12-04",
   "preview": {
     "All industries": [
+      {
+        "id": "OP00485087",
+        "title": "Consultancy Services for Environmental and Social Compliance Audit of the Lowlands Livelihood Resilience Project Phase II",
+        "buyer": "Ministry of irrigation and Lowland Development",
+        "deadline": "2026-12-18",
+        "published": "2026-12-02",
+        "source": "World Bank",
+        "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00485087"
+      },
       {
         "id": "OP00485013",
         "title": "Consultancy Services for Construction Supervision of Belewa–Serkema–Bura-Cheme Gravel Access Road (14.129 km) in Biyoawalle Woreda (Lot 1) and Adigafelema–Hulahulul Gravel Access Road (6.007 km) in Aseliso Woreda (Lot 2)",
@@ -10,15 +19,6 @@
         "published": "2026-12-01",
         "source": "World Bank",
         "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00485013"
-      },
-      {
-        "id": "OP00482683",
-        "title": "Procurement and Contract Management Specialist",
-        "buyer": "Ministry of Labor and Skill",
-        "deadline": "2026-12-03",
-        "published": "2026-11-29",
-        "source": "World Bank",
-        "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00482683"
       },
       {
         "id": "OP00483618",
@@ -69,15 +69,6 @@
         "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00482871"
       },
       {
-        "id": "OP00481449",
-        "title": "Consultancy Service for Construction Supervision for Construction of Goma water supply & sanitation subproject from borehole Water",
-        "buyer": "South Western Ethiopia RPCU",
-        "deadline": "2026-12-03",
-        "published": "2026-11-13",
-        "source": "World Bank",
-        "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00481449"
-      },
-      {
         "id": "OP00481406",
         "title": "\"Consultancy service for Feasibility Study & Detail Designs for Medium Span Bridges and Gravel Access Road in Aware, Kubi, Hadagalo & Hamaro and Guredamole, Mubarak, El-Ogaden, Hararey, Dambal & Shilabo Projects Woredas \"",
         "buyer": "Somali Regional Project Coordination Unit",
@@ -88,6 +79,15 @@
       }
     ],
     "Agriculture & environment": [
+      {
+        "id": "OP00485087",
+        "title": "Consultancy Services for Environmental and Social Compliance Audit of the Lowlands Livelihood Resilience Project Phase II",
+        "buyer": "Ministry of irrigation and Lowland Development",
+        "deadline": "2026-12-18",
+        "published": "2026-12-02",
+        "source": "World Bank",
+        "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00485087"
+      },
       {
         "id": "OP00483618",
         "title": "Consultancy service for Feasibility Study & Detail Designs for Small Dam for Water Supply and Sanitation Purpose for El-ogaden, Mubarak, Marsin, Filtu, Dollo-bay & Aware project Woredas",
@@ -105,15 +105,6 @@
         "published": "2026-11-18",
         "source": "World Bank",
         "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00482262"
-      },
-      {
-        "id": "OP00481449",
-        "title": "Consultancy Service for Construction Supervision for Construction of Goma water supply & sanitation subproject from borehole Water",
-        "buyer": "South Western Ethiopia RPCU",
-        "deadline": "2026-12-03",
-        "published": "2026-11-13",
-        "source": "World Bank",
-        "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00481449"
       },
       {
         "id": "OP00481408",
@@ -136,15 +127,25 @@
     ],
     "Finance & procurement": [
       {
-        "id": "OP00482683",
-        "title": "Procurement and Contract Management Specialist",
-        "buyer": "Ministry of Labor and Skill",
-        "deadline": "2026-12-03",
-        "published": "2026-11-29",
+        "id": "OP00485087",
+        "title": "Consultancy Services for Environmental and Social Compliance Audit of the Lowlands Livelihood Resilience Project Phase II",
+        "buyer": "Ministry of irrigation and Lowland Development",
+        "deadline": "2026-12-18",
+        "published": "2026-12-02",
         "source": "World Bank",
-        "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00482683"
+        "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00485087"
       }
     ],
-    "Skills & employment": []
+    "Skills & employment": [
+      {
+        "id": "OP00485087",
+        "title": "Consultancy Services for Environmental and Social Compliance Audit of the Lowlands Livelihood Resilience Project Phase II",
+        "buyer": "Ministry of irrigation and Lowland Development",
+        "deadline": "2026-12-18",
+        "published": "2026-12-02",
+        "source": "World Bank",
+        "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00485087"
+      }
+    ]
   }
 }
