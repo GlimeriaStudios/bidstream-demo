@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-04T03:35:55.308391+00:00",
+  "checkedAt": "2026-12-05T11:11:57.725964+00:00",
   "notices": [
     {
       "id": "seychelles-ntb-8f7f6bdfd6c8818fae84",
@@ -8,6 +8,19 @@
       "buyer": "",
       "source": "Seychelles NTB",
       "url": "https://www.ntb.sc/tenders/demolition-works-at-the-agriculture-department-offices-at-union-vale",
+      "published": "2026-12-02",
+      "deadline": "",
+      "type": "Tender notice",
+      "description": "",
+      "language": ""
+    },
+    {
+      "id": "seychelles-ntb-227763888712f4da9df2",
+      "title": "CONSTRUCTION OF SEWAGE TREATMENT PLANT AT THE PIG GENETIC CENTRE AT GRAND ANSE, MAHE",
+      "country": "Seychelles",
+      "buyer": "",
+      "source": "Seychelles NTB",
+      "url": "https://www.ntb.sc/tenders/construction-of-sewage-treatment-plant-at-the-pig-genetic-centre-at-grand-anse-mahe",
       "published": "2026-12-02",
       "deadline": "",
       "type": "Tender notice",
@@ -138,19 +151,6 @@
       "buyer": "",
       "source": "Seychelles NTB",
       "url": "https://www.ntb.sc/tenders/construction-of-a-one-stop-crisis-intervention-center-at-ile-perseverance",
-      "published": "2026-11-23",
-      "deadline": "",
-      "type": "Tender notice",
-      "description": "",
-      "language": ""
-    },
-    {
-      "id": "seychelles-ntb-4e38671a31e0b59ecbd6",
-      "title": "CONSTRUCTION OF DECK, TOILET AND RETAINING WALL AT THE MAYOR’S GARDEN, VICTORIA",
-      "country": "Seychelles",
-      "buyer": "",
-      "source": "Seychelles NTB",
-      "url": "https://www.ntb.sc/tenders/construction-of-deck-toilet-and-retaining-wall-at-the-mayors-garden-victoria",
       "published": "2026-11-23",
       "deadline": "",
       "type": "Tender notice",

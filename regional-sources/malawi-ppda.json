@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-04T03:35:29.226978+00:00",
+  "checkedAt": "2026-12-05T11:11:44.429844+00:00",
   "notices": [
     {
       "id": "malawi-ppda-9ba51cf9b20caf6bfb5d",
@@ -571,6 +571,19 @@
       "deadline": "2026-12-07",
       "type": "Tender notice",
       "description": "MPS/DEVT/RFQ/26/27/28",
+      "language": ""
+    },
+    {
+      "id": "malawi-ppda-fde28742971011abca9e",
+      "title": "INVITATION FOR BIDS - NKHOTAKOTA DISTRICT COUNCIL",
+      "country": "Malawi",
+      "buyer": "Nkhotakota District Council",
+      "source": "Malawi PPDA",
+      "url": "https://ppda.mw/storage/documents/opentenders/ADVERT%20-%20RENOVATION%20OF%20OFFICES.pdf",
+      "published": "2026-12-02",
+      "deadline": "2026-12-11",
+      "type": "Tender notice",
+      "description": "KKDC/IPDC/IMBPS/2627/002",
       "language": ""
     },
     {

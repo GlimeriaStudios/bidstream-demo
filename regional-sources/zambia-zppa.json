@@ -1,6 +1,32 @@
 {
-  "checkedAt": "2026-12-04T03:35:48.242281+00:00",
+  "checkedAt": "2026-12-05T11:12:06.193265+00:00",
   "notices": [
+    {
+      "id": "zambia-zppa-eb341f9307a8c4135820",
+      "title": "TENDER FOR THE SUPPLY AND DELIVERY OF CONTROLLED DRUGS FOR MONZE MISSION HOSPITAL",
+      "country": "Zambia",
+      "buyer": "",
+      "source": "Zambia ZPPA",
+      "url": "https://eprocure.zppa.org.zm/epps/notices/viewPublishedContractNotice.do?resourceId=33257474&documentId=33414836&noticeType=302&extId=33414833&lang=en&noticeId=33414833&isNational=false",
+      "published": "2026-12-05",
+      "deadline": "",
+      "type": "Tender notice",
+      "description": "",
+      "language": ""
+    },
+    {
+      "id": "zambia-zppa-0a5ef398fe3a3ab58f46",
+      "title": "Tender for the supply, delivery and Installation of HPE ProLiant Dl380 Gen12 Servers for the ZRA E-Learning Platform.",
+      "country": "Zambia",
+      "buyer": "",
+      "source": "Zambia ZPPA",
+      "url": "https://eprocure.zppa.org.zm/epps/notices/viewPublishedContractNotice.do?resourceId=33403298&documentId=33405937&noticeType=302&extId=33405934&lang=en&noticeId=33405934&isNational=false",
+      "published": "2026-12-04",
+      "deadline": "",
+      "type": "Tender notice",
+      "description": "",
+      "language": ""
+    },
     {
       "id": "zambia-zppa-f4524da5091b46a8a98a",
       "title": "TENDER FOR THE CONSTRUCTION OF 16KM WATER SUPPLY PIPELINE FROM LIBALA WATER WORKS TO LS-MFEZ, COMPLETE WITH ENHANCED AUTOMATION WORKS AT THE LIBALA WATER WORKS, A 2000M3 RE-ENFORCED GROUND CONCRETE RESERVOIR, A BOOSTER STATION AND ELEVATED BRAITHWAITE STORAGE OF 400M3 CAPACITY",
@@ -35,19 +61,6 @@
       "source": "Zambia ZPPA",
       "url": "https://eprocure.zppa.org.zm/epps/notices/viewPublishedContractNotice.do?resourceId=33347082&documentId=33357128&noticeType=302&extId=33357125&lang=en&noticeId=33357125&isNational=false",
       "published": "2026-12-03",
-      "deadline": "",
-      "type": "Tender notice",
-      "description": "",
-      "language": ""
-    },
-    {
-      "id": "zambia-zppa-7bd89502c48ba7dd078b",
-      "title": "Tender for the proposed rehabilitation of two (2) ZRA staff houses in Kazungula, Southern Province of Zambia",
-      "country": "Zambia",
-      "buyer": "",
-      "source": "Zambia ZPPA",
-      "url": "https://eprocure.zppa.org.zm/epps/notices/viewPublishedContractNotice.do?resourceId=33280303&documentId=33293135&noticeType=302&extId=33293132&lang=en&noticeId=33293132&isNational=false",
-      "published": "2026-12-02",
       "deadline": "",
       "type": "Tender notice",
       "description": "",
