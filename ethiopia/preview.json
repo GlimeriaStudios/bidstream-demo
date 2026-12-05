@@ -1,7 +1,25 @@
 {
-  "asOf": "2026-12-04",
+  "asOf": "2026-12-05",
   "preview": {
     "All industries": [
+      {
+        "id": "OP00485614",
+        "title": "Consultancy Services for Design and Study of Irrigation and Multipurpose Water Schemes in Dawe Sarar, Qumbi, A/Rede, Midhaga Tola, Arero, G/Dola, Dhas, Rayitu and G/Oda Woredas",
+        "buyer": "Oromia Regional Project Coordination Unit (RPCU)",
+        "deadline": "2026-12-15",
+        "published": "2026-12-04",
+        "source": "World Bank",
+        "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00485614"
+      },
+      {
+        "id": "OP00485415",
+        "title": "Consultancy service for Feasibility Study & Detail Designs for Solar Powered Small-Scale Pumping Irrigation Scheme in Dolo bay,Dekasuftu,Mubarak, Jarti, Hadagalo,Elele and Adadle project Woredas",
+        "buyer": "Somali Regional Project Coordination Unit",
+        "deadline": "2026-12-24",
+        "published": "2026-12-03",
+        "source": "World Bank",
+        "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00485415"
+      },
       {
         "id": "OP00485087",
         "title": "Consultancy Services for Environmental and Social Compliance Audit of the Lowlands Livelihood Resilience Project Phase II",
@@ -28,24 +46,6 @@
         "published": "2026-11-25",
         "source": "World Bank",
         "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00483618"
-      },
-      {
-        "id": "OP00482871",
-        "title": "Consultancy Services for Study and Detailed Design for Rial Malow gravel access road (15KM) in Lare Woreda, Gier - Pior gravel access road (27KM) in Makuey Woreda, Matar town - Pibor gravel access road (25KM) in Wantuwo & Jikow Woreda, Akula - Wankay grav",
-        "buyer": "Gambeala RPCU",
-        "deadline": "2026-12-04",
-        "published": "2026-11-20",
-        "source": "World Bank",
-        "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00482871"
-      },
-      {
-        "id": "OP00482262",
-        "title": "Feasibility Study & Detail Designs of 8( Eight) irrigation project in ( Yalo ,Bidu , Elidaar ,Telalak , Amibara,Awra ,Hadeleela and Gereni woredas)",
-        "buyer": "Afar Region RPCU",
-        "deadline": "2026-12-08",
-        "published": "2026-11-18",
-        "source": "World Bank",
-        "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00482262"
       }
     ],
     "Digital & IT": [],
@@ -58,27 +58,27 @@
         "published": "2026-12-01",
         "source": "World Bank",
         "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00485013"
-      },
-      {
-        "id": "OP00482871",
-        "title": "Consultancy Services for Study and Detailed Design for Rial Malow gravel access road (15KM) in Lare Woreda, Gier - Pior gravel access road (27KM) in Makuey Woreda, Matar town - Pibor gravel access road (25KM) in Wantuwo & Jikow Woreda, Akula - Wankay grav",
-        "buyer": "Gambeala RPCU",
-        "deadline": "2026-12-04",
-        "published": "2026-11-20",
-        "source": "World Bank",
-        "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00482871"
-      },
-      {
-        "id": "OP00481406",
-        "title": "\"Consultancy service for Feasibility Study & Detail Designs for Medium Span Bridges and Gravel Access Road in Aware, Kubi, Hadagalo & Hamaro and Guredamole, Mubarak, El-Ogaden, Hararey, Dambal & Shilabo Projects Woredas \"",
-        "buyer": "Somali Regional Project Coordination Unit",
-        "deadline": "2026-12-04",
-        "published": "2026-11-13",
-        "source": "World Bank",
-        "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00481406"
       }
     ],
     "Agriculture & environment": [
+      {
+        "id": "OP00485614",
+        "title": "Consultancy Services for Design and Study of Irrigation and Multipurpose Water Schemes in Dawe Sarar, Qumbi, A/Rede, Midhaga Tola, Arero, G/Dola, Dhas, Rayitu and G/Oda Woredas",
+        "buyer": "Oromia Regional Project Coordination Unit (RPCU)",
+        "deadline": "2026-12-15",
+        "published": "2026-12-04",
+        "source": "World Bank",
+        "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00485614"
+      },
+      {
+        "id": "OP00485415",
+        "title": "Consultancy service for Feasibility Study & Detail Designs for Solar Powered Small-Scale Pumping Irrigation Scheme in Dolo bay,Dekasuftu,Mubarak, Jarti, Hadagalo,Elele and Adadle project Woredas",
+        "buyer": "Somali Regional Project Coordination Unit",
+        "deadline": "2026-12-24",
+        "published": "2026-12-03",
+        "source": "World Bank",
+        "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00485415"
+      },
       {
         "id": "OP00485087",
         "title": "Consultancy Services for Environmental and Social Compliance Audit of the Lowlands Livelihood Resilience Project Phase II",
@@ -105,24 +105,6 @@
         "published": "2026-11-18",
         "source": "World Bank",
         "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00482262"
-      },
-      {
-        "id": "OP00481408",
-        "title": "Consultancy service for Feasibility Study & Detail Designs for Nine (9) Groundwater Investigation for Borehole Drilling of Harwo,Dambal(two sites),Hadagalo, Shilabo (two sites),Lagahida, Mayumuluko & Dunyar project woredas",
-        "buyer": "Somali Regional Project Coordination Unit",
-        "deadline": "2026-12-04",
-        "published": "2026-11-13",
-        "source": "World Bank",
-        "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00481408"
-      },
-      {
-        "id": "OP00481417",
-        "title": "Consultancy service for Feasibility Study & Detail Designs for Nine (9) Groundwater Investigation for Borehole Drilling of Bilcilbur,Dagahmadow,Goljano,Shabeley, Danot(two sites),Kohle, Mula & Daror project woredas",
-        "buyer": "Somali Regional Project Coordination Unit",
-        "deadline": "2026-12-04",
-        "published": "2026-11-13",
-        "source": "World Bank",
-        "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00481417"
       }
     ],
     "Finance & procurement": [
