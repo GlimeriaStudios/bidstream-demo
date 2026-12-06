@@ -1,7 +1,25 @@
 {
-  "asOf": "2026-12-05",
+  "asOf": "2026-12-06",
   "preview": {
     "All industries": [
+      {
+        "id": "OP00485810",
+        "title": "Consultancy Service for Construction Supervision for Construction of Jamu-Kudum-Darja-Shasha gravel road [31 Km] in Meanit Shasha , Tum-Haro gravel road [17 Km] and Tum medium span bridge (20m span) in Maji & Gara medium span bridge (16m) in Goba",
+        "buyer": "South Western Ethiopia RPCU",
+        "deadline": "2026-12-23",
+        "published": "2026-12-05",
+        "source": "World Bank",
+        "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00485810"
+      },
+      {
+        "id": "OP00485803",
+        "title": "Consultancy Service to Conduct Mid Term Evaluation Survey (MTR) for LLRP-II",
+        "buyer": "Ministry of irrigation and Lowland Development",
+        "deadline": "2026-12-24",
+        "published": "2026-12-05",
+        "source": "World Bank",
+        "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00485803"
+      },
       {
         "id": "OP00485614",
         "title": "Consultancy Services for Design and Study of Irrigation and Multipurpose Water Schemes in Dawe Sarar, Qumbi, A/Rede, Midhaga Tola, Arero, G/Dola, Dhas, Rayitu and G/Oda Woredas",
@@ -28,28 +46,19 @@
         "published": "2026-12-02",
         "source": "World Bank",
         "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00485087"
-      },
-      {
-        "id": "OP00485013",
-        "title": "Consultancy Services for Construction Supervision of Belewa–Serkema–Bura-Cheme Gravel Access Road (14.129 km) in Biyoawalle Woreda (Lot 1) and Adigafelema–Hulahulul Gravel Access Road (6.007 km) in Aseliso Woreda (Lot 2)",
-        "buyer": "Diredawa RPCU",
-        "deadline": "2026-12-21",
-        "published": "2026-12-01",
-        "source": "World Bank",
-        "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00485013"
-      },
-      {
-        "id": "OP00483618",
-        "title": "Consultancy service for Feasibility Study & Detail Designs for Small Dam for Water Supply and Sanitation Purpose for El-ogaden, Mubarak, Marsin, Filtu, Dollo-bay & Aware project Woredas",
-        "buyer": "Somali Regional Project Coordination Unit",
-        "deadline": "2026-12-16",
-        "published": "2026-11-25",
-        "source": "World Bank",
-        "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00483618"
       }
     ],
     "Digital & IT": [],
     "Transport & infrastructure": [
+      {
+        "id": "OP00485810",
+        "title": "Consultancy Service for Construction Supervision for Construction of Jamu-Kudum-Darja-Shasha gravel road [31 Km] in Meanit Shasha , Tum-Haro gravel road [17 Km] and Tum medium span bridge (20m span) in Maji & Gara medium span bridge (16m) in Goba",
+        "buyer": "South Western Ethiopia RPCU",
+        "deadline": "2026-12-23",
+        "published": "2026-12-05",
+        "source": "World Bank",
+        "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00485810"
+      },
       {
         "id": "OP00485013",
         "title": "Consultancy Services for Construction Supervision of Belewa–Serkema–Bura-Cheme Gravel Access Road (14.129 km) in Biyoawalle Woreda (Lot 1) and Adigafelema–Hulahulul Gravel Access Road (6.007 km) in Aseliso Woreda (Lot 2)",
