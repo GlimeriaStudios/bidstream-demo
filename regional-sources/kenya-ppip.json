@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-05T11:57:38.692Z",
+  "checkedAt": "2026-12-06T11:54:40.705Z",
   "notices": [
     {
       "id": "ke-ppip-315494",
@@ -2570,18 +2570,6 @@
       "description": "SDHE/809/0035/2026-27"
     },
     {
-      "id": "ke-ppip-312952",
-      "title": "THREE-YEAR FRAMEWORK CONTRACT FOR SUPPLY OF COPPER AND ALUMINIUM WINDING WIRE",
-      "country": "Kenya",
-      "buyer": "Kenya Power & Lighting Company",
-      "source": "Kenya PPIP",
-      "url": "https://tenders.go.ke/tenders/312952",
-      "published": "2026-11-13 00:00:00",
-      "deadline": "2026-12-10 10:00:00",
-      "type": "Goods",
-      "description": "KP1/9A.3/OT/13/FC/26-27"
-    },
-    {
       "id": "ke-ppip-311540",
       "title": "THREE- YEAR FRAMEWORK CONTRACT FOR SUPPLY OF CABLES AND CONDUCTORS",
       "country": "Kenya",
@@ -3974,6 +3962,18 @@
       "description": "KCG/CC/OT/FLLoCA/2706957/2026/2027"
     },
     {
+      "id": "ke-ppip-316168",
+      "title": "PROCUREMENT OF A SERVICE PROVIDER TO UNDERTAKE NON-CONSULTANCY SERVICE FOR FIVE COUNTY COMMUNITY RANGERS TRAINING ON SANKE HANDLING AND HUMAN -SNAKE CONFLICT MANAGEMENT",
+      "country": "Kenya",
+      "buyer": "Kitui County Government",
+      "source": "Kenya PPIP",
+      "url": "https://tenders.go.ke/tenders/316168",
+      "published": "2026-12-04 00:00:00",
+      "deadline": "2026-12-11 12:00:00",
+      "type": "Non Consultancy Services",
+      "description": "CGOKTI/ODG/TOURISM/001/2707621/2026-2027"
+    },
+    {
       "id": "ke-ppip-316137",
       "title": "PROPOSED CONSTRUCTION OF 8 NO. CLASSROOM BLOCK (2 STOREY) AT KASAVAYI PRIMARY SCHOOL IN IKOLOMANI CONSTITUENCY, KAKAMEGA COUNTY",
       "country": "Kenya",
@@ -5186,6 +5186,18 @@
       "description": "EMD/NGCDF/DOM/01/2026- 2027"
     },
     {
+      "id": "ke-ppip-312949",
+      "title": "THREE-YEAR FRAMEWORK CONTRACT FOR SUPPLY OF LOW VOLTAGE FITTINGS",
+      "country": "Kenya",
+      "buyer": "Kenya Power & Lighting Company",
+      "source": "Kenya PPIP",
+      "url": "https://tenders.go.ke/tenders/312949",
+      "published": "2026-11-11 00:00:00",
+      "deadline": "2026-12-17 10:00:00",
+      "type": "Goods",
+      "description": "KP1/9A.3/OT/11/FC/26-27"
+    },
+    {
       "id": "ke-ppip-315920",
       "title": "PROPOSED KIAWARA HEALTH CENTRE",
       "country": "Kenya",
@@ -5328,6 +5340,18 @@
       "deadline": "2026-12-18 10:00:00",
       "type": "Non Consultancy Services",
       "description": "CGM/PRO/DOHS/T/010/2026– 2027"
+    },
+    {
+      "id": "ke-ppip-312952",
+      "title": "THREE-YEAR FRAMEWORK CONTRACT FOR SUPPLY OF COPPER AND ALUMINIUM WINDING WIRE",
+      "country": "Kenya",
+      "buyer": "Kenya Power & Lighting Company",
+      "source": "Kenya PPIP",
+      "url": "https://tenders.go.ke/tenders/312952",
+      "published": "2026-11-13 00:00:00",
+      "deadline": "2026-12-18 10:00:00",
+      "type": "Goods",
+      "description": "KP1/9A.3/OT/13/FC/26-27"
     },
     {
       "id": "ke-ppip-316139",
@@ -5616,6 +5640,18 @@
       "deadline": "2026-12-29 11:00:00",
       "type": "Goods",
       "description": "2057964"
+    },
+    {
+      "id": "ke-ppip-316169",
+      "title": "PROPOSED CONSTRUCTION OF FIVE DOOR TOILET BLOCK",
+      "country": "Kenya",
+      "buyer": "NG CDF LAIKIPIA WEST",
+      "source": "Kenya PPIP",
+      "url": "https://tenders.go.ke/tenders/316169",
+      "published": "2026-11-16 00:00:00",
+      "deadline": "2026-12-30 10:00:00",
+      "type": "Works",
+      "description": "MACHUNGURU PRY/01/T/2026-2027"
     },
     {
       "id": "ke-ppip-315074",
