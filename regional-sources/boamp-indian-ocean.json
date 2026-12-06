@@ -1,6 +1,45 @@
 {
-  "checkedAt": "2026-12-05T11:12:18.887269+00:00",
+  "checkedAt": "2026-12-06T10:55:26.900748+00:00",
   "notices": [
+    {
+      "id": "boamp-indian-ocean-cfba38772b4bc5cf3f6f",
+      "title": "Acquisition des denrées alimentaires pour les besoins du CCAS",
+      "country": "Réunion",
+      "buyer": "Centre Communal d'Action Sociale de Saint-Paul",
+      "source": "BOAMP Indian Ocean",
+      "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-117476",
+      "published": "2026-12-06",
+      "deadline": "2027-02-02T08:00:00+00:00",
+      "type": "Tender notice",
+      "description": "BOAMP / DILA 26-117476",
+      "language": "fr"
+    },
+    {
+      "id": "boamp-indian-ocean-e9e6d35720b6d026de5b",
+      "title": "PRESTATIONS DE FORMATION LINGUISTIQUE, CIVIQUE ET POSITIONNEMENT LINGUISITIQUE ASSOCIES AU CONTRAT D’INTEGRATION REPUBLICAINE A LA REUNION",
+      "country": "Réunion",
+      "buyer": "OFFICE FRANCAIS DE L'IMMIGRATION ET DE L'INTEGRATION",
+      "source": "BOAMP Indian Ocean",
+      "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-117246",
+      "published": "2026-12-05",
+      "deadline": "2026-12-23T11:00:00+00:00",
+      "type": "Tender notice",
+      "description": "BOAMP / DILA 26-117246",
+      "language": "fr"
+    },
+    {
+      "id": "boamp-indian-ocean-85d0860a5c572a2cf23b",
+      "title": "Maintenance climatisation CBC",
+      "country": "Réunion, Mayotte",
+      "buyer": "CCI DE REGION DES ILES DE GUADELOUPE",
+      "source": "BOAMP Indian Ocean",
+      "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-117453",
+      "published": "2026-12-05",
+      "deadline": "2026-12-18T22:00:00+00:00",
+      "type": "Tender notice",
+      "description": "BOAMP / DILA 26-117453",
+      "language": "fr"
+    },
     {
       "id": "boamp-indian-ocean-4b528876779046f53875",
       "title": "Fourniture et/ou pose et/ou dépose de mobilier d'accroche Vélo",

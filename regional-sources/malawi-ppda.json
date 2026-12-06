@@ -1,6 +1,19 @@
 {
-  "checkedAt": "2026-12-05T11:11:44.429844+00:00",
+  "checkedAt": "2026-12-06T10:54:42.293057+00:00",
   "notices": [
+    {
+      "id": "malawi-ppda-0f95c31a0465caab4ae3",
+      "title": "Supply and Delivery of Motor Vehicle tyres..",
+      "country": "Malawi",
+      "buyer": "Malawi Energy Regulatory Authority (MERA)",
+      "source": "Malawi PPDA",
+      "url": "https://ppda.mw/storage/documents/opentenders/Supply%20and%20delivery%20of%20Motor%20vehicle%20tyres-%2059SC%2011.pdf",
+      "published": "2026-12-05",
+      "deadline": "2026-12-09",
+      "type": "Tender notice",
+      "description": "MERA/ADM/MV- /TYR//12/26",
+      "language": ""
+    },
     {
       "id": "malawi-ppda-9ba51cf9b20caf6bfb5d",
       "title": "Supply and Delivery of Motor vehicle and Motor Cycles",
@@ -90,6 +103,19 @@
       "deadline": "2026-12-14",
       "type": "Tender notice",
       "description": "ZCH/RFQ/DRAIN-CANALS/12/26",
+      "language": ""
+    },
+    {
+      "id": "malawi-ppda-88521676290f539dec0f",
+      "title": "PROVISION OF EXTERNAL AUDIT SERVICES",
+      "country": "Malawi",
+      "buyer": "Central Region Water Board",
+      "source": "Malawi PPDA",
+      "url": "https://ppda.mw/storage/documents/opentenders/EXTERN%20AUDIT%20PPDA.pdf",
+      "published": "2026-12-03",
+      "deadline": "2026-12-17",
+      "type": "Tender notice",
+      "description": "CRWB/C/EAS/2027",
       "language": ""
     },
     {

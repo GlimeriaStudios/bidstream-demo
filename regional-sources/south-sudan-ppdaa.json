@@ -1,6 +1,19 @@
 {
-  "checkedAt": "2026-12-05T11:11:58.957744+00:00",
+  "checkedAt": "2026-12-06T10:54:55.843456+00:00",
   "notices": [
+    {
+      "id": "south-sudan-ppdaa-ce41b54f3bedc30bf2e6",
+      "title": "Supply Delivery and installation of Private Branch Exchange- PBX system",
+      "country": "South Sudan",
+      "buyer": "",
+      "source": "South Sudan PPDAA",
+      "url": "https://tenderportal.ppdaa.gov.ss/bid/492/supply-delivery-and-installation-private-branch-exchange-pbx-system",
+      "published": "",
+      "deadline": "2026-12-17T23:00:00Z",
+      "type": "Tender notice",
+      "description": "",
+      "language": ""
+    },
     {
       "id": "south-sudan-ppdaa-b66665217d88c103547d",
       "title": "Multinational: South Sudan - Ethiopia - Djibouti: Transport Corridor Project - Phase II",
