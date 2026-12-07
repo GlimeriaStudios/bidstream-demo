@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-05T11:12:06.193265+00:00",
+  "checkedAt": "2026-12-07T12:08:09.196875+00:00",
   "notices": [
     {
       "id": "zambia-zppa-eb341f9307a8c4135820",
@@ -47,19 +47,6 @@
       "buyer": "",
       "source": "Zambia ZPPA",
       "url": "https://eprocure.zppa.org.zm/epps/notices/viewPublishedContractNotice.do?resourceId=33326585&documentId=33359437&noticeType=302&extId=33359434&lang=en&noticeId=33359434&isNational=false",
-      "published": "2026-12-03",
-      "deadline": "",
-      "type": "Tender notice",
-      "description": "",
-      "language": ""
-    },
-    {
-      "id": "zambia-zppa-0d432694c4187e849fa9",
-      "title": "Tender for Supply of a 60) Seater Bus Vehicle for Mbala Nursing School in Mbala District of Northern Province",
-      "country": "Zambia",
-      "buyer": "",
-      "source": "Zambia ZPPA",
-      "url": "https://eprocure.zppa.org.zm/epps/notices/viewPublishedContractNotice.do?resourceId=33347082&documentId=33357128&noticeType=302&extId=33357125&lang=en&noticeId=33357125&isNational=false",
       "published": "2026-12-03",
       "deadline": "",
       "type": "Tender notice",

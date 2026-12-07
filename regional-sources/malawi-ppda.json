@@ -1,6 +1,45 @@
 {
-  "checkedAt": "2026-12-06T10:54:42.293057+00:00",
+  "checkedAt": "2026-12-07T12:07:47.180059+00:00",
   "notices": [
+    {
+      "id": "malawi-ppda-1cff1cf9e090cc22ccbe",
+      "title": "procurement of office materials",
+      "country": "Malawi",
+      "buyer": "Central East Education Division-CEED",
+      "source": "Malawi PPDA",
+      "url": "https://ppda.mw/storage/documents/opentenders/RFQ%20FOR%20PROCUREMENT%20OF%20OFFICE%20MATERIALS.pdf",
+      "published": "2026-12-07",
+      "deadline": "2026-12-11",
+      "type": "Tender notice",
+      "description": "CEED/RFQ/MGT/10/26/003",
+      "language": ""
+    },
+    {
+      "id": "malawi-ppda-9441fe9fbe73d3d67811",
+      "title": "SUPPLY AND DELIVERY OF DRUGS/SURGICALS FOR SALIMA DISTRICT HOSPITAL",
+      "country": "Malawi",
+      "buyer": "Salima District Council",
+      "source": "Malawi PPDA",
+      "url": "https://ppda.mw/storage/documents/opentenders/RFQ%20FOR%20DRUGS%20%20DECEMBER%20ORT.pdf",
+      "published": "2026-12-06",
+      "deadline": "2026-12-10",
+      "type": "Tender notice",
+      "description": "SDH/HEALTH/DRUGS/SURGICALS/ORT/IPDC/2026/27/206",
+      "language": ""
+    },
+    {
+      "id": "malawi-ppda-94dc3ccd3b5f5a393bbf",
+      "title": "SUPPLY AND DELIVERY OF SURGICALS FOR SALIMA DISTRICT HOSPITAL-PAYING WARD",
+      "country": "Malawi",
+      "buyer": "Salima District Council",
+      "source": "Malawi PPDA",
+      "url": "https://ppda.mw/storage/documents/opentenders/RFQ%20FOR%20SURGICALS-%20%20PAYING%20WARD.pdf",
+      "published": "2026-12-06",
+      "deadline": "2026-12-10",
+      "type": "Tender notice",
+      "description": "SDH/HEALTH/SURGICALS/PAYING/IPDC/2026/27/207",
+      "language": ""
+    },
     {
       "id": "malawi-ppda-0f95c31a0465caab4ae3",
       "title": "Supply and Delivery of Motor Vehicle tyres..",
@@ -509,97 +548,6 @@
       "language": ""
     },
     {
-      "id": "malawi-ppda-92323327c7211ab07105",
-      "title": "RFQ: CARPENTRY MATERIALS FOR NSANJE PRISON (OFFICE BLOCK)",
-      "country": "Malawi",
-      "buyer": "Malawi Prison Service",
-      "source": "Malawi PPDA",
-      "url": "https://ppda.mw/storage/documents/opentenders/CARPENTRY%20%20MATERIALS%20FOR%20NSANJE%20PRISON%20(OFFICE%20BLOCK)_051240.pdf",
-      "published": "2026-12-02",
-      "deadline": "2026-12-07",
-      "type": "Tender notice",
-      "description": "MPS/DVT/RFQ/26/27/25",
-      "language": ""
-    },
-    {
-      "id": "malawi-ppda-6b092dbc7f99a5883ba5",
-      "title": "RFQ: PAINTING MATERIALS FOR NSANJE PRISON (OFFICE BLOCK)",
-      "country": "Malawi",
-      "buyer": "Malawi Prison Service",
-      "source": "Malawi PPDA",
-      "url": "https://ppda.mw/storage/documents/opentenders/PAINTING%20%20MATERIALS%20FOR%20NSANJE%20PRISON%20(OFFICE%20BLOCK)_051714.pdf",
-      "published": "2026-12-02",
-      "deadline": "2026-12-07",
-      "type": "Tender notice",
-      "description": "MPS/DVT/RFQ/26/27/26",
-      "language": ""
-    },
-    {
-      "id": "malawi-ppda-cf3b0312980a79bd6458",
-      "title": "RFQ : : BUILDING MATERIALS FOR NSANJE PRISON (OFFICE BLOCK)",
-      "country": "Malawi",
-      "buyer": "Malawi Prison Service",
-      "source": "Malawi PPDA",
-      "url": "https://ppda.mw/storage/documents/opentenders/BUILDING%20%20MATERIALS%20FOR%20NSANJE%20PRISON%20(OFFICE%20BLOCK)_052001.pdf",
-      "published": "2026-12-02",
-      "deadline": "2026-12-07",
-      "type": "Tender notice",
-      "description": "MPS/DEVT/RFQ/26/27/24",
-      "language": ""
-    },
-    {
-      "id": "malawi-ppda-f627c313f10b3bc9ad0c",
-      "title": "RFQ: PLUMBING MATERIALS FOR LILONGWE PRISON",
-      "country": "Malawi",
-      "buyer": "Malawi Prison Service",
-      "source": "Malawi PPDA",
-      "url": "https://ppda.mw/storage/documents/opentenders/PLUMBING%20MATERIALS%20FOR%20LILONGWE%20PRISON%20(INDUSTRIAL%20WORKSHOP%20)_061258.pdf",
-      "published": "2026-12-02",
-      "deadline": "2026-12-07",
-      "type": "Tender notice",
-      "description": "MPS/DEVT/RFQ/26/27/29",
-      "language": ""
-    },
-    {
-      "id": "malawi-ppda-18f9e221564f3c82c280",
-      "title": "RFQ : PAINTING MATERIALS FOR LILONGWE PRISON WORKSHOP",
-      "country": "Malawi",
-      "buyer": "Malawi Prison Service",
-      "source": "Malawi PPDA",
-      "url": "https://ppda.mw/storage/documents/opentenders/PAINTING%20FOR%20MAULA%20WORK%20SHOP_062030.pdf",
-      "published": "2026-12-02",
-      "deadline": "2026-12-07",
-      "type": "Tender notice",
-      "description": "MPS/DEVT/RFQ/26/27/23B",
-      "language": ""
-    },
-    {
-      "id": "malawi-ppda-5ffb768b1f48c6f19401",
-      "title": "RFQ : ELECTRICAL MATERIALS FOR LILONGWE PRISON WORKSHOP",
-      "country": "Malawi",
-      "buyer": "Malawi Prison Service",
-      "source": "Malawi PPDA",
-      "url": "https://ppda.mw/storage/documents/opentenders/ELECTRICAL%20%20MATERIALS%20FOR%20LILONGWE%20PRISON%20(INDUSTRIAL%20WORKSHOP%20)_053553.pdf",
-      "published": "2026-12-02",
-      "deadline": "2026-12-07",
-      "type": "Tender notice",
-      "description": "MPS/DEVT/RFQ/26/27/27",
-      "language": ""
-    },
-    {
-      "id": "malawi-ppda-bf46c04e65e807eaf7e4",
-      "title": "RFQ : BUILDING MATERIALS FOR LILONGWE PRISON WORKSHOP",
-      "country": "Malawi",
-      "buyer": "Malawi Prison Service",
-      "source": "Malawi PPDA",
-      "url": "https://ppda.mw/storage/documents/opentenders/BUILDING%20%20MATERIALS%20FOR%20LILONGWE%20PRISON%20(INDUSTRIAL%20WORKSHOP%20)_054925.pdf",
-      "published": "2026-12-02",
-      "deadline": "2026-12-07",
-      "type": "Tender notice",
-      "description": "MPS/DEVT/RFQ/26/27/28",
-      "language": ""
-    },
-    {
       "id": "malawi-ppda-fde28742971011abca9e",
       "title": "INVITATION FOR BIDS - NKHOTAKOTA DISTRICT COUNCIL",
       "country": "Malawi",
@@ -613,19 +561,6 @@
       "language": ""
     },
     {
-      "id": "malawi-ppda-065f7f6067e18e94735f",
-      "title": "PROCUREMENT OF RCDF CONSTITUENCY GOODS",
-      "country": "Malawi",
-      "buyer": "Balaka District Council",
-      "source": "Malawi PPDA",
-      "url": "https://ppda.mw/storage/documents/opentenders/2026-2027%20BALAKA%20DC%20RCDF%20GOODS%20ADVERT.pdf",
-      "published": "2026-12-01",
-      "deadline": "2026-12-07",
-      "type": "Tender notice",
-      "description": "BLKDC/RCDF/ADMIN/G/2026-2027/002",
-      "language": ""
-    },
-    {
       "id": "malawi-ppda-fde1176532259bfdee55",
       "title": "PROCUEREMENT OF VARIOUS NON-CONSULTANCY SERVICES",
       "country": "Malawi",
@@ -636,32 +571,6 @@
       "deadline": "2026-12-30",
       "type": "Tender notice",
       "description": "(CZTTC/SS/2026-2027/NCB/001) (CZTTC/LS/2026-2027/NCB/001)(CZTTC/CS/2026-2027/NCB/001)",
-      "language": ""
-    },
-    {
-      "id": "malawi-ppda-20893e845b19f9a053c4",
-      "title": "SUPPLY AND DELIVERY OF LABORATORY REAGENTS 96",
-      "country": "Malawi",
-      "buyer": "Mzuzu Central Hospital",
-      "source": "Malawi PPDA",
-      "url": "https://ppda.mw/storage/documents/opentenders/Request%20for%20Quotations%20-%20LABORATORY%20REAGENTS%2096.pdf",
-      "published": "2026-11-30",
-      "deadline": "2026-12-07",
-      "type": "Tender notice",
-      "description": "031/MZCH/2026-27/96",
-      "language": ""
-    },
-    {
-      "id": "malawi-ppda-8e87101e48bca688d5e5",
-      "title": "IMBSP BALAKA REQUEST FOR QUOTATIONS",
-      "country": "Malawi",
-      "buyer": "Balaka District Council",
-      "source": "Malawi PPDA",
-      "url": "https://ppda.mw/storage/documents/opentenders/2026-2027%20BALAKA%20DC%20IMBSP%20GOODS%20ADVERT.pdf",
-      "published": "2026-11-30",
-      "deadline": "2026-12-07",
-      "type": "Tender notice",
-      "description": "BLKDC/IMBSP/DEM/2026-2027/0003",
       "language": ""
     },
     {
@@ -818,45 +727,6 @@
       "deadline": "2026-12-09",
       "type": "Tender notice",
       "description": "MHMC/CDF/G/2026-2027/001",
-      "language": ""
-    },
-    {
-      "id": "malawi-ppda-49c1758eb9e8dcdb8bb3",
-      "title": "PROCUREMENT OF MOTORVEHICLES",
-      "country": "Malawi",
-      "buyer": "Mwanza District Council",
-      "source": "Malawi PPDA",
-      "url": "https://ppda.mw/storage/documents/opentenders/Standard%20Bidding%20Document%20for%20Plant,%20Vehicle%20and%20Equipment-Corrected.pdf",
-      "published": "2026-11-16",
-      "deadline": "2026-12-07",
-      "type": "Tender notice",
-      "description": "MNDC/IPDC/G/26/27/0156/0149",
-      "language": ""
-    },
-    {
-      "id": "malawi-ppda-7f069a56a9a9ab01ae67",
-      "title": "Supply and Installation of Solar System for Nkhotakota Water Supply Treatment Plant",
-      "country": "Malawi",
-      "buyer": "Central Region Water Board",
-      "source": "Malawi PPDA",
-      "url": "https://ppda.mw/storage/documents/opentenders/ADVERT%20CRWB-CHITENJE%20PLANT%20%20SOLAR.pdf",
-      "published": "2026-11-16",
-      "deadline": "2026-12-07",
-      "type": "Tender notice",
-      "description": "CRWB/W/KK/SP/2026",
-      "language": ""
-    },
-    {
-      "id": "malawi-ppda-0047d3e4eabb02ec2295",
-      "title": "Procurement of Motor Vehicles and 3- Ton Forklift",
-      "country": "Malawi",
-      "buyer": "Ministry of Transport and Public Works",
-      "source": "Malawi PPDA",
-      "url": "https://ppda.mw/storage/documents/opentenders/ADVERT%20FOR%20DOUBLE%20CAB%20AND%20FORKLIFT_092851.pdf",
-      "published": "2026-11-05",
-      "deadline": "2026-12-07",
-      "type": "Tender notice",
-      "description": "MTPW/IPDC/2026-27/MR94-MARINE",
       "language": ""
     }
   ]

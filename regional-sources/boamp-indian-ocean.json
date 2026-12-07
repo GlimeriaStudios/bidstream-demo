@@ -1,6 +1,19 @@
 {
-  "checkedAt": "2026-12-06T10:55:26.900748+00:00",
+  "checkedAt": "2026-12-07T12:08:21.952820+00:00",
   "notices": [
+    {
+      "id": "boamp-indian-ocean-e7860c77bbbe3c7c3302",
+      "title": "Fabrication et installation de la nouvelle signalétique trilingue (français, créole et anglais) de la Cité du Volcan",
+      "country": "Réunion",
+      "buyer": "Région Réunion",
+      "source": "BOAMP Indian Ocean",
+      "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-117939",
+      "published": "2026-12-07",
+      "deadline": "2027-01-13T12:00:00+00:00",
+      "type": "Tender notice",
+      "description": "BOAMP / DILA 26-117939",
+      "language": "fr"
+    },
     {
       "id": "boamp-indian-ocean-cfba38772b4bc5cf3f6f",
       "title": "Acquisition des denrées alimentaires pour les besoins du CCAS",
@@ -12,6 +25,32 @@
       "deadline": "2027-02-02T08:00:00+00:00",
       "type": "Tender notice",
       "description": "BOAMP / DILA 26-117476",
+      "language": "fr"
+    },
+    {
+      "id": "boamp-indian-ocean-d34c25d4cc029c67f557",
+      "title": "Fourniture de solutions et équipements informatiques pour le compte des adhérents de CADI",
+      "country": "Réunion",
+      "buyer": "Centrale d'Achats Durables et Innovants",
+      "source": "BOAMP Indian Ocean",
+      "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-117660",
+      "published": "2026-12-06",
+      "deadline": "2026-12-18T11:00:00+00:00",
+      "type": "Tender notice",
+      "description": "BOAMP / DILA 26-117660",
+      "language": "fr"
+    },
+    {
+      "id": "boamp-indian-ocean-e21c6e233da8bef73ee9",
+      "title": "PRESTATIONS LOGISTIQUES PHARMACEUTIQUES ET NON PHARMACEUTIQUES POUR DES PRODUITS ET MATERIELS DE SANTE DANS LE CADRE DES PLANS DE REPONSE AUX MENACES SANITAIRES A LA REUNION",
+      "country": "Réunion",
+      "buyer": "Santé publique France",
+      "source": "BOAMP Indian Ocean",
+      "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-117793",
+      "published": "2026-12-06",
+      "deadline": "2027-01-20T11:00:00+00:00",
+      "type": "Tender notice",
+      "description": "BOAMP / DILA 26-117793",
       "language": "fr"
     },
     {
@@ -1276,19 +1315,6 @@
       "language": "fr"
     },
     {
-      "id": "boamp-indian-ocean-235913d176b1c2b67c3e",
-      "title": "TRAITEMENT ET VALORISATION DES DECHETS VERTS ISSUS DES ATELIERS DEPORTES SUR LE SECTEUR NORD ET EST DU TERRITOIRE SYDNE LORS D’EVENEMENTS EXCEPTIONNELS",
-      "country": "Réunion",
-      "buyer": "SYDNE",
-      "source": "BOAMP Indian Ocean",
-      "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-106999",
-      "published": "2026-11-05",
-      "deadline": "2026-12-07T08:00:00+00:00",
-      "type": "Tender notice",
-      "description": "BOAMP / DILA 26-106999",
-      "language": "fr"
-    },
-    {
       "id": "boamp-indian-ocean-83f6473ee7a71c8f461e",
       "title": "Services de télécommunications voix et données: téléphonie mobile, usages voix et données.",
       "country": "Réunion",
@@ -1416,6 +1442,19 @@
       "deadline": "2028-05-19T09:00:00+00:00",
       "type": "Tender notice",
       "description": "BOAMP / DILA 24-31969",
+      "language": "fr"
+    },
+    {
+      "id": "boamp-indian-ocean-95fa2461d9431235d292",
+      "title": "ACQUISITION ET LIVRAISON DE FOURNITURES DE BUREAU POUR LES AGENTS DE LA COMMUNAUTÉ DE COMMUNES DE PETITE TERRE",
+      "country": "Mayotte",
+      "buyer": "Communauté de Communes de Petite Terre (976)",
+      "source": "BOAMP Indian Ocean",
+      "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-117966",
+      "published": "2026-12-07",
+      "deadline": "2027-01-15T12:00:00+00:00",
+      "type": "Tender notice",
+      "description": "BOAMP / DILA 26-117966",
       "language": "fr"
     },
     {
@@ -1900,19 +1939,6 @@
       "language": "fr"
     },
     {
-      "id": "boamp-indian-ocean-6bed57a251352a5f7210",
-      "title": "MISE EN PLACE DE LA VIDÉO PROTECTION DANS LA COMMUNE DE SADA PHASE 1",
-      "country": "Mayotte",
-      "buyer": "MAIRIE DE SADA",
-      "source": "BOAMP Indian Ocean",
-      "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-108102",
-      "published": "2026-11-08",
-      "deadline": "2026-12-07T07:00:00+00:00",
-      "type": "Tender notice",
-      "description": "BOAMP / DILA 26-108102",
-      "language": "fr"
-    },
-    {
       "id": "boamp-indian-ocean-5207df03f69919735b9b",
       "title": "RELANCE Lot 3 et 4 Accord-cadre location de camion et d'engins avec operateurs",
       "country": "Mayotte",
@@ -1936,32 +1962,6 @@
       "deadline": "2026-12-15T09:00:00+00:00",
       "type": "Tender notice",
       "description": "BOAMP / DILA 26-107898",
-      "language": "fr"
-    },
-    {
-      "id": "boamp-indian-ocean-088325718b27ebd6c297",
-      "title": "Souscription des contrats d'assurance pour le Département Région de Mayotte",
-      "country": "Mayotte",
-      "buyer": "Département-Région de Mayotte",
-      "source": "BOAMP Indian Ocean",
-      "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-107065",
-      "published": "2026-11-05",
-      "deadline": "2026-12-07T09:00:00+00:00",
-      "type": "Tender notice",
-      "description": "BOAMP / DILA 26-107065",
-      "language": "fr"
-    },
-    {
-      "id": "boamp-indian-ocean-791e089e5e1f33e65c71",
-      "title": "Prestations d'entretien, de nettoyage et de gestion des déchets des cours d'eau et ravines sur le territoire de la Cadema",
-      "country": "Mayotte",
-      "buyer": "Communauté d'Agglomération de Dembéni-Mamoudzou (976)",
-      "source": "BOAMP Indian Ocean",
-      "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-103185",
-      "published": "2026-10-25",
-      "deadline": "2026-12-07T09:00:00+00:00",
-      "type": "Tender notice",
-      "description": "BOAMP / DILA 26-103185",
       "language": "fr"
     },
     {
