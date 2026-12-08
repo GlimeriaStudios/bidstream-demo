@@ -1,630 +1,6 @@
 {
-  "checkedAt": "2026-12-07T13:25:12.734Z",
+  "checkedAt": "2026-12-08T14:26:15.790Z",
   "notices": [
-    {
-      "id": "ke-ppip-315153",
-      "title": "CONSULTANCY SERVICES FOR THE PREPARATION OF PROJECT FEASIBILITY STUDIES,  ENVIRONMNETAL IMPACT ASSESSEMENT REPORT, PROVISION OF CIVIL/STRUCTURAL ENGINEERING  SERVICES, ELECTRICAL ENGINEERING SERVICES, ARCHITECTURAL SERVICES, QUANTITY  SURVEYING SERVICES AND MECHANICAL ENGINEERING (BUILDING SERVICES) FOR RUIRU  MUNICIPALITY UNDER KENYA URBAN SUPPORT PROGRAM (KUSP II)",
-      "country": "Kenya",
-      "buyer": "Kiambu County Government",
-      "source": "Kenya PPIP",
-      "url": "https://tenders.go.ke/tenders/315153",
-      "published": "2026-11-27 00:00:00",
-      "deadline": "2026-12-08 02:00:00",
-      "type": "Consultancy Services",
-      "description": "CGK/EOI/KUSP/II/RUI/01/26/27"
-    },
-    {
-      "id": "ke-ppip-315158",
-      "title": "CONSULTANCY SERVICES FOR THE PREPARATION OF PROJECT FEASIBILITY STUDIES,  ENVIRONMNETAL IMPACT ASSESSEMENT REPORT, PROVISION OF CIVIL/STRUCTURAL ENGINEERING  SERVICES, ELECTRICAL ENGINEERING SERVICES, ARCHITECTURAL SERVICES, QUANTITY  SURVEYING SERVICES AND MECHANICAL ENGINEERING (BUILDING SERVICES) FOR KIAMBU  MUNICIPALITY UNDER KENYA URBAN SUPPORT PROGRAM (KUSP II)",
-      "country": "Kenya",
-      "buyer": "Kiambu County Government",
-      "source": "Kenya PPIP",
-      "url": "https://tenders.go.ke/tenders/315158",
-      "published": "2026-11-27 00:00:00",
-      "deadline": "2026-12-08 04:00:00",
-      "type": "Consultancy Services",
-      "description": "CGK/EOI/KUSP/II/KIA/01/26/27"
-    },
-    {
-      "id": "ke-ppip-314902",
-      "title": "PROVISION OF MEDICAL INSURANCE COVER FOR THE COUNTY ASSEMBLY OF MURANG’A MEMBERS, COUNTY ASSEMBLY SERVICE BOARD (CASB) MEMBERS AND STAFF FOR THE FINANCIAL YEAR 2026-2027",
-      "country": "Kenya",
-      "buyer": "County Assembly Of Muranga",
-      "source": "Kenya PPIP",
-      "url": "https://tenders.go.ke/tenders/314902",
-      "published": "2026-11-26 00:00:00",
-      "deadline": "2026-12-08 09:00:00",
-      "type": "Non Consultancy Services",
-      "description": "TENDER NO: -MCA-Re-Advert-T004-2026-2027 or Open Tender - National-2705924-2026/2027"
-    },
-    {
-      "id": "ke-ppip-315643",
-      "title": "SUPPLY ,DELIVERY AND DISTRIBUTION OF SANITARY TOWELS TO PRIMARY AND JUNIOR SECONDARY SCHOOLS",
-      "country": "Kenya",
-      "buyer": "NGAAF MIGORI",
-      "source": "Kenya PPIP",
-      "url": "https://tenders.go.ke/tenders/315643",
-      "published": "2026-12-01 00:00:00",
-      "deadline": "2026-12-08 10:00:00",
-      "type": "Goods",
-      "description": "MGR/CSDCU/NGAAF/03/2026/2027"
-    },
-    {
-      "id": "ke-ppip-315476",
-      "title": "Renovation of three classrooms at Mwakirunge Primary School",
-      "country": "Kenya",
-      "buyer": "NG-CDF KISAUNI",
-      "source": "Kenya PPIP",
-      "url": "https://tenders.go.ke/tenders/315476",
-      "published": "2026-11-30 00:00:00",
-      "deadline": "2026-12-08 10:00:00",
-      "type": "Works",
-      "description": "KIS/NG-CDF/007/2026-2027"
-    },
-    {
-      "id": "ke-ppip-315475",
-      "title": "Construction of an administration block at Mjambere Primary School.",
-      "country": "Kenya",
-      "buyer": "NG-CDF KISAUNI",
-      "source": "Kenya PPIP",
-      "url": "https://tenders.go.ke/tenders/315475",
-      "published": "2026-11-30 00:00:00",
-      "deadline": "2026-12-08 10:00:00",
-      "type": "Works",
-      "description": "KIS/NG-CDF/006/2026-2027"
-    },
-    {
-      "id": "ke-ppip-315472",
-      "title": "Construction of a basketball court at Mama Ngina Girls Secondary School.",
-      "country": "Kenya",
-      "buyer": "NG-CDF KISAUNI",
-      "source": "Kenya PPIP",
-      "url": "https://tenders.go.ke/tenders/315472",
-      "published": "2026-11-30 00:00:00",
-      "deadline": "2026-12-08 10:00:00",
-      "type": "Works",
-      "description": "KIS/NG-CDF/005/2026-2027"
-    },
-    {
-      "id": "ke-ppip-315471",
-      "title": "Construction of two classrooms at Utange Primary School.",
-      "country": "Kenya",
-      "buyer": "NG-CDF KISAUNI",
-      "source": "Kenya PPIP",
-      "url": "https://tenders.go.ke/tenders/315471",
-      "published": "2026-11-30 00:00:00",
-      "deadline": "2026-12-08 10:00:00",
-      "type": "Works",
-      "description": "KIS/NG-CDF/004/2026-2027"
-    },
-    {
-      "id": "ke-ppip-315470",
-      "title": "Construction of a chain-link fence and Cabro works at Makumba Primary School.",
-      "country": "Kenya",
-      "buyer": "NG-CDF KISAUNI",
-      "source": "Kenya PPIP",
-      "url": "https://tenders.go.ke/tenders/315470",
-      "published": "2026-11-30 00:00:00",
-      "deadline": "2026-12-08 10:00:00",
-      "type": "Works",
-      "description": "KIS/NG-CDF/003/2026-2027"
-    },
-    {
-      "id": "ke-ppip-315469",
-      "title": "Construction of the Kisauni Sub-County Office Complex perimeter wall and borehole",
-      "country": "Kenya",
-      "buyer": "NG-CDF KISAUNI",
-      "source": "Kenya PPIP",
-      "url": "https://tenders.go.ke/tenders/315469",
-      "published": "2026-11-30 00:00:00",
-      "deadline": "2026-12-08 10:00:00",
-      "type": "Works",
-      "description": "KIS/NG-CDF/002/2026-2027"
-    },
-    {
-      "id": "ke-ppip-315468",
-      "title": "Proposed Construction of Kisauni Sub-County Office Complex",
-      "country": "Kenya",
-      "buyer": "NG-CDF KISAUNI",
-      "source": "Kenya PPIP",
-      "url": "https://tenders.go.ke/tenders/315468",
-      "published": "2026-11-30 00:00:00",
-      "deadline": "2026-12-08 10:00:00",
-      "type": "Works",
-      "description": "KIS/NG-CDF/001/2026-2027"
-    },
-    {
-      "id": "ke-ppip-315259",
-      "title": "SUPPLY AND DELIVERY OF SANITARY TOWELS TO PUBLIC PRIMARY AND JUNIOR SECONDARY SCHOOLS BY AGPO CATEGORIES (YOUTH, WOMEN AND PEOPLE WITH DISABILITY-PWD).",
-      "country": "Kenya",
-      "buyer": "COUNTY COMMISSIONER NYANDARUA",
-      "source": "Kenya PPIP",
-      "url": "https://tenders.go.ke/tenders/315259",
-      "published": "2026-11-27 00:00:00",
-      "deadline": "2026-12-08 10:00:00",
-      "type": "Goods",
-      "description": "NYA/NGAAF/T/01/2026-2027"
-    },
-    {
-      "id": "ke-ppip-315150",
-      "title": "CONSULTANCY SERVICES FOR THE PREPARATION OF PROJECT FEASIBILITY STUDIES,  ENVIRONMNETAL IMPACT ASSESSEMENT REPORT, PROVISION OF CIVIL/STRUCTURAL ENGINEERING  SERVICES, ELECTRICAL ENGINEERING SERVICES, ARCHITECTURAL SERVICES, QUANTITY  SURVEYING SERVICES AND MECHANICAL ENGINEERING (BUILDING SERVICES) FOR THIKA  MUNICIPALITY UNDER KENYA URBAN SUPPORT PROGRAM (KUSP II)",
-      "country": "Kenya",
-      "buyer": "Kiambu County Government",
-      "source": "Kenya PPIP",
-      "url": "https://tenders.go.ke/tenders/315150",
-      "published": "2026-11-27 00:00:00",
-      "deadline": "2026-12-08 10:00:00",
-      "type": "Consultancy Services",
-      "description": "CGK/EOI/KUSP/II/TKA/01/26/27"
-    },
-    {
-      "id": "ke-ppip-314932",
-      "title": "TENDER FOR SUPPLY AND DELIVERY OF MEDICAL EQUIPMENT, HOSPITAL FURNITURE, LAUNDRY EQUIPMENT AND RELATED SUPPLIES FOR KIRINYAGA COUNTY HEALTH FACILITIES, THE CANCER CENTRE AND NEWBORN UNITS (IN LOTS)",
-      "country": "Kenya",
-      "buyer": "Kirinyaga County Government",
-      "source": "Kenya PPIP",
-      "url": "https://tenders.go.ke/tenders/314932",
-      "published": "2026-11-25 00:00:00",
-      "deadline": "2026-12-08 10:00:00",
-      "type": "Goods",
-      "description": "CGK/MSPHS/ONT/004/2026-2027"
-    },
-    {
-      "id": "ke-ppip-314528",
-      "title": "PROPOSED RENOVATIONS TO EXTERNAL GLAZED FAÇADE OF BUILDING INCLUDING REPLACEMENT OF GLASS PANES AND ASSOCIATED IRONMONGERY AT ANNIVERSARY TOWERS – NAIROBI",
-      "country": "Kenya",
-      "buyer": "Kenya Reinsurance Corporation Ltd",
-      "source": "Kenya PPIP",
-      "url": "https://tenders.go.ke/tenders/314528",
-      "published": "2026-11-24 00:00:00",
-      "deadline": "2026-12-08 10:00:00",
-      "type": "Works",
-      "description": "KRC/2026/2966/464"
-    },
-    {
-      "id": "ke-ppip-314526",
-      "title": "PROPOSED REHABILITATION OF PLUMBING & DRAINAGE SYSTEM AND RESEALING OF EXISTING EXPANSION JOINTS INCLUDING REINSTATEMENT WORKS AT ANNIVERSARY TOWERS – NAIROBI",
-      "country": "Kenya",
-      "buyer": "Kenya Reinsurance Corporation Ltd",
-      "source": "Kenya PPIP",
-      "url": "https://tenders.go.ke/tenders/314526",
-      "published": "2026-11-24 00:00:00",
-      "deadline": "2026-12-08 10:00:00",
-      "type": "Works",
-      "description": "KRC/2026/2968/477"
-    },
-    {
-      "id": "ke-ppip-314524",
-      "title": "PROPOSED REFURBISHMENT OF EXISTING ALUMINIUM SUNSHADES INCLUDING MILD STEEL FRAMING AND ACCESSORIES AT RE-INSURANCE PLAZA – NAIROBI",
-      "country": "Kenya",
-      "buyer": "Kenya Reinsurance Corporation Ltd",
-      "source": "Kenya PPIP",
-      "url": "https://tenders.go.ke/tenders/314524",
-      "published": "2026-11-24 00:00:00",
-      "deadline": "2026-12-08 10:00:00",
-      "type": "Works",
-      "description": "KRC/2026/2969/476"
-    },
-    {
-      "id": "ke-ppip-314519",
-      "title": "PROPOSED INSTALLATION OF OFF / GRID TIE SOLAR SYSTEM WITH ASSOCIATED CAR PARK SHEDS AND RE-SEALING ALONG EXPANSION JOINTS AT OPEN TERRACES ON 7TH AND 10TH FLOORS AT KENYA – RE TOWERS – UPPERHILL, NAIROBI",
-      "country": "Kenya",
-      "buyer": "Kenya Reinsurance Corporation Ltd",
-      "source": "Kenya PPIP",
-      "url": "https://tenders.go.ke/tenders/314519",
-      "published": "2026-11-24 00:00:00",
-      "deadline": "2026-12-08 10:00:00",
-      "type": "Works",
-      "description": "KRC/2026/2965/463"
-    },
-    {
-      "id": "ke-ppip-314500",
-      "title": "PROVISION OF IP TELEPHONY SYSTEM MAINTENENACE & SUPPORT SERVICES",
-      "country": "Kenya",
-      "buyer": "Kenya Ports Authority",
-      "source": "Kenya PPIP",
-      "url": "https://tenders.go.ke/tenders/314500",
-      "published": "2026-11-23 00:00:00",
-      "deadline": "2026-12-08 10:00:00",
-      "type": "Non Consultancy Services",
-      "description": "KPA/080/2026-27/ICT"
-    },
-    {
-      "id": "ke-ppip-314497",
-      "title": "PROVISION OF PRIMARY INTERNET AND WIDE AREA NETWORK (WAN) CAPACITY LINKS",
-      "country": "Kenya",
-      "buyer": "Kenya Ports Authority",
-      "source": "Kenya PPIP",
-      "url": "https://tenders.go.ke/tenders/314497",
-      "published": "2026-11-23 00:00:00",
-      "deadline": "2026-12-08 10:00:00",
-      "type": "Non Consultancy Services",
-      "description": "KPA/079/2026-27/ICT"
-    },
-    {
-      "id": "ke-ppip-314321",
-      "title": "FRAMEWORK AGREEMENT FOR PROVISION OF CLEARING AND FORWARDING SERVICES",
-      "country": "Kenya",
-      "buyer": "Kenya Ports Authority",
-      "source": "Kenya PPIP",
-      "url": "https://tenders.go.ke/tenders/314321",
-      "published": "2026-11-23 00:00:00",
-      "deadline": "2026-12-08 10:00:00",
-      "type": "Non Consultancy Services",
-      "description": "KPA/078/2026-27/SCM"
-    },
-    {
-      "id": "ke-ppip-314280",
-      "title": "Proposed Upgrading of Ganze Health Centre to a Level IV Hospital Phase I (Construction of an Out – Patient Block) in Ganze Ward – Kenya Devolution Support Programme II (KDSP II) For The Department of Health and Sanitation Services - Kilifi County",
-      "country": "Kenya",
-      "buyer": "Kilifi County Government",
-      "source": "Kenya PPIP",
-      "url": "https://tenders.go.ke/tenders/314280",
-      "published": "2026-11-23 00:00:00",
-      "deadline": "2026-12-08 10:00:00",
-      "type": "Works",
-      "description": "KCG/KDSPII/ONT/2699745-2026/2027"
-    },
-    {
-      "id": "ke-ppip-313700",
-      "title": "SUPPLY OF MICROSCOPY CONSUMABLES",
-      "country": "Kenya",
-      "buyer": "Kenya Medical Supplies Authority",
-      "source": "Kenya PPIP",
-      "url": "https://tenders.go.ke/tenders/313700",
-      "published": "2026-11-17 00:00:00",
-      "deadline": "2026-12-08 10:00:00",
-      "type": "Goods",
-      "description": "KEMSA/GOK CPF MAL/OT03/2026-2027"
-    },
-    {
-      "id": "ke-ppip-313596",
-      "title": "SUPPLY OF MICROSCOPY ITEMS",
-      "country": "Kenya",
-      "buyer": "Kenya Medical Supplies Authority",
-      "source": "Kenya PPIP",
-      "url": "https://tenders.go.ke/tenders/313596",
-      "published": "2026-11-17 00:00:00",
-      "deadline": "2026-12-08 10:00:00",
-      "type": "Goods",
-      "description": "KEMSA/GOK CPF TB/OT02/2026-2027"
-    },
-    {
-      "id": "ke-ppip-313520",
-      "title": "SUPPLY OF TB MEDICINES",
-      "country": "Kenya",
-      "buyer": "Kenya Medical Supplies Authority",
-      "source": "Kenya PPIP",
-      "url": "https://tenders.go.ke/tenders/313520",
-      "published": "2026-11-17 00:00:00",
-      "deadline": "2026-12-08 10:00:00",
-      "type": "Goods",
-      "description": "KEMSA/GOK CPF TB/OT01/2026-2027"
-    },
-    {
-      "id": "ke-ppip-312950",
-      "title": "THREE-YEAR FRAMEWORK CONTRACT FOR SUPPLY OF TRANSFORMER REPAIR MATERIALS",
-      "country": "Kenya",
-      "buyer": "Kenya Power & Lighting Company",
-      "source": "Kenya PPIP",
-      "url": "https://tenders.go.ke/tenders/312950",
-      "published": "2026-11-12 00:00:00",
-      "deadline": "2026-12-08 10:00:00",
-      "type": "Goods",
-      "description": "KP1/9A.3/OT/12/FC/26-27"
-    },
-    {
-      "id": "ke-ppip-315009",
-      "title": "PROVISION OF CLEANING SERVICES FOR A PERIOD OF TWO YEARS",
-      "country": "Kenya",
-      "buyer": "STATE DEPARTMENT FOR GENDER AND AFFIRMATIVE ACTION",
-      "source": "Kenya PPIP",
-      "url": "https://tenders.go.ke/tenders/315009",
-      "published": "2026-11-24 00:00:00",
-      "deadline": "2026-12-08 10:01:00",
-      "type": "Non Consultancy Services",
-      "description": "SDGAA/973/0016/2026-27"
-    },
-    {
-      "id": "ke-ppip-314887",
-      "title": "SUPPLY AND DELIVERY OF FOODSTUFFS",
-      "country": "Kenya",
-      "buyer": "Tana River County Government",
-      "source": "Kenya PPIP",
-      "url": "https://tenders.go.ke/tenders/314887",
-      "published": "2026-11-24 00:00:00",
-      "deadline": "2026-12-08 10:30:00",
-      "type": "Goods",
-      "description": "TRCG/OT/OOG/036/2026-2027"
-    },
-    {
-      "id": "ke-ppip-314675",
-      "title": "TENDER FOR SUPPLY, DELIVERY, TESTING AND COMMISSIONING OF MULTIFUNCTIONAL COLOUR PRINTERS, SPECIALISED LAPTOPS, SCREENS AND CAMERAS FOR CENTRAL BANK OF KENYA",
-      "country": "Kenya",
-      "buyer": "Central Bank of Kenya",
-      "source": "Kenya PPIP",
-      "url": "https://tenders.go.ke/tenders/314675",
-      "published": "2026-11-24 00:00:00",
-      "deadline": "2026-12-08 10:30:00",
-      "type": "Goods",
-      "description": "CBK/ 055/2026-2027"
-    },
-    {
-      "id": "ke-ppip-313621",
-      "title": "TENDER FOR PROVISION OF ANNUAL CONTRACT FOR MAINTENANCE SERVICE OF LOW VOLTAGE SWITCHGEAR, RISING MAINS, DISTRIBUTION BOARDS AND ASSOCIATED POWER INFRASTRUCTURE AT CENTRAL BANK OF KENYA, HEAD OFFICE, EXTELCOMS HOUSE, CBK IMS, MOMBASA, KISUMU AND ELDORET BRANCH FOR A PERIOD OF THREE YEARS (LOT 1: MAINTENANCE SERVICE; LOT 2: SPARE PARTS – FRAMEWORK CONTRACT)",
-      "country": "Kenya",
-      "buyer": "Central Bank of Kenya",
-      "source": "Kenya PPIP",
-      "url": "https://tenders.go.ke/tenders/313621",
-      "published": "2026-11-18 00:00:00",
-      "deadline": "2026-12-08 10:30:00",
-      "type": "Non Consultancy Services",
-      "description": "CBK/053/2026-2027"
-    },
-    {
-      "id": "ke-ppip-315971",
-      "title": "SUPPLY AND DELIVERY OF UNIFORM",
-      "country": "Kenya",
-      "buyer": "Bungoma County Government",
-      "source": "Kenya PPIP",
-      "url": "https://tenders.go.ke/tenders/315971",
-      "published": "2026-12-01 00:00:00",
-      "deadline": "2026-12-08 11:00:00",
-      "type": "Goods",
-      "description": "2417926-2,1-2026-2027"
-    },
-    {
-      "id": "ke-ppip-315787",
-      "title": "DEVELOPMENT OF TELDET-KABITOI-TENDWO-SABOR SECURITY ROAD",
-      "country": "Kenya",
-      "buyer": "DEPUTY COUNTY COMMISSIONER KEIYO NORTH SUB COUNTY",
-      "source": "Kenya PPIP",
-      "url": "https://tenders.go.ke/tenders/315787",
-      "published": "2026-12-02 00:00:00",
-      "deadline": "2026-12-08 11:00:00",
-      "type": "Works",
-      "description": "EMC/CC/03/DEV/SECROADS/2026-2027"
-    },
-    {
-      "id": "ke-ppip-315785",
-      "title": "DEVELOPMENT OF CHESONGOCH-KERIO RIVER SECURITY ROAD",
-      "country": "Kenya",
-      "buyer": "DEPUTY COUNTY COMMISSIONER KEIYO NORTH SUB COUNTY",
-      "source": "Kenya PPIP",
-      "url": "https://tenders.go.ke/tenders/315785",
-      "published": "2026-12-02 00:00:00",
-      "deadline": "2026-12-08 11:00:00",
-      "type": "Works",
-      "description": "EMC/CC/02/DEV/SECROADS/2026-2027"
-    },
-    {
-      "id": "ke-ppip-315677",
-      "title": "SUPPLY AND DELIVERY OF OFFICE FURNITURE  (RESERVED FOR WOMEN CATEGORY)",
-      "country": "Kenya",
-      "buyer": "Independent Electoral and Boundaries Commission",
-      "source": "Kenya PPIP",
-      "url": "https://tenders.go.ke/tenders/315677",
-      "published": "2026-12-01 00:00:00",
-      "deadline": "2026-12-08 11:00:00",
-      "type": "Goods",
-      "description": "IEBC/OT/26/009/2026-2027"
-    },
-    {
-      "id": "ke-ppip-315675",
-      "title": "SUPPLY AND DELIVERY OF MULTI-FUNCTIONAL  PRINTERS",
-      "country": "Kenya",
-      "buyer": "Independent Electoral and Boundaries Commission",
-      "source": "Kenya PPIP",
-      "url": "https://tenders.go.ke/tenders/315675",
-      "published": "2026-12-01 00:00:00",
-      "deadline": "2026-12-08 11:00:00",
-      "type": "Goods",
-      "description": "IEBC/OT/26/007/2026-2027"
-    },
-    {
-      "id": "ke-ppip-315363",
-      "title": "PROVISION OF SECURITY SERVICES  IN LOTS  (LOT 1: NAROMORU AMS  LOT 2: WAMBUGU AGRICULTURAL TRAINING CENTRE(WATC)) (RE-ADVERTISEMENT)",
-      "country": "Kenya",
-      "buyer": "Nyeri County Government",
-      "source": "Kenya PPIP",
-      "url": "https://tenders.go.ke/tenders/315363",
-      "published": "2026-11-30 00:00:00",
-      "deadline": "2026-12-08 11:00:00",
-      "type": "Non Consultancy Services",
-      "description": "CGN/ALAD/09/2026-2027."
-    },
-    {
-      "id": "ke-ppip-315312",
-      "title": "SUPPLY, DELIVERY, TESTING AND COMMISSIONING OF BOAT",
-      "country": "Kenya",
-      "buyer": "Lamu County Government",
-      "source": "Kenya PPIP",
-      "url": "https://tenders.go.ke/tenders/315312",
-      "published": "2026-11-27 00:00:00",
-      "deadline": "2026-12-08 11:00:00",
-      "type": "Goods",
-      "description": "CGL/ONT/CCC/043/2677724/2026-2027"
-    },
-    {
-      "id": "ke-ppip-315311",
-      "title": "SOLARIZATION OF EXISTING LAWASCO WELLS TO  IMPROVE PRODUCTION AND CLIMATE RESILIENCE",
-      "country": "Kenya",
-      "buyer": "Lamu County Government",
-      "source": "Kenya PPIP",
-      "url": "https://tenders.go.ke/tenders/315311",
-      "published": "2026-11-27 00:00:00",
-      "deadline": "2026-12-08 11:00:00",
-      "type": "Works",
-      "description": "CGL/ONT/CCC/041/2677727/2026-2027"
-    },
-    {
-      "id": "ke-ppip-315305",
-      "title": "PROPOSED STRENGTHENING WATER SECURITY AND  ECOSYSTEM RESILIENCE IN JUHUDI, MARAFA AND SALAMA",
-      "country": "Kenya",
-      "buyer": "Lamu County Government",
-      "source": "Kenya PPIP",
-      "url": "https://tenders.go.ke/tenders/315305",
-      "published": "2026-11-27 00:00:00",
-      "deadline": "2026-12-08 11:00:00",
-      "type": "Works",
-      "description": "CGL/ONT/CCC/040/2677728/2026-2027"
-    },
-    {
-      "id": "ke-ppip-315304",
-      "title": "PROPOSED ENHANCING OF WATER SECURITY TO UPENDO  ECD THROUGH LAKWA PIPELINE EXTENSION",
-      "country": "Kenya",
-      "buyer": "Lamu County Government",
-      "source": "Kenya PPIP",
-      "url": "https://tenders.go.ke/tenders/315304",
-      "published": "2026-11-27 00:00:00",
-      "deadline": "2026-12-08 11:00:00",
-      "type": "Works",
-      "description": "CGL/ONT/CCC/042/2677725/2026-2027"
-    },
-    {
-      "id": "ke-ppip-315303",
-      "title": "PROPOSED ADVANCING CLIMATE RESILIENT WATER  SECURITY AND TREE GROWING AT MSEFUNI, HONGWE WARD",
-      "country": "Kenya",
-      "buyer": "Lamu County Government",
-      "source": "Kenya PPIP",
-      "url": "https://tenders.go.ke/tenders/315303",
-      "published": "2026-11-27 00:00:00",
-      "deadline": "2026-12-08 11:00:00",
-      "type": "Works",
-      "description": "CGL/ONT/CCC/037/2677955/2026-2027"
-    },
-    {
-      "id": "ke-ppip-315302",
-      "title": "CONSTRUCTION OF SOLARIZED DJABIA FOR COMMUNITY  WATER HARVESTING AND DROUGHT RESILIENCE AT VIPINGONI IN NDAU",
-      "country": "Kenya",
-      "buyer": "Lamu County Government",
-      "source": "Kenya PPIP",
-      "url": "https://tenders.go.ke/tenders/315302",
-      "published": "2026-11-27 00:00:00",
-      "deadline": "2026-12-08 11:00:00",
-      "type": "Works",
-      "description": "CGL/ONT/CCC/028/2651765/2026-2027"
-    },
-    {
-      "id": "ke-ppip-315300",
-      "title": "CONSTRUCTION OF DJABIA AT MANDA DISPENSARY",
-      "country": "Kenya",
-      "buyer": "Lamu County Government",
-      "source": "Kenya PPIP",
-      "url": "https://tenders.go.ke/tenders/315300",
-      "published": "2026-11-27 00:00:00",
-      "deadline": "2026-12-08 11:00:00",
-      "type": "Works",
-      "description": "CGL/ONT/CCC/039/2677729/2026-2027"
-    },
-    {
-      "id": "ke-ppip-314660",
-      "title": "PROVISION OF ANONYMOUS WHISTLE BLOWING HOTLINE SYSTEM",
-      "country": "Kenya",
-      "buyer": "Kenya Power & Lighting Company",
-      "source": "Kenya PPIP",
-      "url": "https://tenders.go.ke/tenders/314660",
-      "published": "2026-11-20 00:00:00",
-      "deadline": "2026-12-08 11:00:00",
-      "type": "Non Consultancy Services",
-      "description": "KP1/9A.2/RT/003/RA/26-27"
-    },
-    {
-      "id": "ke-ppip-314554",
-      "title": "CONSULTANCY SERVICES FOR THE PREPARATION OF THE PROPOSED REMUNERATION AND INCENTIVE FRAMEWORK OF THE NATIONAL INFRASTRUCTURE FUND",
-      "country": "Kenya",
-      "buyer": "Public Procurement Regulatory Authority",
-      "source": "Kenya PPIP",
-      "url": "https://tenders.go.ke/tenders/314554",
-      "published": "2026-11-24 00:00:00",
-      "deadline": "2026-12-08 11:00:00",
-      "type": "Consultancy Services",
-      "description": "PPRA/RFP/001/2026–2027"
-    },
-    {
-      "id": "ke-ppip-314540",
-      "title": "PROPOSED CONSTRUCTION OF WORKSHOPS AT MOKOWE VOCATIONAL TRAINING CENTRE PHASE II",
-      "country": "Kenya",
-      "buyer": "Lamu County Government",
-      "source": "Kenya PPIP",
-      "url": "https://tenders.go.ke/tenders/314540",
-      "published": "2026-11-24 00:00:00",
-      "deadline": "2026-12-08 11:00:00",
-      "type": "Works",
-      "description": "CGL/ONT/EDUC/2507727/023/ 2026-2027"
-    },
-    {
-      "id": "ke-ppip-297496",
-      "title": "RETURN AIR TICKET FOR BOARD MEMBERS",
-      "country": "Kenya",
-      "buyer": "Anti - Doping Agency of Kenya",
-      "source": "Kenya PPIP",
-      "url": "https://tenders.go.ke/tenders/297496",
-      "published": "2026-12-08 00:00:00",
-      "deadline": "2026-12-08 11:00:00",
-      "type": "Non Consultancy Services",
-      "description": "ADAK/GEN/227/2025-2026"
-    },
-    {
-      "id": "ke-ppip-315673",
-      "title": "THE PROPOSED CONSTRUCTION WORKS OF 6NO. DOOR LATRINE AND 2NO. DOOR BATHROOMS FOR KUBRA DISPENSARY",
-      "country": "Kenya",
-      "buyer": "Bungoma County Government",
-      "source": "Kenya PPIP",
-      "url": "https://tenders.go.ke/tenders/315673",
-      "published": "2026-12-01 00:00:00",
-      "deadline": "2026-12-08 11:30:00",
-      "type": "Works",
-      "description": "BGM/CNTY/FIN/EF/OT/02/2026/2027"
-    },
-    {
-      "id": "ke-ppip-315672",
-      "title": "PROPOSED ERECTION AND COMPLETION OF 4.NO CLASSROOMS, ADMIN BLOCK AND 10.NO DOOR PIT LATRINE (4LADIES, 4GENTS AND 2STAFF) AT PSIWA LABOOT SECONDARY SCHOOL",
-      "country": "Kenya",
-      "buyer": "Bungoma County Government",
-      "source": "Kenya PPIP",
-      "url": "https://tenders.go.ke/tenders/315672",
-      "published": "2026-12-01 00:00:00",
-      "deadline": "2026-12-08 11:30:00",
-      "type": "Works",
-      "description": "TENDER NUMBER: BGM/CNTY/FIN/EF/OT/01/2026/2027"
-    },
-    {
-      "id": "ke-ppip-312857",
-      "title": "PROVISION FOR CONSTRUCTION OF PROPOSED COMPLETION OF 2 STOREY BUILDING FOR ENGINEERING AND TECHNOLOGY WORKSHOP",
-      "country": "Kenya",
-      "buyer": "BELGUT TECHNICAL TRAINING INSTITUTE",
-      "source": "Kenya PPIP",
-      "url": "https://tenders.go.ke/tenders/312857",
-      "published": "2025-11-21 00:00:00",
-      "deadline": "2026-12-08 11:30:00",
-      "type": "Works",
-      "description": "KCO/BEL/BELGUTTTI/022/2025/2026"
-    },
-    {
-      "id": "ke-ppip-315151",
-      "title": "CONSULTANCY SERVICES FOR THE PREPARATION OF PROJECT FEASIBILITY STUDIES,  ENVIRONMNETAL IMPACT ASSESSEMENT REPORT, PROVISION OF CIVIL/STRUCTURAL ENGINEERING  SERVICES, ELECTRICAL ENGINEERING SERVICES, ARCHITECTURAL SERVICES, QUANTITY  SURVEYING SERVICES AND MECHANICAL ENGINEERING (BUILDING SERVICES) FOR JUJA  MUNICIPALITY UNDER KENYA URBAN SUPPORT PROGRAM (KUSP II)",
-      "country": "Kenya",
-      "buyer": "Kiambu County Government",
-      "source": "Kenya PPIP",
-      "url": "https://tenders.go.ke/tenders/315151",
-      "published": "2026-11-27 00:00:00",
-      "deadline": "2026-12-08 12:00:00",
-      "type": "Consultancy Services",
-      "description": "CGK/EOI/KUSP/II/JJA/01/26/27"
-    },
-    {
-      "id": "ke-ppip-314852",
-      "title": "supply and delivery of washing machine and drayer",
-      "country": "Kenya",
-      "buyer": "Trans Nzoia County Government",
-      "source": "Kenya PPIP",
-      "url": "https://tenders.go.ke/tenders/314852",
-      "published": "2026-11-25 00:00:00",
-      "deadline": "2026-12-08 12:50:00",
-      "type": "Goods",
-      "description": "cgtn/2026010-2026/2027"
-    },
     {
       "id": "ke-ppip-315164",
       "title": "CONSULTANCY SERVICES FOR THE PREPARATION OF PROJECT FEASIBILITY STUDIES, ENVIRONMNETAL IMPACT ASSESSEMENT REPORT, PROVISION OF CIVIL/STRUCTURAL ENGINEERING SERVICES, ELECTRICAL ENGINEERING SERVICES, ARCHITECTURAL SERVICES, QUANTITY SURVEYING SERVICES AND MECHANICAL ENGINEERING (BUILDING SERVICES) FOR KARURI MUNICIPALITY UNDER KENYA URBAN SUPPORT PROGRAM (KUSP II)",
@@ -1022,18 +398,6 @@
       "description": "SDGAA/973/0017/2026-27"
     },
     {
-      "id": "ke-ppip-315543",
-      "title": "Construction of the Office Block Phase 111(B) and Associated Facilities",
-      "country": "Kenya",
-      "buyer": "County Assembly Of Nakuru",
-      "source": "Kenya PPIP",
-      "url": "https://tenders.go.ke/tenders/315543",
-      "published": "2026-11-30 00:00:00",
-      "deadline": "2026-12-09 10:59:00",
-      "type": "Works",
-      "description": "CAN/T/09/2026-2027, EGP Tender Reference No: 4573/1345/0012/2026-27"
-    },
-    {
       "id": "ke-ppip-315827",
       "title": "Construction to Completion of Two Number Classrooms At Ongaroi Primary School",
       "country": "Kenya",
@@ -1212,6 +576,18 @@
       "deadline": "2026-12-09 14:35:00",
       "type": "Goods",
       "description": "OTVC/CR/2026/27-2027/28 -2028/29"
+    },
+    {
+      "id": "ke-ppip-315128",
+      "title": "STREET AND PUBLIC SPACES LIGHTING KAKUMA MUNICIPALITY",
+      "country": "Kenya",
+      "buyer": "Turkana County Government",
+      "source": "Kenya PPIP",
+      "url": "https://tenders.go.ke/tenders/315128",
+      "published": "2026-11-26 00:00:00",
+      "deadline": "2026-12-09 23:00:00",
+      "type": "Works",
+      "description": "TCG/KKM / 08 / 2026-2027 Negotiation No. 273773"
     },
     {
       "id": "ke-ppip-316025",
@@ -1586,6 +962,18 @@
       "description": "KP1/9A.3/OT/08/FC/26-27"
     },
     {
+      "id": "ke-ppip-314675",
+      "title": "TENDER FOR SUPPLY, DELIVERY, TESTING AND COMMISSIONING OF MULTIFUNCTIONAL COLOUR PRINTERS, SPECIALISED LAPTOPS, SCREENS AND CAMERAS FOR CENTRAL BANK OF KENYA",
+      "country": "Kenya",
+      "buyer": "Central Bank of Kenya",
+      "source": "Kenya PPIP",
+      "url": "https://tenders.go.ke/tenders/314675",
+      "published": "2026-11-24 00:00:00",
+      "deadline": "2026-12-10 10:30:00",
+      "type": "Goods",
+      "description": "CBK/ 055/2026-2027"
+    },
+    {
       "id": "ke-ppip-311089",
       "title": "REQUEST FOR PROVISION OF CONSULTANCY SERVICES FOR INTERNATIONAL FINANCIAL REPROTING STANDARDS (IFRS) TECHNICAL REVIEW AND CYBERSECURITY AUDIT",
       "country": "Kenya",
@@ -1598,28 +986,52 @@
       "description": "CBK/058/2026-2027"
     },
     {
-      "id": "ke-ppip-315832",
-      "title": "PROVISION OF GUARDING SERVICES",
+      "id": "ke-ppip-316446",
+      "title": "Chiakariga A, Mukothima A & Marimanti A Water Project – Supply and Delivery of Drilling Materials",
       "country": "Kenya",
-      "buyer": "County Assembly Of Nakuru",
+      "buyer": "Tharaka-Nithi County Government",
       "source": "Kenya PPIP",
-      "url": "https://tenders.go.ke/tenders/315832",
-      "published": "2026-12-02 00:00:00",
-      "deadline": "2026-12-10 10:59:00",
-      "type": "Non Consultancy Services",
-      "description": "CAN/T/11/2026-2027 and EGP REFERENCE NO. 4573/1345/0015/2026-27"
+      "url": "https://tenders.go.ke/tenders/316446",
+      "published": "2026-12-03 00:00:00",
+      "deadline": "2026-12-10 11:00:00",
+      "type": "Goods",
+      "description": "TNCG/ONT/NEG/2707332"
     },
     {
-      "id": "ke-ppip-315831",
-      "title": "PROVISION OF CLEANING AND PEST CONTROL SERVICES",
+      "id": "ke-ppip-316443",
+      "title": "Mugwe A & Mariani A Water Project – Supply and Delivery of Pipes & Fittings",
       "country": "Kenya",
-      "buyer": "County Assembly Of Nakuru",
+      "buyer": "Tharaka-Nithi County Government",
       "source": "Kenya PPIP",
-      "url": "https://tenders.go.ke/tenders/315831",
-      "published": "2026-12-02 00:00:00",
-      "deadline": "2026-12-10 10:59:00",
-      "type": "Non Consultancy Services",
-      "description": "CAN/T/10/2026-2027 and EGP, 4573/1345/0014/2026-27"
+      "url": "https://tenders.go.ke/tenders/316443",
+      "published": "2026-12-03 00:00:00",
+      "deadline": "2026-12-10 11:00:00",
+      "type": "Goods",
+      "description": "TNCG/ONT/NEG/2707329"
+    },
+    {
+      "id": "ke-ppip-316439",
+      "title": "Magumoni A Water Project – Kathanthanwa Spring Protection (Works)",
+      "country": "Kenya",
+      "buyer": "Tharaka-Nithi County Government",
+      "source": "Kenya PPIP",
+      "url": "https://tenders.go.ke/tenders/316439",
+      "published": "2026-12-03 00:00:00",
+      "deadline": "2026-12-10 11:00:00",
+      "type": "Works",
+      "description": "TNCG/ONT/NEG/2707304"
+    },
+    {
+      "id": "ke-ppip-316392",
+      "title": "UPPLY AND DELIVERY OF ASSORTED SPECIALIZED YOUTH EQUIPMENT (EQUIPPING OF YOUTH EMPOWERMENT CENTRE)  KIRIITA WARD",
+      "country": "Kenya",
+      "buyer": "Nyandarua County Government",
+      "source": "Kenya PPIP",
+      "url": "https://tenders.go.ke/tenders/316392",
+      "published": "2026-12-03 00:00:00",
+      "deadline": "2026-12-10 11:00:00",
+      "type": "Goods",
+      "description": "2707195"
     },
     {
       "id": "ke-ppip-315989",
@@ -1910,6 +1322,18 @@
       "description": "TW-NGCDF-2026-2027-036"
     },
     {
+      "id": "ke-ppip-316406",
+      "title": "PROVISION OF OUTSIDE CATERING SERVICES - 5 STAR HOTELS FOR A PERIOD OF TWO YEARS",
+      "country": "Kenya",
+      "buyer": "Kenya National Entrepreneurs Savings Trust",
+      "source": "Kenya PPIP",
+      "url": "https://tenders.go.ke/tenders/316406",
+      "published": "2026-12-03 00:00:00",
+      "deadline": "2026-12-10 11:01:00",
+      "type": "Non Consultancy Services",
+      "description": "KNEST/952/0013/2026-27"
+    },
+    {
       "id": "ke-ppip-316032",
       "title": "CONSTRUCTION OF WATER TROUGHS IN LAIKIPIA COUNTY",
       "country": "Kenya",
@@ -1968,6 +1392,78 @@
       "deadline": "2026-12-10 12:00:00",
       "type": "Goods",
       "description": "TTVC/PROC/BUS/01/2026-2027"
+    },
+    {
+      "id": "ke-ppip-315476",
+      "title": "Renovation of three classrooms at Mwakirunge Primary School",
+      "country": "Kenya",
+      "buyer": "NG-CDF KISAUNI",
+      "source": "Kenya PPIP",
+      "url": "https://tenders.go.ke/tenders/315476",
+      "published": "2026-11-30 00:00:00",
+      "deadline": "2026-12-10 13:30:00",
+      "type": "Works",
+      "description": "KIS/NG-CDF/007/2026-2027"
+    },
+    {
+      "id": "ke-ppip-315475",
+      "title": "Construction of an administration block at Mjambere Primary School.",
+      "country": "Kenya",
+      "buyer": "NG-CDF KISAUNI",
+      "source": "Kenya PPIP",
+      "url": "https://tenders.go.ke/tenders/315475",
+      "published": "2026-11-30 00:00:00",
+      "deadline": "2026-12-10 13:30:00",
+      "type": "Works",
+      "description": "KIS/NG-CDF/006/2026-2027"
+    },
+    {
+      "id": "ke-ppip-315472",
+      "title": "Construction of a basketball court at Mama Ngina Girls Secondary School.",
+      "country": "Kenya",
+      "buyer": "NG-CDF KISAUNI",
+      "source": "Kenya PPIP",
+      "url": "https://tenders.go.ke/tenders/315472",
+      "published": "2026-11-30 00:00:00",
+      "deadline": "2026-12-10 13:30:00",
+      "type": "Works",
+      "description": "KIS/NG-CDF/005/2026-2027"
+    },
+    {
+      "id": "ke-ppip-315471",
+      "title": "Construction of two classrooms at Utange Primary School.",
+      "country": "Kenya",
+      "buyer": "NG-CDF KISAUNI",
+      "source": "Kenya PPIP",
+      "url": "https://tenders.go.ke/tenders/315471",
+      "published": "2026-11-30 00:00:00",
+      "deadline": "2026-12-10 13:30:00",
+      "type": "Works",
+      "description": "KIS/NG-CDF/004/2026-2027"
+    },
+    {
+      "id": "ke-ppip-315470",
+      "title": "Construction of a chain-link fence and Cabro works at Makumba Primary School.",
+      "country": "Kenya",
+      "buyer": "NG-CDF KISAUNI",
+      "source": "Kenya PPIP",
+      "url": "https://tenders.go.ke/tenders/315470",
+      "published": "2026-11-30 00:00:00",
+      "deadline": "2026-12-10 13:30:00",
+      "type": "Works",
+      "description": "KIS/NG-CDF/003/2026-2027"
+    },
+    {
+      "id": "ke-ppip-315468",
+      "title": "Proposed Construction of Kisauni Sub-County Office Complex",
+      "country": "Kenya",
+      "buyer": "NG-CDF KISAUNI",
+      "source": "Kenya PPIP",
+      "url": "https://tenders.go.ke/tenders/315468",
+      "published": "2026-11-30 00:00:00",
+      "deadline": "2026-12-10 13:30:00",
+      "type": "Works",
+      "description": "KIS/NG-CDF/001/2026-2027"
     },
     {
       "id": "ke-ppip-316035",
@@ -2570,6 +2066,18 @@
       "description": "KEMSA/ONTO4/2026-2028"
     },
     {
+      "id": "ke-ppip-312950",
+      "title": "THREE-YEAR FRAMEWORK CONTRACT FOR SUPPLY OF TRANSFORMER REPAIR MATERIALS",
+      "country": "Kenya",
+      "buyer": "Kenya Power & Lighting Company",
+      "source": "Kenya PPIP",
+      "url": "https://tenders.go.ke/tenders/312950",
+      "published": "2026-11-12 00:00:00",
+      "deadline": "2026-12-11 10:00:00",
+      "type": "Goods",
+      "description": "KP1/9A.3/OT/12/FC/26-27"
+    },
+    {
       "id": "ke-ppip-315257",
       "title": "PROVISION OF ANNUAL MAINTENANCE OF   UNINTERRUPTABLE POWER SUPPLIES (UPS), LV BOARD, AVR  &  ITS ACCESSORIES  IN  THE (DCR)DATA CENTRE , ELECTRICITY HOUSE, NAIROBI",
       "country": "Kenya",
@@ -2580,18 +2088,6 @@
       "deadline": "2026-12-11 10:10:00",
       "type": "Non Consultancy Services",
       "description": "KP1/9A.2/OT/013/ICT/26-27"
-    },
-    {
-      "id": "ke-ppip-316029",
-      "title": "REQUEST FOR EXPRESSION OF INTEREST FOR PROVISION OF ENTERPRISE RESOURCE PLANNING SYSTEM AND IMPLEMENTATION SERVICES FOR CENTRAL BANK OF KENYA",
-      "country": "Kenya",
-      "buyer": "Central Bank of Kenya",
-      "source": "Kenya PPIP",
-      "url": "https://tenders.go.ke/tenders/316029",
-      "published": "2026-12-03 00:00:00",
-      "deadline": "2026-12-11 10:30:00",
-      "type": "Non Consultancy Services",
-      "description": "CBK/EOI/001/2026-2027"
     },
     {
       "id": "ke-ppip-315260",
@@ -2616,6 +2112,30 @@
       "deadline": "2026-12-11 10:30:00",
       "type": "Goods",
       "description": "CHEP/NG-CDF/BUS/01/2026- 2027"
+    },
+    {
+      "id": "ke-ppip-313621",
+      "title": "TENDER FOR PROVISION OF ANNUAL CONTRACT FOR MAINTENANCE SERVICE OF LOW VOLTAGE SWITCHGEAR, RISING MAINS, DISTRIBUTION BOARDS AND ASSOCIATED POWER INFRASTRUCTURE AT CENTRAL BANK OF KENYA, HEAD OFFICE, EXTELCOMS HOUSE, CBK IMS, MOMBASA, KISUMU AND ELDORET BRANCH FOR A PERIOD OF THREE YEARS (LOT 1: MAINTENANCE SERVICE; LOT 2: SPARE PARTS – FRAMEWORK CONTRACT)",
+      "country": "Kenya",
+      "buyer": "Central Bank of Kenya",
+      "source": "Kenya PPIP",
+      "url": "https://tenders.go.ke/tenders/313621",
+      "published": "2026-11-18 00:00:00",
+      "deadline": "2026-12-11 10:30:00",
+      "type": "Non Consultancy Services",
+      "description": "CBK/053/2026-2027"
+    },
+    {
+      "id": "ke-ppip-316394",
+      "title": "SUPPLY AND DELIVERY OF ASSORTED SPORTS UNIFORMS AND EQUIPMENT KYISA",
+      "country": "Kenya",
+      "buyer": "Nyandarua County Government",
+      "source": "Kenya PPIP",
+      "url": "https://tenders.go.ke/tenders/316394",
+      "published": "2026-12-03 00:00:00",
+      "deadline": "2026-12-11 11:00:00",
+      "type": "Goods",
+      "description": "2707236"
     },
     {
       "id": "ke-ppip-316126",
@@ -3194,6 +2714,18 @@
       "description": "KCG/CC/OT/FLLoCA/2706957/2026/2027"
     },
     {
+      "id": "ke-ppip-316501",
+      "title": "REQUEST FOR PROPOSAL  FOR  SUPPLY, DEPLOYMENT AND SUPPORT OF AN  ENDPOINT DETECTION AND RESPONSE (EDR/XDR) SOLUTION",
+      "country": "Kenya",
+      "buyer": "Development Bank Of Kenya Limited",
+      "source": "Kenya PPIP",
+      "url": "https://tenders.go.ke/tenders/316501",
+      "published": "2026-12-07 00:00:00",
+      "deadline": "2026-12-11 12:00:00",
+      "type": "Non Consultancy Services",
+      "description": "DBK/RFP/039/2026"
+    },
+    {
       "id": "ke-ppip-316247",
       "title": "NCWSC/41/2026 - PROVISION OF AIR-TICKETING SERVICES FOR BOTH LOCAL AND EXTERNAL TRAVEL FRAMEWORK AGREEMENT FOR A PERIOD OF THREE YEARS ((RESERVED FOR YOUTH, WOMEN AND PERSONS WITH DISABILITIES).",
       "country": "Kenya",
@@ -3638,6 +3170,18 @@
       "description": "CGN/T004/2026-2027"
     },
     {
+      "id": "ke-ppip-316484",
+      "title": "DISPOSAL OF ASSETS, GOATS AND PRINTERS",
+      "country": "Kenya",
+      "buyer": "MITUNGUU TECHNICAL TRAINING INSTITUTE",
+      "source": "Kenya PPIP",
+      "url": "https://tenders.go.ke/tenders/316484",
+      "published": "2026-12-04 00:00:00",
+      "deadline": "2026-12-14 11:00:00",
+      "type": "Disposal of assets",
+      "description": "MINAP/DISP/5011/1/2026"
+    },
+    {
       "id": "ke-ppip-316313",
       "title": "Supply Of Self Loading Skip Truck",
       "country": "Kenya",
@@ -3674,6 +3218,30 @@
       "description": "KUTRRH/TNDR/S/001/PCSS/2026-2028"
     },
     {
+      "id": "ke-ppip-315832",
+      "title": "PROVISION OF GUARDING SERVICES",
+      "country": "Kenya",
+      "buyer": "County Assembly Of Nakuru",
+      "source": "Kenya PPIP",
+      "url": "https://tenders.go.ke/tenders/315832",
+      "published": "2026-12-02 00:00:00",
+      "deadline": "2026-12-14 11:00:00",
+      "type": "Non Consultancy Services",
+      "description": "CAN/T/11/2026-2027 and EGP REFERENCE NO. 4573/1345/0015/2026-27"
+    },
+    {
+      "id": "ke-ppip-315831",
+      "title": "PROVISION OF CLEANING AND PEST CONTROL SERVICES",
+      "country": "Kenya",
+      "buyer": "County Assembly Of Nakuru",
+      "source": "Kenya PPIP",
+      "url": "https://tenders.go.ke/tenders/315831",
+      "published": "2026-12-02 00:00:00",
+      "deadline": "2026-12-14 11:00:00",
+      "type": "Non Consultancy Services",
+      "description": "CAN/T/10/2026-2027 and EGP, 4573/1345/0014/2026-27"
+    },
+    {
       "id": "ke-ppip-315768",
       "title": "UPGRADING OF NALUTIRI PRI BOREHOLE IN BUKEMBE WEST WARD",
       "country": "Kenya",
@@ -3686,6 +3254,18 @@
       "description": "2706772-2026/2027"
     },
     {
+      "id": "ke-ppip-315543",
+      "title": "Construction of the Office Block Phase 111(B) and Associated Facilities",
+      "country": "Kenya",
+      "buyer": "County Assembly Of Nakuru",
+      "source": "Kenya PPIP",
+      "url": "https://tenders.go.ke/tenders/315543",
+      "published": "2026-11-30 00:00:00",
+      "deadline": "2026-12-14 11:00:00",
+      "type": "Works",
+      "description": "CAN/T/09/2026-2027, EGP Tender Reference No: 4573/1345/0012/2026-27"
+    },
+    {
       "id": "ke-ppip-315486",
       "title": "SUPPLY AND DELIVERY OF MAP  CABINETS AND PRINTER (RETENDER)",
       "country": "Kenya",
@@ -3696,6 +3276,30 @@
       "deadline": "2026-12-14 11:00:00",
       "type": "Goods",
       "description": "NCC/LANDS/034/2026.-2027."
+    },
+    {
+      "id": "ke-ppip-316463",
+      "title": "PROPOSED RENOVATION OF 10 NO.CLASSROOMS AND 3.ROOMS OFFICE BLOCK AT KIPTULOS PRIMARY SCHOOL",
+      "country": "Kenya",
+      "buyer": "Keiyo South constituency",
+      "source": "Kenya PPIP",
+      "url": "https://tenders.go.ke/tenders/316463",
+      "published": "2026-12-08 00:00:00",
+      "deadline": "2026-12-15 10:00:00",
+      "type": "Works",
+      "description": "NGCDFKS/KIPTULOS PRI/REN/03/2025-2026"
+    },
+    {
+      "id": "ke-ppip-316029",
+      "title": "REQUEST FOR EXPRESSION OF INTEREST FOR PROVISION OF ENTERPRISE RESOURCE PLANNING SYSTEM AND IMPLEMENTATION SERVICES FOR CENTRAL BANK OF KENYA",
+      "country": "Kenya",
+      "buyer": "Central Bank of Kenya",
+      "source": "Kenya PPIP",
+      "url": "https://tenders.go.ke/tenders/316029",
+      "published": "2026-12-03 00:00:00",
+      "deadline": "2026-12-15 10:00:00",
+      "type": "Non Consultancy Services",
+      "description": "CBK/EOI/001/2026-2027"
     },
     {
       "id": "ke-ppip-315895",
@@ -3842,6 +3446,150 @@
       "description": "KPI/9A.3/OT/16/FC/26-27"
     },
     {
+      "id": "ke-ppip-316489",
+      "title": "PROPOSED CONSTRUCTION TO COMPLETION OF 2NO CLASSROOMS AT DELASAGAR",
+      "country": "Kenya",
+      "buyer": "Fafi NG-CDF",
+      "source": "Kenya PPIP",
+      "url": "https://tenders.go.ke/tenders/316489",
+      "published": "2026-12-08 00:00:00",
+      "deadline": "2026-12-15 10:30:00",
+      "type": "Works",
+      "description": "NG-CDF/FAFI/T/03/2026-2027"
+    },
+    {
+      "id": "ke-ppip-316559",
+      "title": "PROPOSED CONSTRUCTION TO COMPLETION OF TWO (2) CLASSROOMS",
+      "country": "Kenya",
+      "buyer": "NG-CDF UGUNJA CONSTITUENCY",
+      "source": "Kenya PPIP",
+      "url": "https://tenders.go.ke/tenders/316559",
+      "published": "2026-12-08 00:00:00",
+      "deadline": "2026-12-15 11:00:00",
+      "type": "Works",
+      "description": "NG-CDF/UGU /SPS/02 /2026-2027/01"
+    },
+    {
+      "id": "ke-ppip-316375",
+      "title": "THE PROPOSED FENCING OF THREE (3) ACRES PIECE OF LAND WITH CONCRETE POLES, BARBED WIRE AND CHAIN-LINK AND INSTALLATION OF (1) STEEL GATE",
+      "country": "Kenya",
+      "buyer": "NG-CDF UGUNJA CONSTITUENCY",
+      "source": "Kenya PPIP",
+      "url": "https://tenders.go.ke/tenders/316375",
+      "published": "2026-12-07 00:00:00",
+      "deadline": "2026-12-15 11:00:00",
+      "type": "Works",
+      "description": "NG-CDF/UGU /NPS/02 /2026-2027/1"
+    },
+    {
+      "id": "ke-ppip-316374",
+      "title": "THE PROPOSED RENOVATION TO COMPLETION OF THREE (3) CLASSROOMS",
+      "country": "Kenya",
+      "buyer": "NG-CDF UGUNJA CONSTITUENCY",
+      "source": "Kenya PPIP",
+      "url": "https://tenders.go.ke/tenders/316374",
+      "published": "2026-12-07 00:00:00",
+      "deadline": "2026-12-15 11:00:00",
+      "type": "Works",
+      "description": "NG-CDF/UGU /UPS/02 /2025-2026"
+    },
+    {
+      "id": "ke-ppip-316373",
+      "title": "THE PROPOSED CONSTRUCTION TO COMPLETION FIVE ROOMED ADMINISTRATION BLOCK.",
+      "country": "Kenya",
+      "buyer": "NG-CDF UGUNJA CONSTITUENCY",
+      "source": "Kenya PPIP",
+      "url": "https://tenders.go.ke/tenders/316373",
+      "published": "2026-12-07 00:00:00",
+      "deadline": "2026-12-15 11:00:00",
+      "type": "Works",
+      "description": "NG-CDF/UGU /ULP/02 /2026-2027"
+    },
+    {
+      "id": "ke-ppip-316371",
+      "title": "THE PROPOSED FENCING OF FOUR (4) ACRES PIECE OF LAND WITH CONCRETE POLES, BARBED WIRE AND CHAIN-LINK AND INSTALLATION OF (1) STEEL GATE",
+      "country": "Kenya",
+      "buyer": "NG-CDF UGUNJA CONSTITUENCY",
+      "source": "Kenya PPIP",
+      "url": "https://tenders.go.ke/tenders/316371",
+      "published": "2026-12-07 00:00:00",
+      "deadline": "2026-12-15 11:00:00",
+      "type": "Works",
+      "description": "NG-CDF/UGU /LPS/02 /2026-2027/1"
+    },
+    {
+      "id": "ke-ppip-316370",
+      "title": "THE PROPOSED CONSTRUCTION TO COMPLETION OF TWO (2) CLASSROOMS",
+      "country": "Kenya",
+      "buyer": "NG-CDF UGUNJA CONSTITUENCY",
+      "source": "Kenya PPIP",
+      "url": "https://tenders.go.ke/tenders/316370",
+      "published": "2026-12-07 00:00:00",
+      "deadline": "2026-12-15 11:00:00",
+      "type": "Works",
+      "description": "NG-CDF/UGU /RPS/03 /2026-2027"
+    },
+    {
+      "id": "ke-ppip-316369",
+      "title": "THE PROPOSED CONSTRUCTION TO COMPLETION OF FOUR (4) DOORS PIT LATRINE ON BLACK COTTON SOIL",
+      "country": "Kenya",
+      "buyer": "NG-CDF UGUNJA CONSTITUENCY",
+      "source": "Kenya PPIP",
+      "url": "https://tenders.go.ke/tenders/316369",
+      "published": "2026-12-07 00:00:00",
+      "deadline": "2026-12-15 11:00:00",
+      "type": "Works",
+      "description": "NG-CDF/UGU /RPS/02 /2026-2027"
+    },
+    {
+      "id": "ke-ppip-316331",
+      "title": "THE PROPOSED RENOVATION TO COMPLETION OF THREE (3) CLASSROOMS",
+      "country": "Kenya",
+      "buyer": "NG-CDF UGUNJA CONSTITUENCY",
+      "source": "Kenya PPIP",
+      "url": "https://tenders.go.ke/tenders/316331",
+      "published": "2026-12-07 00:00:00",
+      "deadline": "2026-12-15 11:00:00",
+      "type": "Works",
+      "description": "NG-CDF/UGU /NPS/02 /2026-2027"
+    },
+    {
+      "id": "ke-ppip-316329",
+      "title": "THE PROPOSED CONSTRUCTION TO COMPLETION OF FOUR (4) DOORS PIT LATRINE ON BLACK COTTON SOIL",
+      "country": "Kenya",
+      "buyer": "NG-CDF UGUNJA CONSTITUENCY",
+      "source": "Kenya PPIP",
+      "url": "https://tenders.go.ke/tenders/316329",
+      "published": "2026-12-15 00:00:00",
+      "deadline": "2026-12-15 11:00:00",
+      "type": "Works",
+      "description": "NG-CDF/UGU /MPS/02 /2026-2027"
+    },
+    {
+      "id": "ke-ppip-316328",
+      "title": "PROPOSED RENOVATION TO COMPLETION OF FIVE ROOMED ADMINISTRATION BLOCK AT LWANDA PRIMARY SCHOOL IN UGUNJA CONSTITUENCY.",
+      "country": "Kenya",
+      "buyer": "NG-CDF UGUNJA CONSTITUENCY",
+      "source": "Kenya PPIP",
+      "url": "https://tenders.go.ke/tenders/316328",
+      "published": "2026-12-07 00:00:00",
+      "deadline": "2026-12-15 11:00:00",
+      "type": "Works",
+      "description": "NG-CDF/UGU /LPS/02 /2026-2027"
+    },
+    {
+      "id": "ke-ppip-316326",
+      "title": "THE PROPOSED FENCING OF FOUR (4) ACRES PIECE OF LAND WITH CONCRETE POLES, BARBED WIRE AND CHAIN-LINK AND INSTALLATION OF (1) STEEL GATE",
+      "country": "Kenya",
+      "buyer": "NG-CDF UGUNJA CONSTITUENCY",
+      "source": "Kenya PPIP",
+      "url": "https://tenders.go.ke/tenders/316326",
+      "published": "2026-12-07 00:00:00",
+      "deadline": "2026-12-15 11:00:00",
+      "type": "Works",
+      "description": "NG-CDF/UGU /APS/02 /2026-2027"
+    },
+    {
       "id": "ke-ppip-315829",
       "title": "CABRO PAVING AT KANDAHARI",
       "country": "Kenya",
@@ -3984,6 +3732,30 @@
       "deadline": "2026-12-15 22:00:00",
       "type": "Non Consultancy Services",
       "description": "KPA/007/2026-27/HSE"
+    },
+    {
+      "id": "ke-ppip-316517",
+      "title": "Proposed one off purchase of Lab equipment's at Kabazi Secondary School in Subukia Constituency",
+      "country": "Kenya",
+      "buyer": "Subukia NG-CDF",
+      "source": "Kenya PPIP",
+      "url": "https://tenders.go.ke/tenders/316517",
+      "published": "2026-12-08 00:00:00",
+      "deadline": "2026-12-16 10:00:00",
+      "type": "Goods",
+      "description": "KABAZISEC/01/LABORATORY/2026-2027"
+    },
+    {
+      "id": "ke-ppip-316516",
+      "title": "Proposed one off purchase of Lab equipments at Foresthill Secondary School in Subukia Constituency",
+      "country": "Kenya",
+      "buyer": "Subukia NG-CDF",
+      "source": "Kenya PPIP",
+      "url": "https://tenders.go.ke/tenders/316516",
+      "published": "2026-12-08 00:00:00",
+      "deadline": "2026-12-16 10:00:00",
+      "type": "Goods",
+      "description": "FORESTHILLSEC/01/LABORATORY/2026-2027"
     },
     {
       "id": "ke-ppip-315830",
@@ -4260,6 +4032,18 @@
       "deadline": "2026-12-16 10:31:00",
       "type": "Non Consultancy Services",
       "description": "CGU/FWC/T/002/2026-2027"
+    },
+    {
+      "id": "ke-ppip-316391",
+      "title": "TENDER FOR SECURITY SERVICES",
+      "country": "Kenya",
+      "buyer": "OLOOLAISER WATER AND SEWERAGE COMPANY LTD",
+      "source": "Kenya PPIP",
+      "url": "https://tenders.go.ke/tenders/316391",
+      "published": "2026-12-07 00:00:00",
+      "deadline": "2026-12-16 11:00:00",
+      "type": "Non Consultancy Services",
+      "description": "OLOWASCO/2240/0008/2026-27"
     },
     {
       "id": "ke-ppip-316251",
@@ -4670,6 +4454,18 @@
       "description": "KP1/9A.3/OT/13/FC/26-27"
     },
     {
+      "id": "ke-ppip-316487",
+      "title": "Leasing of Multi-Functional Printers\t(MFP)\tat\tEgerton\tUniversity\tMain Campus and Nakuru City Campus College",
+      "country": "Kenya",
+      "buyer": "Egerton University",
+      "source": "Kenya PPIP",
+      "url": "https://tenders.go.ke/tenders/316487",
+      "published": "2026-12-08 00:00:00",
+      "deadline": "2026-12-18 11:00:00",
+      "type": "Non Consultancy Services",
+      "description": "EU/FC/4/2026-2027"
+    },
+    {
       "id": "ke-ppip-316139",
       "title": "PROPOSED CONSTRUCTION TO COMPLETION OF KITCHEN AND RE-ROOFING OF 2 NO CLASSROOMS AND RENOVATION WORKS AT MOI SITOTWET SECONDARY AND SENIOR SCHOOL, KERICHO COUNTY",
       "country": "Kenya",
@@ -4730,6 +4526,30 @@
       "description": "UST/ONT/GENSET/04/2026-2027"
     },
     {
+      "id": "ke-ppip-316340",
+      "title": "PROPOSED CONSTRUCTION OF WORKS (DORMITORY) AT KITUMBINI CTTI CENTRE IN KASIKEU WARD",
+      "country": "Kenya",
+      "buyer": "Makueni County Government",
+      "source": "Kenya PPIP",
+      "url": "https://tenders.go.ke/tenders/316340",
+      "published": "2026-12-07 00:00:00",
+      "deadline": "2026-12-21 10:00:00",
+      "type": "Works",
+      "description": "2707820-2026/2027"
+    },
+    {
+      "id": "ke-ppip-316338",
+      "title": "PROPOSED CONSTRUCTION OF KYAU ECDE CENTRE IN UKIA WARD",
+      "country": "Kenya",
+      "buyer": "Makueni County Government",
+      "source": "Kenya PPIP",
+      "url": "https://tenders.go.ke/tenders/316338",
+      "published": "2026-12-07 00:00:00",
+      "deadline": "2026-12-21 10:00:00",
+      "type": "Works",
+      "description": "2707768-2026/2027"
+    },
+    {
       "id": "ke-ppip-316249",
       "title": "REQUEST FOR PROPOSAL FOR PROVISION OF INTERNAL AND EXTERNAL SURVEY SERVICES",
       "country": "Kenya",
@@ -4776,6 +4596,18 @@
       "deadline": "2026-12-21 10:00:00",
       "type": "Works",
       "description": "KP1/9A.2/OT/029/ID/26-27"
+    },
+    {
+      "id": "ke-ppip-316395",
+      "title": "SUPPLY AND DELIVERY OF NEW CRAWLER EXCAVATOR DIESEL AND MOTOR GRADER DIESEL",
+      "country": "Kenya",
+      "buyer": "Nyamira County Government",
+      "source": "Kenya PPIP",
+      "url": "https://tenders.go.ke/tenders/316395",
+      "published": "2026-12-07 00:00:00",
+      "deadline": "2026-12-21 10:30:00",
+      "type": "Goods",
+      "description": "CGN/T005/2026 - 2027"
     },
     {
       "id": "ke-ppip-316090",
@@ -4838,6 +4670,30 @@
       "description": "CTTC/01/2026"
     },
     {
+      "id": "ke-ppip-316454",
+      "title": "SUPPLY AND DELIVERY OF SANITARY TOWELS TO PUBLIC PRIMARY AND JUNIOR SECONDARY SCHOOLS BY LOCAL MANUFACTURERS AND AGPO CATEGORIES (YOUTH, WOMEN AND PEOPLE WITH DISABILITY-PWD).",
+      "country": "Kenya",
+      "buyer": "National Government Affirmative Action Fund",
+      "source": "Kenya PPIP",
+      "url": "https://tenders.go.ke/tenders/316454",
+      "published": "2026-12-08 00:00:00",
+      "deadline": "2026-12-22 10:00:00",
+      "type": "Goods",
+      "description": "NGAAF/NRB/TND/012/2026-2027"
+    },
+    {
+      "id": "ke-ppip-316367",
+      "title": "PROPOSED COMPLETION OF 2 NO. CLASSROOMS AT IGENA ITAMBE COMPRENSIVE SCHOOL",
+      "country": "Kenya",
+      "buyer": "KURIA EAST NG-CDF",
+      "source": "Kenya PPIP",
+      "url": "https://tenders.go.ke/tenders/316367",
+      "published": "2026-12-07 00:00:00",
+      "deadline": "2026-12-22 10:00:00",
+      "type": "Works",
+      "description": "KE/IGENA/COMPL/NG-CDF/ 26/2026-2027"
+    },
+    {
       "id": "ke-ppip-315027",
       "title": "Substation upgrade and construction of New 66kV Bays",
       "country": "Kenya",
@@ -4898,6 +4754,30 @@
       "description": "KP1/9A.2/OT/010/NM/26-27"
     },
     {
+      "id": "ke-ppip-316445",
+      "title": "SUPPLY, DELIVERY INSTALLATION AND  COMMISIONING OF  LAUNDRY MACHINE",
+      "country": "Kenya",
+      "buyer": "Laikipia County Government",
+      "source": "Kenya PPIP",
+      "url": "https://tenders.go.ke/tenders/316445",
+      "published": "2026-12-08 00:00:00",
+      "deadline": "2026-12-22 12:00:00",
+      "type": "Works",
+      "description": "LCG/A48/LHS/NCRH/001/2026-2027"
+    },
+    {
+      "id": "ke-ppip-316437",
+      "title": "SUPPLY, DELIVERY,  INSTALLATION AND COMMISSIONING FOR  COMBUSTION INCINERATOR CHAMBER",
+      "country": "Kenya",
+      "buyer": "Laikipia County Government",
+      "source": "Kenya PPIP",
+      "url": "https://tenders.go.ke/tenders/316437",
+      "published": "2026-12-08 00:00:00",
+      "deadline": "2026-12-22 12:00:00",
+      "type": "Works",
+      "description": "LCG/A48/LHS/NCRH/002/2026-2027"
+    },
+    {
       "id": "ke-ppip-312157",
       "title": "Supply, Design, Delivery, Installation, Configuration, Testing, Commissioning and Maintenance Of an Integrated Government Resource Platform (IGRP) in Three (3) Lots:  LOT 1: Integration and Interoperability Platform; LOT 2: Identity and Access Management Federation Services; LOT 3: Digital Signing and Trust Services",
       "country": "Kenya",
@@ -4920,6 +4800,30 @@
       "deadline": "2026-12-23 10:30:00",
       "type": "Works",
       "description": "CBK/072/2026-2027."
+    },
+    {
+      "id": "ke-ppip-316461",
+      "title": "Supply and installation of a vertical or horizontal multi-stage Pump to be able to deliver 100m3/hr against 200m head for Mkanda Dam Pumping station",
+      "country": "Kenya",
+      "buyer": "Kwale County Government",
+      "source": "Kenya PPIP",
+      "url": "https://tenders.go.ke/tenders/316461",
+      "published": "2026-12-08 00:00:00",
+      "deadline": "2026-12-23 11:00:00",
+      "type": "Works",
+      "description": "2709851"
+    },
+    {
+      "id": "ke-ppip-316458",
+      "title": "Supply and delivery of water chemicals",
+      "country": "Kenya",
+      "buyer": "Kwale County Government",
+      "source": "Kenya PPIP",
+      "url": "https://tenders.go.ke/tenders/316458",
+      "published": "2026-12-08 00:00:00",
+      "deadline": "2026-12-23 11:00:00",
+      "type": "Goods",
+      "description": "2709858"
     },
     {
       "id": "ke-ppip-313464",
@@ -5150,6 +5054,18 @@
       "description": "CRVWWDA/705/0022/2026-27"
     },
     {
+      "id": "ke-ppip-316444",
+      "title": "PROPOSED REFURBISHMENT OF BLOCK E BUILDING AT KENYA INSTITUTE OF HIGHWAYS AND BUILDING TECHNOLOGY FOR KENYA ENGINEERING TECHNOLOGY REGISTRATION BOARD (KETRB)",
+      "country": "Kenya",
+      "buyer": " Infrastructure",
+      "source": "Kenya PPIP",
+      "url": "https://tenders.go.ke/tenders/316444",
+      "published": "2026-12-08 00:00:00",
+      "deadline": "2027-01-07 10:00:00",
+      "type": "Works",
+      "description": "KE-SDOR-KETRB-566512-CW-RFB"
+    },
+    {
       "id": "ke-ppip-316042",
       "title": "Supply of New Automotive Starter batteries",
       "country": "Kenya",
@@ -5282,6 +5198,18 @@
       "description": "CRVWWDA/705/0024/2026-27"
     },
     {
+      "id": "ke-ppip-316324",
+      "title": "INVITATION FOR PREQUALIFICATION FOR THE PROPOSED CONSTRUCTION OF THE ENGINEERING AND SCIENCE COMPLEX FOR THE UNIVERSITY OF NAIROBI",
+      "country": "Kenya",
+      "buyer": "University of Nairobi",
+      "source": "Kenya PPIP",
+      "url": "https://tenders.go.ke/tenders/316324",
+      "published": "2026-12-07 00:00:00",
+      "deadline": "2027-01-08 10:30:00",
+      "type": "Works",
+      "description": "UON/ESC/PREQ/01/2026/2027R"
+    },
+    {
       "id": "ke-ppip-316093",
       "title": "CONSTRUCTION OF LOYEYA WATER PAN IN BARINGO COUNTY",
       "country": "Kenya",
@@ -5352,6 +5280,18 @@
       "deadline": "2027-01-11 10:00:00",
       "type": "Goods",
       "description": "KEMSA/ONT09/2026-2028"
+    },
+    {
+      "id": "ke-ppip-313367",
+      "title": "Supply, Delivery, Installation, Configuration, and Commissioning of Four (4) Enterprise Bandwidth Managers (100G Capacity) and a High-Capacity Natting Router",
+      "country": "Kenya",
+      "buyer": "ICT Authority",
+      "source": "Kenya PPIP",
+      "url": "https://tenders.go.ke/tenders/313367",
+      "published": "2026-11-17 00:00:00",
+      "deadline": "2027-01-11 10:00:00",
+      "type": "Goods",
+      "description": "KE-ICTA-580395-GO-RFB"
     },
     {
       "id": "ke-ppip-316028",
@@ -5628,6 +5568,18 @@
       "deadline": "2027-01-27 11:00:00",
       "type": "Works",
       "description": "2095348"
+    },
+    {
+      "id": "ke-ppip-316498",
+      "title": "Fabrication, Remodeling, Space Refurbishment and Supply & Delivery of Furniture & Fittings for ICT Authority’s Government Security Operation Centre (GovSOC)",
+      "country": "Kenya",
+      "buyer": "ICT Authority",
+      "source": "Kenya PPIP",
+      "url": "https://tenders.go.ke/tenders/316498",
+      "published": "2026-12-08 00:00:00",
+      "deadline": "2027-01-28 10:00:00",
+      "type": "Works",
+      "description": "KE-ICTA-583019-CW-RFB"
     },
     {
       "id": "ke-ppip-278966",
