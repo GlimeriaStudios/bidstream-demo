@@ -1,6 +1,32 @@
 {
-  "checkedAt": "2026-12-07T12:07:53.153502+00:00",
+  "checkedAt": "2026-12-08T13:41:41.167238+00:00",
   "notices": [
+    {
+      "id": "burundi-armp-4e9d162d502853033333",
+      "title": "AVIS D’APPEL D’OFFRES OUVERT INTERNATIONAL N°DNCMP/ 55/T/2026-2027 РOUR LES TRAVAUX DE STABILISATION DES RAVINS ET DES BERGES DE LA RIVIERE NTAHANGWA ET LA REHABILITATION DE L’ECOLE FONDAMENTALE MUTANGA SUD",
+      "country": "Burundi",
+      "buyer": "",
+      "source": "Burundi ARMP",
+      "url": "https://armp.gov.bi/archives/12949",
+      "published": "2026-12-08",
+      "deadline": "",
+      "type": "Travaux",
+      "description": "",
+      "language": "fr"
+    },
+    {
+      "id": "burundi-armp-134ccc3de71b46b313d3",
+      "title": "AVIS D’APPEL D’OFFRES OUVERT NATIONAL No SADANO/MATONGO/02/F/2026-2027 RELATIF A LA FOURNITURE DES ORDINATEURS ET DES IMPRIMANTES POUR ÉQUIPEMENT DE 10 BUREAUX ZONAUX DE LA COMMUNE MATONGO",
+      "country": "Burundi",
+      "buyer": "",
+      "source": "Burundi ARMP",
+      "url": "https://armp.gov.bi/archives/12943",
+      "published": "2026-12-08",
+      "deadline": "",
+      "type": "Fournitures",
+      "description": "",
+      "language": "fr"
+    },
     {
       "id": "burundi-armp-ffc8ada2434f0fda84b5",
       "title": "APPEL D’OFFRES OUVERT NATIONAL Nᵒ DNCMP/336/F/2026-2027 POUR LA FOURNITURE DES PHOTOCOPIEUSES À LA MUTUELLE DE LA FONCTION PUBLIQUE.",
@@ -1649,19 +1675,6 @@
       "published": "2026-10-26",
       "deadline": "",
       "type": "Travaux",
-      "description": "",
-      "language": "fr"
-    },
-    {
-      "id": "burundi-armp-ffca45d6539eddf6e5e2",
-      "title": "AVIS D’APPEL D’OFFRES OUVERT NATIONAL Nᵒ DNCMP/248/F/2026-2027 FOURNITURE POUR LA DU MATÉRIEL DE BUREAU ET INFORMATIQUE À LA CAMEBU",
-      "country": "Burundi",
-      "buyer": "",
-      "source": "Burundi ARMP",
-      "url": "https://armp.gov.bi/archives/12356",
-      "published": "2026-10-23",
-      "deadline": "",
-      "type": "Fournitures",
       "description": "",
       "language": "fr"
     }
