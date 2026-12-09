@@ -1,6 +1,19 @@
 {
-  "checkedAt": "2026-12-08T13:41:51.432679+00:00",
+  "checkedAt": "2026-12-09T15:31:16.064714+00:00",
   "notices": [
+    {
+      "id": "zambia-zppa-c549b0016a280c06dcd6",
+      "title": "Tender for the proposed completion of Construction of 4No. Semi-Detached Two Bedroom Staff Houses in Choma, Southern Province, for the Zambia Revenue Authority",
+      "country": "Zambia",
+      "buyer": "",
+      "source": "Zambia ZPPA",
+      "url": "https://eprocure.zppa.org.zm/epps/notices/viewPublishedContractNotice.do?resourceId=33562855&documentId=33565305&noticeType=302&extId=33565302&lang=en&noticeId=33565302&isNational=false",
+      "published": "2026-12-09",
+      "deadline": "",
+      "type": "Tender notice",
+      "description": "",
+      "language": ""
+    },
     {
       "id": "zambia-zppa-ee6a88a82d255de26c2e",
       "title": "TENDER FOR SUPPLY CONSTRUCTION /INSTALLATION AND COMMISSIONING OF A PHOTOVOLTAIC (PV) SOLAR POWER SYSTEM",
@@ -8,32 +21,6 @@
       "buyer": "",
       "source": "Zambia ZPPA",
       "url": "https://eprocure.zppa.org.zm/epps/notices/viewPublishedContractNotice.do?resourceId=33463076&documentId=33503171&noticeType=302&extId=33503168&lang=en&noticeId=33503168&isNational=false",
-      "published": "2026-12-08",
-      "deadline": "",
-      "type": "Tender notice",
-      "description": "",
-      "language": ""
-    },
-    {
-      "id": "zambia-zppa-52be331cb2f01e4367bd",
-      "title": "Tender for the rehabilitation and refurbishment of Office Building Located at Subdivision No. AB12 of Subdivision No. 265 of Farm no.609, located in Roma Commercial Park",
-      "country": "Zambia",
-      "buyer": "",
-      "source": "Zambia ZPPA",
-      "url": "https://eprocure.zppa.org.zm/epps/notices/viewPublishedContractNotice.do?resourceId=33506514&documentId=33508591&noticeType=302&extId=33508588&lang=en&noticeId=33508588&isNational=false",
-      "published": "2026-12-08",
-      "deadline": "",
-      "type": "Tender notice",
-      "description": "",
-      "language": ""
-    },
-    {
-      "id": "zambia-zppa-3b60bd0d504fa4b3587a",
-      "title": "TENDER: PROCUREMENT OF CONSTRUCTION OF A CLASSROOM BLOCK",
-      "country": "Zambia",
-      "buyer": "",
-      "source": "Zambia ZPPA",
-      "url": "https://eprocure.zppa.org.zm/epps/notices/viewPublishedContractNotice.do?resourceId=33433617&documentId=33496341&noticeType=302&extId=33496338&lang=en&noticeId=33496338&isNational=false",
       "published": "2026-12-08",
       "deadline": "",
       "type": "Tender notice",

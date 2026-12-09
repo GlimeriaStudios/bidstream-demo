@@ -1,6 +1,71 @@
 {
-  "checkedAt": "2026-12-08T13:41:41.167238+00:00",
+  "checkedAt": "2026-12-09T15:30:55.974955+00:00",
   "notices": [
+    {
+      "id": "burundi-armp-5765f24af422353ce538",
+      "title": "D’APPEL D’OFFRES OUVERT NATIONAL NODNCMP/75/S/2026-2027 RELATIF AURECRUTEMENT D’UNE MAISON DE GARDIENNAGE (RELANCE)",
+      "country": "Burundi",
+      "buyer": "",
+      "source": "Burundi ARMP",
+      "url": "https://armp.gov.bi/archives/12975",
+      "published": "2026-12-09",
+      "deadline": "",
+      "type": "Services",
+      "description": "",
+      "language": "fr"
+    },
+    {
+      "id": "burundi-armp-6dd2583525174d1b4c96",
+      "title": "AVIS D’APPEL D’OFFRES OUVERT NATIONAL N°DNCMP/341/F/2026-2027 POUR FOURNITURE ET INSTALLATION DE MATERIELS INFORMATIQUE A LA CPLR",
+      "country": "Burundi",
+      "buyer": "",
+      "source": "Burundi ARMP",
+      "url": "https://armp.gov.bi/archives/12980",
+      "published": "2026-12-09",
+      "deadline": "",
+      "type": "Fournitures",
+      "description": "",
+      "language": "fr"
+    },
+    {
+      "id": "burundi-armp-dcc4b2fc7ce2c379d630",
+      "title": "AVIS D’APPEL D’OFFRES OUVERT NATIONAL N°SADANO/MATANA/07/F/2026-2027 POUR LA PRODUCTION, LA FOURNITURE, LE TRANSPORT ET LA LIVRAISON DE 150.000 PLANTS AGROFORESTIERSDESTINÉS AUX QUINZE (15) ZONES DE LA COMMUNE MATANA",
+      "country": "Burundi",
+      "buyer": "",
+      "source": "Burundi ARMP",
+      "url": "https://armp.gov.bi/archives/12967",
+      "published": "2026-12-09",
+      "deadline": "",
+      "type": "Fournitures",
+      "description": "",
+      "language": "fr"
+    },
+    {
+      "id": "burundi-armp-db8244b65db10ce76e7d",
+      "title": "AVIS D’APPEL D’OFFRES OUVERT NATIONAL N°SADANO/MATANA/06/F/2026-2027 RELATIF A LA FOURNITURE DE 225. 000PLANTS D’AVOCATIERS GREFFES POUR LA SAISON CULTURALE 2026 -2027 DESTINES A DISTRIBUER DANS TOUTES LES ZONES DE LA COMMUNE MATANA EN PROVINCE DE BURUNGA.",
+      "country": "Burundi",
+      "buyer": "",
+      "source": "Burundi ARMP",
+      "url": "https://armp.gov.bi/archives/12964",
+      "published": "2026-12-09",
+      "deadline": "",
+      "type": "Fournitures",
+      "description": "",
+      "language": "fr"
+    },
+    {
+      "id": "burundi-armp-23db48843cb2251eee81",
+      "title": "AVIS D’APPEL D’OFFRES OUVERT NATIONAL N° DNCMP/352/F/2026-2027 RELATIF A LA FOURNITURE DES SEMENCES D’ANIMAUX D’ELEVAGE PERFORMANT",
+      "country": "Burundi",
+      "buyer": "",
+      "source": "Burundi ARMP",
+      "url": "https://armp.gov.bi/archives/12953",
+      "published": "2026-12-08",
+      "deadline": "",
+      "type": "Fournitures",
+      "description": "",
+      "language": "fr"
+    },
     {
       "id": "burundi-armp-4e9d162d502853033333",
       "title": "AVIS D’APPEL D’OFFRES OUVERT INTERNATIONAL N°DNCMP/ 55/T/2026-2027 РOUR LES TRAVAUX DE STABILISATION DES RAVINS ET DES BERGES DE LA RIVIERE NTAHANGWA ET LA REHABILITATION DE L’ECOLE FONDAMENTALE MUTANGA SUD",

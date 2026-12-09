@@ -1,6 +1,84 @@
 {
-  "checkedAt": "2026-12-08T13:41:33.599393+00:00",
+  "checkedAt": "2026-12-09T15:30:48.966711+00:00",
   "notices": [
+    {
+      "id": "malawi-ppda-901746e111d931926c84",
+      "title": "PROVISION OF SECURITY CATERING AND SERVICES",
+      "country": "Malawi",
+      "buyer": "Zomba Mental Hospital",
+      "source": "Malawi PPDA",
+      "url": "https://ppda.mw/storage/documents/opentenders/ADVERT%20FOR%2027-28FY.pdf",
+      "published": "2026-12-09",
+      "deadline": "2027-01-14",
+      "type": "Tender notice",
+      "description": "ZMH/NCB/ADVERT/28/01",
+      "language": ""
+    },
+    {
+      "id": "malawi-ppda-bfb12ceedbf53d8a1a69",
+      "title": "Supply and delivery of Tablets",
+      "country": "Malawi",
+      "buyer": "University of Malawi",
+      "source": "Malawi PPDA",
+      "url": "https://ppda.mw/storage/documents/opentenders/RFQ%20tablets%20G05-12-26.pdf",
+      "published": "2026-12-09",
+      "deadline": "2026-12-14",
+      "type": "Tender notice",
+      "description": "G05-12-26",
+      "language": ""
+    },
+    {
+      "id": "malawi-ppda-69d752543892271e87cf",
+      "title": "SUPPLY AND DELIVERY OF TABLETS AND CAPSULES NORMAL",
+      "country": "Malawi",
+      "buyer": "National Cancer Centre",
+      "source": "Malawi PPDA",
+      "url": "https://ppda.mw/storage/documents/opentenders/RFQ%20%20058%20Cancer%20Medication%20Tablets%20and%20Capsules.pdf",
+      "published": "2026-12-09",
+      "deadline": "2026-12-14",
+      "type": "Tender notice",
+      "description": "031/IPDC/NCC/G/ 26-27/058",
+      "language": ""
+    },
+    {
+      "id": "malawi-ppda-84595d01ffa8f816a390",
+      "title": "PROCUREMENT OF FURNITURE FOR MCHINJI DISTRICT COUNCIL UNDER RCDF",
+      "country": "Malawi",
+      "buyer": "Mchinji District Council",
+      "source": "Malawi PPDA",
+      "url": "https://ppda.mw/storage/documents/opentenders/RFQ%20for%20ADMIN%20Constituency%20Staff%20Furniture%20and%20Office%20Equipment%20.pdf",
+      "published": "2026-12-08",
+      "deadline": "2026-12-15",
+      "type": "Tender notice",
+      "description": "MCDC-IPDC-HQTRS-DOF-PFOE-2627-4115",
+      "language": ""
+    },
+    {
+      "id": "malawi-ppda-b4b70f22b1d4888fd300",
+      "title": "PROCUREMENT OF OFFICE EQUIPMENT FOR MCHINJI DISTRICT COUNCIL UNDER RCDF",
+      "country": "Malawi",
+      "buyer": "Mchinji District Council",
+      "source": "Malawi PPDA",
+      "url": "https://ppda.mw/storage/documents/opentenders/RFQ%20for%20ADMIN%20Desktops%20and%20Multifunctional%20Printer.pdf",
+      "published": "2026-12-08",
+      "deadline": "2026-12-15",
+      "type": "Tender notice",
+      "description": "MCDC-IPDC-HQTRS-DOF-PFOE-2627-4115",
+      "language": ""
+    },
+    {
+      "id": "malawi-ppda-2dfb8570929b5d872b62",
+      "title": "PERSONAL PROTECTIVE EQUIPMENT FOR THE CDF SUPERVISING TEAM",
+      "country": "Malawi",
+      "buyer": "Blantyre City Council",
+      "source": "Malawi PPDA",
+      "url": "https://ppda.mw/storage/documents/opentenders/ADVERT%20FOR%20PERSONAL%20PROTECTIVE%20EQUIPMENT%20FOR%20CDF%20SUPERVISING%20TEAM-%20DECEMBER%202026.pdf",
+      "published": "2026-12-08",
+      "deadline": "2026-12-14",
+      "type": "Tender notice",
+      "description": "Bcc/Goods/01/12/01",
+      "language": ""
+    },
     {
       "id": "malawi-ppda-1cff1cf9e090cc22ccbe",
       "title": "procurement of office materials",
@@ -64,19 +142,6 @@
       "deadline": "2026-12-10",
       "type": "Tender notice",
       "description": "SDH/HEALTH/SURGICALS/PAYING/IPDC/2026/27/207",
-      "language": ""
-    },
-    {
-      "id": "malawi-ppda-0f95c31a0465caab4ae3",
-      "title": "Supply and Delivery of Motor Vehicle tyres..",
-      "country": "Malawi",
-      "buyer": "Malawi Energy Regulatory Authority (MERA)",
-      "source": "Malawi PPDA",
-      "url": "https://ppda.mw/storage/documents/opentenders/Supply%20and%20delivery%20of%20Motor%20vehicle%20tyres-%2059SC%2011.pdf",
-      "published": "2026-12-05",
-      "deadline": "2026-12-09",
-      "type": "Tender notice",
-      "description": "MERA/ADM/MV- /TYR//12/26",
       "language": ""
     },
     {
@@ -301,19 +366,6 @@
       "language": ""
     },
     {
-      "id": "malawi-ppda-65b2c5594dd525abfebd",
-      "title": "Supply and delivery of Motor Vehicle - Station Wagon 7 Seater",
-      "country": "Malawi",
-      "buyer": "Civil Aviation Authority",
-      "source": "Malawi PPDA",
-      "url": "https://ppda.mw/storage/documents/opentenders/Advert.pdf",
-      "published": "2026-11-09",
-      "deadline": "2026-12-09",
-      "type": "Tender notice",
-      "description": "CAA/IPDC/2026-2027/03",
-      "language": ""
-    },
-    {
       "id": "malawi-ppda-f42d4847c8c2174a3edf",
       "title": "RENOVATION AND UPGRADING OF VOLUNTARY MEDICAL MALE CIRCUMCISION ROOMS TO MINOR THEATRE",
       "country": "Malawi",
@@ -324,19 +376,6 @@
       "deadline": "2026-12-11",
       "type": "Tender notice",
       "description": "MOH/NCB/W/GF/TBHIV/2026/002",
-      "language": ""
-    },
-    {
-      "id": "malawi-ppda-1d992651ec8fc51aec0f",
-      "title": "SUPPLY AND DELIVERY OF SOLID WASTE COLLECTION VEHICLE",
-      "country": "Malawi",
-      "buyer": "Mangochi Town Council",
-      "source": "Malawi PPDA",
-      "url": "https://ppda.mw/storage/documents/opentenders/ADVERT%202026-2027%20CDF%20MOTOR%20VEHICLE%20.pdf",
-      "published": "2026-11-19",
-      "deadline": "2026-12-09",
-      "type": "Tender notice",
-      "description": "MHMC/CDF/G/2026-2027/001",
       "language": ""
     }
   ]
