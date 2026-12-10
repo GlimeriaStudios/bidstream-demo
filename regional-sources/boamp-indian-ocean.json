@@ -1,6 +1,32 @@
 {
-  "checkedAt": "2026-12-09T15:31:27.211573+00:00",
+  "checkedAt": "2026-12-10T17:19:31.738026+00:00",
   "notices": [
+    {
+      "id": "boamp-indian-ocean-a088cd256eb12fbb3553",
+      "title": "Fourniture de bambous pour la construction du lycée polyvalent Tani Malandi de Chirongui",
+      "country": "Réunion, Mayotte",
+      "buyer": "RECT- 976",
+      "source": "BOAMP Indian Ocean",
+      "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-118696",
+      "published": "2026-12-10",
+      "deadline": "2027-01-29T09:00:00+00:00",
+      "type": "Tender notice",
+      "description": "BOAMP / DILA 26-118696",
+      "language": "fr"
+    },
+    {
+      "id": "boamp-indian-ocean-77f2ae59634fc19efc4c",
+      "title": "Marché de service d'assurance",
+      "country": "Réunion",
+      "buyer": "CIREST : Communauté Intercommunale Réunion EST (974)",
+      "source": "BOAMP Indian Ocean",
+      "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-118902",
+      "published": "2026-12-10",
+      "deadline": "2027-01-15T08:00:00+00:00",
+      "type": "Tender notice",
+      "description": "BOAMP / DILA 26-118902",
+      "language": "fr"
+    },
     {
       "id": "boamp-indian-ocean-c8d07fc95985b8a45a97",
       "title": "TRAVAUX D'AMÉNAGEMENT D'UN PRÉAU OUVERT POUR LA CRÉATION DE BUREAUX AU G.H.E.R/ OPÉRATION \"B0\"",
@@ -288,19 +314,6 @@
       "language": "fr"
     },
     {
-      "id": "boamp-indian-ocean-5d993f96121b94392e88",
-      "title": "FOURNITURES ET PRESTATIONS DE SERVICES POUR L'ORGANISATION DE MIEL VERT 2027 - 2EME PROCEDURE",
-      "country": "Réunion",
-      "buyer": "COMMUNE DU TAMPON",
-      "source": "BOAMP Indian Ocean",
-      "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-116238",
-      "published": "2026-12-02",
-      "deadline": "2026-12-10T08:00:00+00:00",
-      "type": "Tender notice",
-      "description": "BOAMP / DILA 26-116238",
-      "language": "fr"
-    },
-    {
       "id": "boamp-indian-ocean-ab2b07eb93fb737aeee7",
       "title": "Nettoyage courant et désinfection des locaux, des sanitaires, du mobilier, des équipements et des vitrages au sein du Collège de Dembéni",
       "country": "Réunion, Mayotte",
@@ -522,19 +535,6 @@
       "language": "fr"
     },
     {
-      "id": "boamp-indian-ocean-96368e3b27eb028dbfad",
-      "title": "Marché d’acquisition d’équipements de laboratoire",
-      "country": "Réunion",
-      "buyer": "DEPARTEMENT DE LA REUNION",
-      "source": "BOAMP Indian Ocean",
-      "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-114816",
-      "published": "2026-11-27",
-      "deadline": "2026-12-10T11:00:00+00:00",
-      "type": "Tender notice",
-      "description": "BOAMP / DILA 26-114816",
-      "language": "fr"
-    },
-    {
       "id": "boamp-indian-ocean-52686eed6c8f1b343002",
       "title": "37RN26 | MAYOTTE (976) – DZAOUDZI - Camp des Badamiers - Construction d'un hangar de stockage - Marché global sectoriel - Phase candidature",
       "country": "Réunion, Mayotte",
@@ -753,19 +753,6 @@
       "deadline": "2026-12-18T12:00:00+00:00",
       "type": "Tender notice",
       "description": "BOAMP / DILA 26-113887",
-      "language": "fr"
-    },
-    {
-      "id": "boamp-indian-ocean-344f6e7e550ddb6842b6",
-      "title": "L'organisation des transports, hébergements, prestations de restauration définies par lot, déplacements terrestres, visites réservables, assurances et assistance pour 3 mobilités collectives d’élèves",
-      "country": "Réunion",
-      "buyer": "College Edmond Albius",
-      "source": "BOAMP Indian Ocean",
-      "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-113228",
-      "published": "2026-11-23",
-      "deadline": "2026-12-09T17:00:00+00:00",
-      "type": "Tender notice",
-      "description": "BOAMP / DILA 26-113228",
       "language": "fr"
     },
     {
@@ -1198,19 +1185,6 @@
       "language": "fr"
     },
     {
-      "id": "boamp-indian-ocean-dcb9a0b88b284a68756f",
-      "title": "Réparation des fuites sur les réseaux d'Eau Glacée en électrozingués du Bâtiment L (hors R+2 au R+5)",
-      "country": "Réunion",
-      "buyer": "Chu Sud Réunion",
-      "source": "BOAMP Indian Ocean",
-      "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-109676",
-      "published": "2026-11-12",
-      "deadline": "2026-12-10T12:00:00+00:00",
-      "type": "Tender notice",
-      "description": "BOAMP / DILA 26-109676",
-      "language": "fr"
-    },
-    {
       "id": "boamp-indian-ocean-d63a6ea4d9503f9bb231",
       "title": "FOURNITURE ET LIVRAISON D’HELIUM POUR LA DIRECTION INTERREGIONALE OCEAN INDIEN (DIROI) DE METEO – FRANCE",
       "country": "Réunion",
@@ -1263,32 +1237,6 @@
       "language": "fr"
     },
     {
-      "id": "boamp-indian-ocean-948053db9dd8002ef7ef",
-      "title": "TRAVAUX D'AMENAGEMENT ET DE REFECTION DE VOIRIE",
-      "country": "Réunion",
-      "buyer": "Commune de Saint-Denis",
-      "source": "BOAMP Indian Ocean",
-      "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-108628",
-      "published": "2026-11-10",
-      "deadline": "2026-12-10T11:00:00+00:00",
-      "type": "Tender notice",
-      "description": "BOAMP / DILA 26-108628",
-      "language": "fr"
-    },
-    {
-      "id": "boamp-indian-ocean-13d34b5175aad7bafc0f",
-      "title": "Marché ordinaire de prestation de coordination, animation et gestion du dispositif d’intervenants sociaux en commissariat et gendarmerie pour le Département de La Réunion",
-      "country": "Réunion",
-      "buyer": "DEPARTEMENT DE LA REUNION",
-      "source": "BOAMP Indian Ocean",
-      "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-108650",
-      "published": "2026-11-10",
-      "deadline": "2026-12-10T11:00:00+00:00",
-      "type": "Tender notice",
-      "description": "BOAMP / DILA 26-108650",
-      "language": "fr"
-    },
-    {
       "id": "boamp-indian-ocean-8de8c8ef514788015192",
       "title": "Marché de gestion des services de la Fourrière Animale Intercommunale (Y compris la capture des chiens et chats errants et ramassage des chiens et chats morts)",
       "country": "Réunion",
@@ -1315,19 +1263,6 @@
       "language": "fr"
     },
     {
-      "id": "boamp-indian-ocean-3635c0032cff0e65c033",
-      "title": "PRESTATIONS DE VOYAGES EN SUEDE ET EN ITALIE DANS LE CADRE DU PROGRAMME ERASMUS+ 2026/2027",
-      "country": "Réunion",
-      "buyer": "Mairie de St-Philippe",
-      "source": "BOAMP Indian Ocean",
-      "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-109263",
-      "published": "2026-11-10",
-      "deadline": "2026-12-09T16:00:00+00:00",
-      "type": "Tender notice",
-      "description": "BOAMP / DILA 26-109263",
-      "language": "fr"
-    },
-    {
       "id": "boamp-indian-ocean-c6b369b5ccd1199d5874",
       "title": "MISSIONS DE MAITRISES D'OEUVRE RELATIVES AUX TRAVAUX DES RESEAUX HUMIDES",
       "country": "Réunion",
@@ -1338,19 +1273,6 @@
       "deadline": "2026-12-11T08:00:00+00:00",
       "type": "Tender notice",
       "description": "BOAMP / DILA 26-108018",
-      "language": "fr"
-    },
-    {
-      "id": "boamp-indian-ocean-83f6473ee7a71c8f461e",
-      "title": "Services de télécommunications voix et données: téléphonie mobile, usages voix et données.",
-      "country": "Réunion",
-      "buyer": "COMMUNE DE SAINT-LEU",
-      "source": "BOAMP Indian Ocean",
-      "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-107004",
-      "published": "2026-11-05",
-      "deadline": "2026-12-10T08:00:00+00:00",
-      "type": "Tender notice",
-      "description": "BOAMP / DILA 26-107004",
       "language": "fr"
     },
     {
@@ -1442,6 +1364,58 @@
       "deadline": "2028-05-19T09:00:00+00:00",
       "type": "Tender notice",
       "description": "BOAMP / DILA 24-31969",
+      "language": "fr"
+    },
+    {
+      "id": "boamp-indian-ocean-9c34353689fb690733cb",
+      "title": "Marché de maîtrise d'œuvre pour l'aménagement des espaces publics, du secteur la Geôle dans le cadre du Nouveau Programme de Renouvellement Urbain de Kawéni à Mamoudzou",
+      "country": "Mayotte",
+      "buyer": "Ville de Mamoudzou (976)",
+      "source": "BOAMP Indian Ocean",
+      "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-118897",
+      "published": "2026-12-10",
+      "deadline": "2027-02-03T09:00:00+00:00",
+      "type": "Tender notice",
+      "description": "BOAMP / DILA 26-118897",
+      "language": "fr"
+    },
+    {
+      "id": "boamp-indian-ocean-9f5a3df66fccd766276c",
+      "title": "Marché de maîtrise d'oeuvre pour la rénovation des cinq établissements scolaires de la commune de Bandraboua endommagés par le cyclone Chido",
+      "country": "Mayotte",
+      "buyer": "Commune de Bandraboua",
+      "source": "BOAMP Indian Ocean",
+      "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-118921",
+      "published": "2026-12-10",
+      "deadline": "2027-01-18T09:00:00+00:00",
+      "type": "Tender notice",
+      "description": "BOAMP / DILA 26-118921",
+      "language": "fr"
+    },
+    {
+      "id": "boamp-indian-ocean-0d280611f7c192bc6a15",
+      "title": "Mission de maîtrise d'œuvre pour la création d'un réseau de transfert des eaux usées du futur pôle d'échange multimodal de Musical Plage",
+      "country": "Mayotte",
+      "buyer": "Communauté de Communes du Sud (976)",
+      "source": "BOAMP Indian Ocean",
+      "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-119386",
+      "published": "2026-12-10",
+      "deadline": "2027-01-22T17:00:00+00:00",
+      "type": "Tender notice",
+      "description": "BOAMP / DILA 26-119386",
+      "language": "fr"
+    },
+    {
+      "id": "boamp-indian-ocean-061e58c77fe3e61fb147",
+      "title": "remise en état de la nouvelle caserne de Pamandzi suite au passage du cyclone chido",
+      "country": "Mayotte",
+      "buyer": "SDIS (976)",
+      "source": "BOAMP Indian Ocean",
+      "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-119527",
+      "published": "2026-12-10",
+      "deadline": "2027-01-15T12:00:00+00:00",
+      "type": "Tender notice",
+      "description": "BOAMP / DILA 26-119527",
       "language": "fr"
     },
     {
@@ -1975,19 +1949,6 @@
       "deadline": "2026-12-24T09:00:00+00:00",
       "type": "Tender notice",
       "description": "BOAMP / DILA 26-110664",
-      "language": "fr"
-    },
-    {
-      "id": "boamp-indian-ocean-fa4711ffe1a8e244eeac",
-      "title": "Marché d'exploitation des quais de transfert de déchets",
-      "country": "Mayotte",
-      "buyer": "SIDEVAM (976)",
-      "source": "BOAMP Indian Ocean",
-      "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-110144",
-      "published": "2026-11-14",
-      "deadline": "2026-12-10T11:00:00+00:00",
-      "type": "Tender notice",
-      "description": "BOAMP / DILA 26-110144",
       "language": "fr"
     },
     {

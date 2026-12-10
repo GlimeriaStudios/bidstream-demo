@@ -1,6 +1,45 @@
 {
-  "checkedAt": "2026-12-09T15:30:48.966711+00:00",
+  "checkedAt": "2026-12-10T17:19:01.222108+00:00",
   "notices": [
+    {
+      "id": "malawi-ppda-764671baa5038e80c2c3",
+      "title": "Supply and Delivery of refreshments and consumables for 2026-2027 season agricultural production",
+      "country": "Malawi",
+      "buyer": "Mchinji District Council",
+      "source": "Malawi PPDA",
+      "url": "https://ppda.mw/storage/documents/opentenders/RFQ%20for%20AGRICULTURE%20refreshments%20October%20for%20APES%20report.pdf",
+      "published": "2026-12-10",
+      "deadline": "2026-12-17",
+      "type": "Tender notice",
+      "description": "MCDC-IPDC-DOA-FNS-2627-01-2402",
+      "language": ""
+    },
+    {
+      "id": "malawi-ppda-e2a53763b736484f3b34",
+      "title": "Supply and Delivery of Toner..",
+      "country": "Malawi",
+      "buyer": "Malawi Energy Regulatory Authority (MERA)",
+      "source": "Malawi PPDA",
+      "url": "https://ppda.mw/storage/documents/opentenders/RFQ%20for%20Goods%20STATIONERY%2010.12.2026.pdf",
+      "published": "2026-12-10",
+      "deadline": "2026-12-15",
+      "type": "Tender notice",
+      "description": "MERA2/12/EA-TON/26",
+      "language": ""
+    },
+    {
+      "id": "malawi-ppda-e47d927084ef4bbd3b9a",
+      "title": "Provision, Installation and repair of Minor Electrical General Works Maintenances for the Accountant General Headquarters.",
+      "country": "Malawi",
+      "buyer": "Accountant General Department",
+      "source": "Malawi PPDA",
+      "url": "https://ppda.mw/storage/documents/opentenders/Specific%20Bidding%20Document%20for%20Request%20For%20Quatation%20for%20Minor%20Electrical%20Works-doc.pdf",
+      "published": "2026-12-10",
+      "deadline": "2027-01-06",
+      "type": "Tender notice",
+      "description": "AGD/IPDC/2026-27/EM/12/01",
+      "language": ""
+    },
     {
       "id": "malawi-ppda-901746e111d931926c84",
       "title": "PROVISION OF SECURITY CATERING AND SERVICES",
@@ -38,6 +77,110 @@
       "deadline": "2026-12-14",
       "type": "Tender notice",
       "description": "031/IPDC/NCC/G/ 26-27/058",
+      "language": ""
+    },
+    {
+      "id": "malawi-ppda-aee273595b338c88371c",
+      "title": "SUPPLY AND DELIVERY OF DRUG",
+      "country": "Malawi",
+      "buyer": "National Cancer Centre",
+      "source": "Malawi PPDA",
+      "url": "https://ppda.mw/storage/documents/opentenders/RFQ%20060%20Tablets%20and%20Capsules.pdf",
+      "published": "2026-12-09",
+      "deadline": "2026-12-14",
+      "type": "Tender notice",
+      "description": "031/IPDC/NCC/G/ 26-27/060",
+      "language": ""
+    },
+    {
+      "id": "malawi-ppda-5f63944c15158904c8e7",
+      "title": "SUPPLY AND DELIVERY OF DRUG 1",
+      "country": "Malawi",
+      "buyer": "National Cancer Centre",
+      "source": "Malawi PPDA",
+      "url": "https://ppda.mw/storage/documents/opentenders/RFQ%20064%20Geranical%20^0%20Injections.pdf",
+      "published": "2026-12-09",
+      "deadline": "2026-12-14",
+      "type": "Tender notice",
+      "description": "031/IPDC/NCC/G/ 26-27/064",
+      "language": ""
+    },
+    {
+      "id": "malawi-ppda-fed6656473eb75c8fa94",
+      "title": "SUPPLY AND DELIVERY OF DRUG 2",
+      "country": "Malawi",
+      "buyer": "National Cancer Centre",
+      "source": "Malawi PPDA",
+      "url": "https://ppda.mw/storage/documents/opentenders/RFQ%20068%20Surgical%20Accessories.pdf",
+      "published": "2026-12-09",
+      "deadline": "2026-12-14",
+      "type": "Tender notice",
+      "description": "031/IPDC/NCC/G/ 26-27/068",
+      "language": ""
+    },
+    {
+      "id": "malawi-ppda-23becadeb9840893307d",
+      "title": "SUPPLY AND DELIVERY OF DRUG 3",
+      "country": "Malawi",
+      "buyer": "National Cancer Centre",
+      "source": "Malawi PPDA",
+      "url": "https://ppda.mw/storage/documents/opentenders/RFQ%20070%20Cancer%20Medication%20%20tablets%20and%20capsules.pdf",
+      "published": "2026-12-09",
+      "deadline": "2026-12-14",
+      "type": "Tender notice",
+      "description": "031/IPDC/NCC/G/ 26-27/070",
+      "language": ""
+    },
+    {
+      "id": "malawi-ppda-aaa0a9f48614bbbace71",
+      "title": "SUPPLY AND DELIVERY OF DRUG 4",
+      "country": "Malawi",
+      "buyer": "National Cancer Centre",
+      "source": "Malawi PPDA",
+      "url": "https://ppda.mw/storage/documents/opentenders/RFQ%20072%20Cancer%20Medication%20%20injections.pdf",
+      "published": "2026-12-09",
+      "deadline": "2026-12-14",
+      "type": "Tender notice",
+      "description": "031/IPDC/NCC/G/ 26-27/072",
+      "language": ""
+    },
+    {
+      "id": "malawi-ppda-473e62af81f1cc8df81c",
+      "title": "SUPPLY AND DELIVERY OF DRUG 5",
+      "country": "Malawi",
+      "buyer": "National Cancer Centre",
+      "source": "Malawi PPDA",
+      "url": "https://ppda.mw/storage/documents/opentenders/RFQ%20073%20Cancer%20Medication%20%20lab%20leagents%20and%20Laboratory%20items.pdf",
+      "published": "2026-12-09",
+      "deadline": "2026-12-14",
+      "type": "Tender notice",
+      "description": "031/IPDC/NCC/G/ 26-27/073",
+      "language": ""
+    },
+    {
+      "id": "malawi-ppda-8702c9782b11a83f6fb6",
+      "title": "SUPPLY AND DELIVERY OF DRUG 6",
+      "country": "Malawi",
+      "buyer": "National Cancer Centre",
+      "source": "Malawi PPDA",
+      "url": "https://ppda.mw/storage/documents/opentenders/RFQ%20074%20Cancer%20Medication%20%20lab%20leagents%20and%20Laboratory%20items.pdf",
+      "published": "2026-12-09",
+      "deadline": "2026-12-14",
+      "type": "Tender notice",
+      "description": "031/IPDC/NCC/G/ 26-27/074",
+      "language": ""
+    },
+    {
+      "id": "malawi-ppda-ae54d77b8aef5213a7ec",
+      "title": "SUPPLY AND DELIVERY OF DRUG 7",
+      "country": "Malawi",
+      "buyer": "National Cancer Centre",
+      "source": "Malawi PPDA",
+      "url": "https://ppda.mw/storage/documents/opentenders/RFQ%20%20061%20Cancer%20Medication%20Tablets%20and%20Capsules%20-%20Copy.pdf",
+      "published": "2026-12-09",
+      "deadline": "2026-12-14",
+      "type": "Tender notice",
+      "description": "031/IPDC/NCC/G/ 26-27/061",
       "language": ""
     },
     {
@@ -119,29 +262,16 @@
       "language": ""
     },
     {
-      "id": "malawi-ppda-9441fe9fbe73d3d67811",
-      "title": "SUPPLY AND DELIVERY OF DRUGS/SURGICALS FOR SALIMA DISTRICT HOSPITAL",
+      "id": "malawi-ppda-3bc9df0074ea9d784010",
+      "title": "Supply and Delivery of Various Goods for Re-Sale in Duty Free Shops at Kamuzu International Airport and Bakili Muluzi International Airport under Framework Agreements",
       "country": "Malawi",
-      "buyer": "Salima District Council",
+      "buyer": "Airport Development Limited- ADL",
       "source": "Malawi PPDA",
-      "url": "https://ppda.mw/storage/documents/opentenders/RFQ%20FOR%20DRUGS%20%20DECEMBER%20ORT.pdf",
-      "published": "2026-12-06",
-      "deadline": "2026-12-10",
+      "url": "https://ppda.mw/storage/documents/opentenders/Advertisement-%20Framework%20Agreements%20Duty%20Free%20Shops%20ADL.pdf",
+      "published": "2026-12-07",
+      "deadline": "2027-01-19",
       "type": "Tender notice",
-      "description": "SDH/HEALTH/DRUGS/SURGICALS/ORT/IPDC/2026/27/206",
-      "language": ""
-    },
-    {
-      "id": "malawi-ppda-94dc3ccd3b5f5a393bbf",
-      "title": "SUPPLY AND DELIVERY OF SURGICALS FOR SALIMA DISTRICT HOSPITAL-PAYING WARD",
-      "country": "Malawi",
-      "buyer": "Salima District Council",
-      "source": "Malawi PPDA",
-      "url": "https://ppda.mw/storage/documents/opentenders/RFQ%20FOR%20SURGICALS-%20%20PAYING%20WARD.pdf",
-      "published": "2026-12-06",
-      "deadline": "2026-12-10",
-      "type": "Tender notice",
-      "description": "SDH/HEALTH/SURGICALS/PAYING/IPDC/2026/27/207",
+      "description": "ADL/NCB/Goods/2026-27/03",
       "language": ""
     },
     {
@@ -155,19 +285,6 @@
       "deadline": "2026-12-22",
       "type": "Tender notice",
       "description": "MJDC/IPDC/2627/04/RCDF",
-      "language": ""
-    },
-    {
-      "id": "malawi-ppda-49d9bb015b70f2b5f634",
-      "title": "PROCUREMENT OF DESK TOP COMPUTER SETS",
-      "country": "Malawi",
-      "buyer": "Nkhotakota District Council",
-      "source": "Malawi PPDA",
-      "url": "https://ppda.mw/storage/documents/opentenders/DESK%20TOP%20COMPUTER.pdf",
-      "published": "2026-12-03",
-      "deadline": "2026-12-10",
-      "type": "Tender notice",
-      "description": "KKDC/RCDF/DESKTOPCOMPUTERSET/RCDF/GOODS/26-27",
       "language": ""
     },
     {
@@ -314,19 +431,6 @@
       "language": ""
     },
     {
-      "id": "malawi-ppda-97cb7b59b7406b11564d",
-      "title": "ADDENDUM NUMBER 2: FRAMEWORK AND ONE-OFF CONTRACTS BY NATIONAL COMPETITIVE BIDDING",
-      "country": "Malawi",
-      "buyer": "Electricity Supply Corporation of Malawi (ESCOM)",
-      "source": "Malawi PPDA",
-      "url": "https://ppda.mw/storage/documents/opentenders/ADDENDUM%20NUMBER%202%20FRAMEWORK%20AGRREMENT.pdf",
-      "published": "2026-11-25",
-      "deadline": "2026-12-10",
-      "type": "Tender notice",
-      "description": "ESCOM-FRAMEWORK& 1OFF2026-27",
-      "language": ""
-    },
-    {
       "id": "malawi-ppda-daede55caaa85dac429d",
       "title": "Supply and delivery of 5,000 no Prepaid Water Meter Batteries",
       "country": "Malawi",
@@ -350,19 +454,6 @@
       "deadline": "2026-12-11",
       "type": "Tender notice",
       "description": "NCB 090/IPDC/DPSS/G/2026-27/02",
-      "language": ""
-    },
-    {
-      "id": "malawi-ppda-f8006d36ffe0cc307c59",
-      "title": "Supply and Delivery of Anti-rabies vaccine",
-      "country": "Malawi",
-      "buyer": "Department of Animal Health and Livestock Development",
-      "source": "Malawi PPDA",
-      "url": "https://ppda.mw/storage/documents/opentenders/Ant%20rabies%20advert.pdf",
-      "published": "2026-11-21",
-      "deadline": "2026-12-10",
-      "type": "Tender notice",
-      "description": "019/DAHLD/G/IPDC/NCB/ARV/26-27/01",
       "language": ""
     },
     {
