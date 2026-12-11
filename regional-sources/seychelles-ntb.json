@@ -1,6 +1,32 @@
 {
-  "checkedAt": "2026-12-10T17:19:08.859974+00:00",
+  "checkedAt": "2026-12-11T18:42:05.810276+00:00",
   "notices": [
+    {
+      "id": "seychelles-ntb-3f2cb161763b072fcf22",
+      "title": "CONSTRUCTION OF BOUNDARY WALL FOR SFRSA AT EVE ISLAND, PRASLIN",
+      "country": "Seychelles",
+      "buyer": "",
+      "source": "Seychelles NTB",
+      "url": "https://www.ntb.sc/tenders/construction-of-boundary-wall-for-sfrsa-at-eve-island-praslin",
+      "published": "2026-12-11",
+      "deadline": "",
+      "type": "Tender notice",
+      "description": "",
+      "language": ""
+    },
+    {
+      "id": "seychelles-ntb-12b01e47ab089a70892a",
+      "title": "RE-ROOFING WORKS TO LABORATORY AT EX-BBC – GRAND ANSE MAHE",
+      "country": "Seychelles",
+      "buyer": "",
+      "source": "Seychelles NTB",
+      "url": "https://www.ntb.sc/tenders/re-roofing-works-to-laboratory-at-ex-bbc-grand-anse-mahe",
+      "published": "2026-12-11",
+      "deadline": "",
+      "type": "Tender notice",
+      "description": "",
+      "language": ""
+    },
     {
       "id": "seychelles-ntb-eb946ce6afcb5e77a0fa",
       "title": "TENDER FOR BUS SERVICES FOR THE TRANSPORTATION OF PRIMARY SCHOOL STUDENTS FOR SWIMMING PROGRAMME.",
@@ -126,32 +152,6 @@
       "source": "Seychelles NTB",
       "url": "https://www.ntb.sc/tenders/upgrading-of-bridge-and-improvement-at-grand-anse-mahe",
       "published": "2026-11-30",
-      "deadline": "",
-      "type": "Tender notice",
-      "description": "",
-      "language": ""
-    },
-    {
-      "id": "seychelles-ntb-1b5cd1d44e42040c8fa7",
-      "title": "AGRI DEPT-Procurement of One (1) 3-Tonne Tipper Truck",
-      "country": "Seychelles",
-      "buyer": "",
-      "source": "Seychelles NTB",
-      "url": "https://www.ntb.sc/tenders/procurement-of-one-1-3-tonne-tipper-truck",
-      "published": "2026-11-27",
-      "deadline": "",
-      "type": "Tender notice",
-      "description": "",
-      "language": ""
-    },
-    {
-      "id": "seychelles-ntb-9e621570401b48cbabac",
-      "title": "CONSTRUCTION OF GROUND PLUS THREE BARRACKS AND BOUNDARY WALL AT ILE PERSEVERANCE - PHASE I (GROUND F...",
-      "country": "Seychelles",
-      "buyer": "",
-      "source": "Seychelles NTB",
-      "url": "https://www.ntb.sc/tenders/construction-of-ground-plus-three-barracks-and-boundary-wall-at-ile-perseverance-phase-i-ground-floor-and-external-works",
-      "published": "2026-11-27",
       "deadline": "",
       "type": "Tender notice",
       "description": "",
