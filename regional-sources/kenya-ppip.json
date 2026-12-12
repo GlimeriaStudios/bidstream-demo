@@ -1,30 +1,6 @@
 {
-  "checkedAt": "2026-12-11T19:33:49.268Z",
+  "checkedAt": "2026-12-12T18:12:55.899Z",
   "notices": [
-    {
-      "id": "ke-ppip-315756",
-      "title": "UPGRADING OF WEBUYE P.A.G COMPREHENSIVE SCHOOL BOREHOLE IN MARAKA WARD",
-      "country": "Kenya",
-      "buyer": "Bungoma County Government",
-      "source": "Kenya PPIP",
-      "url": "https://tenders.go.ke/tenders/315756",
-      "published": "2026-12-02 00:00:00",
-      "deadline": "2026-12-11 23:00:00",
-      "type": "Works",
-      "description": "2706811-2026/2027"
-    },
-    {
-      "id": "ke-ppip-315754",
-      "title": "UPGRADING OF WAMALICHA BOREHOLE AND PROMOTION OF FRUIT TREE GROWING IN WEST BUKUSU WARD",
-      "country": "Kenya",
-      "buyer": "Bungoma County Government",
-      "source": "Kenya PPIP",
-      "url": "https://tenders.go.ke/tenders/315754",
-      "published": "2026-12-02 00:00:00",
-      "deadline": "2026-12-11 23:00:00",
-      "type": "Works",
-      "description": "2706799-2026/2027"
-    },
     {
       "id": "ke-ppip-315278",
       "title": "DRILLING EQUIPPING AND CIVIL WORKS FOR ENDANA COMMUNITY BOREHOLE WATER PROJECT IN LAIKIPIA COUNTY",
@@ -648,6 +624,18 @@
       "deadline": "2026-12-15 10:00:00",
       "type": "Non Consultancy Services",
       "description": "CBK/EOI/001/2026-2027"
+    },
+    {
+      "id": "ke-ppip-315903",
+      "title": "DRILLING, EQUIPPING & SOLARIZATION OF SAILONI SMALL SCALE IRRIGATION SCHEME SHALLOW WELL PHASE II AND REHABILITATION OF GOLBANTI SMALL SCALE IRRIGATION SCHEME",
+      "country": "Kenya",
+      "buyer": "Tana River County Government",
+      "source": "Kenya PPIP",
+      "url": "https://tenders.go.ke/tenders/315903",
+      "published": "2026-11-30 00:00:00",
+      "deadline": "2026-12-15 10:00:00",
+      "type": "Works",
+      "description": "TRCG/OT/AGRIC/009/2026-2027"
     },
     {
       "id": "ke-ppip-315895",
@@ -4416,6 +4404,150 @@
       "deadline": "2026-12-22 10:30:00",
       "type": "Goods",
       "description": "TENDER REF. NO. CBK/075/2026-2027"
+    },
+    {
+      "id": "ke-ppip-316991",
+      "title": "PROPOSED IMPROVEMENT OF ADAMA STRATEGIC BOREHOLE, MADOGO WARD, TANA NORTH SUB-COUNTY, TANA RIVER COUNTY (K-WASH)",
+      "country": "Kenya",
+      "buyer": "Tana River County Government",
+      "source": "Kenya PPIP",
+      "url": "https://tenders.go.ke/tenders/316991",
+      "published": "2026-12-10 00:00:00",
+      "deadline": "2026-12-22 10:30:00",
+      "type": "Works",
+      "description": "TRCG/OT/WATER/024/2026-2027"
+    },
+    {
+      "id": "ke-ppip-317147",
+      "title": "PROPOSED CONSTRUCTION OF BOREHOLE AT RHOKA VILLAGE , CHEWANI WARD, GALOLE SUB-COUNTY, MASABUBU LOCATION -RHOKA SUB LOCATION, TANA RIVER COUNTY",
+      "country": "Kenya",
+      "buyer": "Tana River County Government",
+      "source": "Kenya PPIP",
+      "url": "https://tenders.go.ke/tenders/317147",
+      "published": "2026-12-11 00:00:00",
+      "deadline": "2026-12-22 11:00:00",
+      "type": "Works",
+      "description": "TRCG/OT/WATER/034/2026-2027"
+    },
+    {
+      "id": "ke-ppip-317145",
+      "title": "PROPOSED CONSTRUCTION OF NGAO WATER PROJECT, TARASAA SUB COUNTY, TANA RIVER COUNTY (KWASH)",
+      "country": "Kenya",
+      "buyer": "Tana River County Government",
+      "source": "Kenya PPIP",
+      "url": "https://tenders.go.ke/tenders/317145",
+      "published": "2026-12-11 00:00:00",
+      "deadline": "2026-12-22 11:00:00",
+      "type": "Works",
+      "description": "TRCG/OT/WATER/031/2026-2027"
+    },
+    {
+      "id": "ke-ppip-317144",
+      "title": "PROPOSED MADOGO WATER SUPPLY IMPROVEMENT IN MADOGO WARD, BANGALE SUB COUNTY, TANA RIVER COUNTY (KWASH)",
+      "country": "Kenya",
+      "buyer": "Tana River County Government",
+      "source": "Kenya PPIP",
+      "url": "https://tenders.go.ke/tenders/317144",
+      "published": "2026-12-11 00:00:00",
+      "deadline": "2026-12-22 11:00:00",
+      "type": "Works",
+      "description": "TRCG/OT/WATER/028/2026-2027"
+    },
+    {
+      "id": "ke-ppip-317143",
+      "title": "PROPOSED PIPELINE EXTENSION FROM KONKONA TO GARSEN ELEVATED TANK, GARSEN WEST WARD, TANA DELTA SUB-COUNTY, TANA RIVER COUNTY (EQUITABLE SHARE)",
+      "country": "Kenya",
+      "buyer": "Tana River County Government",
+      "source": "Kenya PPIP",
+      "url": "https://tenders.go.ke/tenders/317143",
+      "published": "2026-12-11 00:00:00",
+      "deadline": "2026-12-22 11:00:00",
+      "type": "Works",
+      "description": "TRCG/OT/WATER/030/2026-2027"
+    },
+    {
+      "id": "ke-ppip-317092",
+      "title": "PROPOSED CONSTRUCTION OF BOREHOLE AT DALU VILLAGE, GARSEN SOUTH WARD, TARASAA SUB COUNTY, TANA RIVER COUNTY (KWASH)",
+      "country": "Kenya",
+      "buyer": "Tana River County Government",
+      "source": "Kenya PPIP",
+      "url": "https://tenders.go.ke/tenders/317092",
+      "published": "2026-12-11 00:00:00",
+      "deadline": "2026-12-22 11:00:00",
+      "type": "Works",
+      "description": "TRCG/OT/WATER/032/2026-2027"
+    },
+    {
+      "id": "ke-ppip-317090",
+      "title": "PROPOSED CONSTRUCTION OF HOSINGO WATER PROJECT, HIRIMANI WARD, TANA NORTH SUB-COUNTY, TANA RIVER COUNTY (EQUITABLE SHARE)",
+      "country": "Kenya",
+      "buyer": "Tana River County Government",
+      "source": "Kenya PPIP",
+      "url": "https://tenders.go.ke/tenders/317090",
+      "published": "2026-12-11 00:00:00",
+      "deadline": "2026-12-22 11:00:00",
+      "type": "Works",
+      "description": "TRCG/OT/WATER/021/2026-2027"
+    },
+    {
+      "id": "ke-ppip-317087",
+      "title": "PROPOSED CONSTRUCTION OF FANJUA WATER PROJECT, KINAKOMBA WARD, TANA RIVER SUB COUNTY, TANA RIVER COUNTY(KWASH)",
+      "country": "Kenya",
+      "buyer": "Tana River County Government",
+      "source": "Kenya PPIP",
+      "url": "https://tenders.go.ke/tenders/317087",
+      "published": "2026-12-11 00:00:00",
+      "deadline": "2026-12-22 11:00:00",
+      "type": "Works",
+      "description": "TRCG/OT/WATER/035/2026-2027"
+    },
+    {
+      "id": "ke-ppip-317086",
+      "title": "PROPOSED CONSTRUCTION OF CHAMWANAMUMA WATER PROJECT, KIPINI WEST WARD, TANA DELTA SUB COUNTY, TANA RIVER COUNTY (K-WASH)",
+      "country": "Kenya",
+      "buyer": "Tana River County Government",
+      "source": "Kenya PPIP",
+      "url": "https://tenders.go.ke/tenders/317086",
+      "published": "2026-12-11 00:00:00",
+      "deadline": "2026-12-22 11:00:00",
+      "type": "Works",
+      "description": "TRCG/OT/WATER/033/2026-2027"
+    },
+    {
+      "id": "ke-ppip-317002",
+      "title": "PROPOSED SOLARIZATION OF BURA WATER WORKS, HIRIMANI WARD, TANA NORTH SUB- COUNTY, TANA RIVER COUNTY( K-WASH)",
+      "country": "Kenya",
+      "buyer": "Tana River County Government",
+      "source": "Kenya PPIP",
+      "url": "https://tenders.go.ke/tenders/317002",
+      "published": "2026-12-10 00:00:00",
+      "deadline": "2026-12-22 11:00:00",
+      "type": "Works",
+      "description": "TRCG/OT/WATER/026/2026-2027"
+    },
+    {
+      "id": "ke-ppip-317000",
+      "title": "PROPOSED BAOMO-YOKWA CLUSTER PIPELINE EXTENSION , GARSEN NORTH WARD ,TANA DELTA SUB-COUNTY, TANA RIVER COUNTY (EQUITABLE SHARE)",
+      "country": "Kenya",
+      "buyer": "Tana River County Government",
+      "source": "Kenya PPIP",
+      "url": "https://tenders.go.ke/tenders/317000",
+      "published": "2026-12-10 00:00:00",
+      "deadline": "2026-12-22 11:00:00",
+      "type": "Works",
+      "description": "TRCG/OT/WATER/029/2026-2027"
+    },
+    {
+      "id": "ke-ppip-316996",
+      "title": "PROPOSED CONSTRUCTION OF BOREHOLE WATER SUPPLY PROJECT IN ANOLE VILLAGE, SALA WARD, TANA NORTH SUB COUNTY, TANA RIVER COUNTY (K-WASH)",
+      "country": "Kenya",
+      "buyer": "Tana River County Government",
+      "source": "Kenya PPIP",
+      "url": "https://tenders.go.ke/tenders/316996",
+      "published": "2026-12-10 00:00:00",
+      "deadline": "2026-12-22 11:00:00",
+      "type": "Works",
+      "description": "TRCG/OT/WATER/025/2026-2027"
     },
     {
       "id": "ke-ppip-316977",
