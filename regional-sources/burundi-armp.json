@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-11T18:42:01.402713+00:00",
+  "checkedAt": "2026-12-12T17:21:52.354552+00:00",
   "notices": [
     {
       "id": "burundi-armp-3ea0135b529df0c2c2f6",
@@ -1803,45 +1803,6 @@
       "source": "Burundi ARMP",
       "url": "https://armp.gov.bi/archives/12382",
       "published": "2026-10-28",
-      "deadline": "",
-      "type": "Travaux",
-      "description": "",
-      "language": "fr"
-    },
-    {
-      "id": "burundi-armp-89f6635a8eeb858e2477",
-      "title": "DOSSIER D’APPEL D’OFFRES OUVERT NATIONAL Nᵒ DNCMP/39T/2026-2027 RELATIF AUX TRAVAUX DE CONSTRUCTION D’UNE MINI STATION-SERVICE AU CENTRE CEFORE RUSI, SITUÉ DANS LA COMMUNE DE SHOMBO, PROVINCE DE GITEGA",
-      "country": "Burundi",
-      "buyer": "",
-      "source": "Burundi ARMP",
-      "url": "https://armp.gov.bi/archives/12409",
-      "published": "2026-10-27",
-      "deadline": "",
-      "type": "Travaux",
-      "description": "",
-      "language": "fr"
-    },
-    {
-      "id": "burundi-armp-94d7eec57ab8cae1dce8",
-      "title": "DOSSIER D’APPEL D’OFFRES OUVERT NATIONAL Nᵒ DCNMP/40/T/2026-2027 RELATIF AUX TRAVAUX DE CONSTRUCTION D’UN BIODIGESTEUR DE 50 m³ ET L’INSTALLATION D’UN SYSTÈME DE PRODUCTION, DE STOCKAGE ET DE DÉ DISTRIBUTION DU BIOGAZ AU CEFORE-RUSI, SITUÉ DANS LA COMMUNE DE SHOMBO, PROVINCE DE GITEGA",
-      "country": "Burundi",
-      "buyer": "",
-      "source": "Burundi ARMP",
-      "url": "https://armp.gov.bi/archives/12406",
-      "published": "2026-10-27",
-      "deadline": "",
-      "type": "Travaux",
-      "description": "",
-      "language": "fr"
-    },
-    {
-      "id": "burundi-armp-9744e9b73c0e307ba400",
-      "title": "DOSSIER D’APPEL D’OFFRES OUVERT NATIONAL Nᵒ DCNMP/38/T/2026-2027 POUR LES TRAVAUX DE CONSTRUCTION DES TERRAINS DE BASKETBALL, DE VOLLEYBALL ET DE FOOTBALL DU CENTRE CEFORE RUSI, SITUÉ DANS L’ACOMMUNE DE SHOMBO, PROVINCE DE GITEGA",
-      "country": "Burundi",
-      "buyer": "",
-      "source": "Burundi ARMP",
-      "url": "https://armp.gov.bi/archives/12403",
-      "published": "2026-10-27",
       "deadline": "",
       "type": "Travaux",
       "description": "",

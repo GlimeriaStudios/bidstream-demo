@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-11T18:41:54.374870+00:00",
+  "checkedAt": "2026-12-12T17:21:49.358857+00:00",
   "notices": [
     {
       "id": "malawi-ppda-eadfd130675976a34438",
@@ -12,19 +12,6 @@
       "deadline": "2027-01-04",
       "type": "Tender notice",
       "description": "MPC/PS/2026/12/1",
-      "language": ""
-    },
-    {
-      "id": "malawi-ppda-c9e0bf62896236424edc",
-      "title": "INVITATION TO TENDER REQUEST FOR QUOTATIONS – PROCUREMENT OF WORKS (RCDF)",
-      "country": "Malawi",
-      "buyer": "Neno District Council",
-      "source": "Malawi PPDA",
-      "url": "https://ppda.mw/storage/documents/opentenders/NENO%20DISTRICT%20COUNCIL%20RCDF%20PHASE%202%20ADVERT.pdf",
-      "published": "2026-12-11",
-      "deadline": "2026-12-17",
-      "type": "Tender notice",
-      "description": "NNDC-PHASE 2-RCDF",
       "language": ""
     },
     {

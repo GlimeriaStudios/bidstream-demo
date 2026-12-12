@@ -1,6 +1,19 @@
 {
-  "checkedAt": "2026-12-10T17:19:18.271837+00:00",
+  "checkedAt": "2026-12-12T17:22:07.969084+00:00",
   "notices": [
+    {
+      "id": "zambia-zppa-d6600341749884f1de27",
+      "title": "TENDER FOR THE PROVISION OF CALL CENTRE SERVICES ON A ONE (1NO.) YEAR RUNNING CONTRACT.",
+      "country": "Zambia",
+      "buyer": "",
+      "source": "Zambia ZPPA",
+      "url": "https://eprocure.zppa.org.zm/epps/notices/viewPublishedContractNotice.do?resourceId=33699216&documentId=33701189&noticeType=302&extId=33701186&lang=en&noticeId=33701186&isNational=false",
+      "published": "2026-12-11",
+      "deadline": "",
+      "type": "Tender notice",
+      "description": "",
+      "language": ""
+    },
     {
       "id": "zambia-zppa-caf8ae5e174b2acb10d3",
       "title": "SERVICING AND MAINTENANCE OF THE AGENCY’S MOTOR VEHICLES ON A TWO (2NO.) YEAR RUNNING CONTRACT-RTSA/ONB/8/2026",
@@ -35,19 +48,6 @@
       "source": "Zambia ZPPA",
       "url": "https://eprocure.zppa.org.zm/epps/notices/viewPublishedContractNotice.do?resourceId=33623471&documentId=33627336&noticeType=302&extId=33627333&lang=en&noticeId=33627333&isNational=false",
       "published": "2026-12-10",
-      "deadline": "",
-      "type": "Tender notice",
-      "description": "",
-      "language": ""
-    },
-    {
-      "id": "zambia-zppa-00f824fe380f5c155809",
-      "title": "Request for proposals for architectural, engineering, and quantity surveying consulting services for the design and supervision of the construction of the new Institute of Distance Education (IDE) Complex at the University of Zambia, Great East Road Campus",
-      "country": "Zambia",
-      "buyer": "",
-      "source": "Zambia ZPPA",
-      "url": "https://eprocure.zppa.org.zm/epps/notices/viewPublishedContractNotice.do?resourceId=33578881&documentId=33598227&noticeType=302&extId=33598224&lang=en&noticeId=33598224&isNational=false",
-      "published": "2026-12-09",
       "deadline": "",
       "type": "Tender notice",
       "description": "",
