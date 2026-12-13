@@ -1,6 +1,32 @@
 {
-  "checkedAt": "2026-12-12T17:22:20.946509+00:00",
+  "checkedAt": "2026-12-13T16:41:19.654541+00:00",
   "notices": [
+    {
+      "id": "boamp-indian-ocean-b0bf24b64c10f0236cac",
+      "title": "Assistance technique à maîtrise d'ouvrage sur le déploiement des solutions photovoltaïques et d'installations de recharge des véhicules électriques pour les besoins du GHT Réunion",
+      "country": "Réunion",
+      "buyer": "CHU Sud Réunion",
+      "source": "BOAMP Indian Ocean",
+      "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-119791",
+      "published": "2026-12-13",
+      "deadline": "2027-02-08T08:00:00+00:00",
+      "type": "Tender notice",
+      "description": "BOAMP / DILA 26-119791",
+      "language": "fr"
+    },
+    {
+      "id": "boamp-indian-ocean-05fb788d73d18bcbdfdd",
+      "title": "TRAVAUX DE RÉHABILITATION DE 7 AIRES DE JEUX",
+      "country": "Réunion",
+      "buyer": "Commune de Saint-Denis",
+      "source": "BOAMP Indian Ocean",
+      "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-119812",
+      "published": "2026-12-13",
+      "deadline": "2027-01-29T08:00:00+00:00",
+      "type": "Tender notice",
+      "description": "BOAMP / DILA 26-119812",
+      "language": "fr"
+    },
     {
       "id": "boamp-indian-ocean-14242d1b0fd066fd9a26",
       "title": "Fourniture et livraison de pièces mécaniques bus et remise en état des carrosseries dans le cadre d'un programme de rénovation partielle du parc",
@@ -1325,6 +1351,19 @@
       "deadline": "2028-05-19T09:00:00+00:00",
       "type": "Tender notice",
       "description": "BOAMP / DILA 24-31969",
+      "language": "fr"
+    },
+    {
+      "id": "boamp-indian-ocean-acc7f97562e226a1727b",
+      "title": "Prestations maintenance des installations techniques d’assainissement du CHM",
+      "country": "Mayotte",
+      "buyer": "CENTRE HOSPITALIER DE MAYOTTE",
+      "source": "BOAMP Indian Ocean",
+      "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-119803",
+      "published": "2026-12-13",
+      "deadline": "2026-12-15T09:00:00+00:00",
+      "type": "Tender notice",
+      "description": "BOAMP / DILA 26-119803",
       "language": "fr"
     },
     {

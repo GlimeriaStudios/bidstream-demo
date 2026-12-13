@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-12T17:21:52.354552+00:00",
+  "checkedAt": "2026-12-13T16:40:52.350679+00:00",
   "notices": [
     {
       "id": "burundi-armp-3ea0135b529df0c2c2f6",
@@ -1766,45 +1766,6 @@
       "published": "2026-10-29",
       "deadline": "",
       "type": "Fournitures",
-      "description": "",
-      "language": "fr"
-    },
-    {
-      "id": "burundi-armp-33f31b6935c83c16583a",
-      "title": "AVIS D’APPEL D’OFFRES OUVERT INTERNATIONAL Nᵒ DNCMP/261/F/2026-2027 POUR LA FOURNITURE DES ÉQUIPEMENTS POUR LA SECTION GÉOLOGIE ET MINE",
-      "country": "Burundi",
-      "buyer": "",
-      "source": "Burundi ARMP",
-      "url": "https://armp.gov.bi/archives/12416",
-      "published": "2026-10-28",
-      "deadline": "",
-      "type": "Fournitures",
-      "description": "",
-      "language": "fr"
-    },
-    {
-      "id": "burundi-armp-b4a83473514404f97915",
-      "title": "AVIS D’APPEL D’OFFRES OUVERT NATIONAL No. DNCMP/260/F/2026-2027 POUR LA FOURNITURE DES MANUELS DE L’ENSEIGNEMENT TECHNIQUE",
-      "country": "Burundi",
-      "buyer": "",
-      "source": "Burundi ARMP",
-      "url": "https://armp.gov.bi/archives/12414",
-      "published": "2026-10-28",
-      "deadline": "",
-      "type": "Fournitures",
-      "description": "",
-      "language": "fr"
-    },
-    {
-      "id": "burundi-armp-27991ee8d8a3187e84f2",
-      "title": "AVIS D’APPEL D’OFFRES OUVERT NATIONAL Nᵒ DNCMР/37/T/2026-2027 RELATIF AUX TRAVAUX DE CONSTRUCTION D’UN RÉFECTOIRE-CUISINE STOCK ET BLOC DES DOUCHES POUR FILLES AU CENTRE DE CANKUZO POUR L’ACCUEIL DES ENFANTS RETIRES DE LA RUE",
-      "country": "Burundi",
-      "buyer": "",
-      "source": "Burundi ARMP",
-      "url": "https://armp.gov.bi/archives/12382",
-      "published": "2026-10-28",
-      "deadline": "",
-      "type": "Travaux",
       "description": "",
       "language": "fr"
     }
