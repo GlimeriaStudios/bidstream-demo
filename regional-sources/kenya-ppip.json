@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-12T18:12:55.899Z",
+  "checkedAt": "2026-12-13T17:43:37.341Z",
   "notices": [
     {
       "id": "ke-ppip-315278",
@@ -5606,6 +5606,54 @@
       "description": "KEMSA/ONT13/2026-2028"
     },
     {
+      "id": "ke-ppip-316934",
+      "title": "Package 35 Corridor Protection & Axel Load Control",
+      "country": "Kenya",
+      "buyer": "Kenya Urban Roads Authority",
+      "source": "Kenya PPIP",
+      "url": "https://tenders.go.ke/tenders/316934",
+      "published": "2026-12-08 00:00:00",
+      "deadline": "2027-01-14 10:00:00",
+      "type": "Works",
+      "description": "KURA/RMLF/COR/197/2026-2027"
+    },
+    {
+      "id": "ke-ppip-316932",
+      "title": "Routine Maintenance of Package 33 Roads Hola - KPLC-Malindi Ngwena, Makutano_Hola, KPLC-Malindi Ngwena",
+      "country": "Kenya",
+      "buyer": "Kenya Urban Roads Authority",
+      "source": "Kenya PPIP",
+      "url": "https://tenders.go.ke/tenders/316932",
+      "published": "2026-12-08 00:00:00",
+      "deadline": "2027-01-14 10:00:00",
+      "type": "Works",
+      "description": "KURA/RMLF/COR/195/2026-2027"
+    },
+    {
+      "id": "ke-ppip-316930",
+      "title": "Periodic Maintenance of Package 32 Roads Mwatate - Mtungi-Mwatunge",
+      "country": "Kenya",
+      "buyer": "Kenya Urban Roads Authority",
+      "source": "Kenya PPIP",
+      "url": "https://tenders.go.ke/tenders/316930",
+      "published": "2026-12-08 00:00:00",
+      "deadline": "2027-01-14 10:00:00",
+      "type": "Works",
+      "description": "KURA/RMLF/COR/194/2026-2027"
+    },
+    {
+      "id": "ke-ppip-316928",
+      "title": "Routine Maintenance of Package 29 Roads Lamu - Hindi-Jipe Road, Ndeu - Mokowe - Manda Road, Panda _ Witu _ Kipini _ Mpeketoni _ Mkunumbi), Sinambio-Bomani-Peleleza, Bangure-Kiongwe Road 2",
+      "country": "Kenya",
+      "buyer": "Kenya Urban Roads Authority",
+      "source": "Kenya PPIP",
+      "url": "https://tenders.go.ke/tenders/316928",
+      "published": "2026-12-08 00:00:00",
+      "deadline": "2027-01-14 10:00:00",
+      "type": "Works",
+      "description": "KURA/RMLF/COR/191/2026-2027"
+    },
+    {
       "id": "ke-ppip-316889",
       "title": "TENDER NAME: PERFORMANCE BASED ROUTINE MAINTENANCE OF PACKAGE 26 ROADS IN NAIVASHA TOWN (PACKAGE 26 W)",
       "country": "Kenya",
@@ -5786,6 +5834,30 @@
       "description": "KURA/RMLF/SR/224/2026-2027"
     },
     {
+      "id": "ke-ppip-316869",
+      "title": "Periodic Maintenance of Package 28 Roads Kwale - Tiwi Beaches_Kombani Road, Kona Musa-Diani Beach",
+      "country": "Kenya",
+      "buyer": "Kenya Urban Roads Authority",
+      "source": "Kenya PPIP",
+      "url": "https://tenders.go.ke/tenders/316869",
+      "published": "2026-12-08 00:00:00",
+      "deadline": "2027-01-14 10:00:00",
+      "type": "Works",
+      "description": "KURA/RMLF/COR/190/2026-2027"
+    },
+    {
+      "id": "ke-ppip-316867",
+      "title": "Periodic Maintenance of Package 27 Roads Kwale - KFS Kwale Station- Mwaluganje Gate, Ministry of Public Works Road, Kwale Methodist Academy-Lunguma Cliff Road",
+      "country": "Kenya",
+      "buyer": "Kenya Urban Roads Authority",
+      "source": "Kenya PPIP",
+      "url": "https://tenders.go.ke/tenders/316867",
+      "published": "2026-12-08 00:00:00",
+      "deadline": "2027-01-14 10:00:00",
+      "type": "Works",
+      "description": "KURA/RMLF/COR/189/2026-2027"
+    },
+    {
       "id": "ke-ppip-316866",
       "title": "PERIODIC MAINTENANCE OF PACKAGE 8 ROADS IN NAKURU CITY (PACKAGE 8 Y)",
       "country": "Kenya",
@@ -5798,6 +5870,18 @@
       "description": "KURA/RMLF/SR/223/2026-2027"
     },
     {
+      "id": "ke-ppip-316864",
+      "title": "Periodic Maintenance of Package 26 Roads Kwale - Tingeti-Ukunda, Magutu-Mvuleni",
+      "country": "Kenya",
+      "buyer": "Kenya Urban Roads Authority",
+      "source": "Kenya PPIP",
+      "url": "https://tenders.go.ke/tenders/316864",
+      "published": "2026-12-08 00:00:00",
+      "deadline": "2027-01-14 10:00:00",
+      "type": "Works",
+      "description": "KURA/RMLF/COR/188/2026-2027"
+    },
+    {
       "id": "ke-ppip-316863",
       "title": "PERIODIC MAINTENANCE OF PACKAGE 7 ROADS IN NAKURU CITY (PACKAGE 7W)",
       "country": "Kenya",
@@ -5808,6 +5892,54 @@
       "deadline": "2027-01-14 10:00:00",
       "type": "Works",
       "description": "KURA/RMLF/SR/222/2026-2027"
+    },
+    {
+      "id": "ke-ppip-316862",
+      "title": "Periodic Maintenance of Package 25 Roads Kwale - Golini-Kwale Town",
+      "country": "Kenya",
+      "buyer": "Kenya Urban Roads Authority",
+      "source": "Kenya PPIP",
+      "url": "https://tenders.go.ke/tenders/316862",
+      "published": "2026-12-08 00:00:00",
+      "deadline": "2027-01-14 10:00:00",
+      "type": "Works",
+      "description": "KURA/RMLF/COR/187/2026-2027"
+    },
+    {
+      "id": "ke-ppip-316860",
+      "title": "Periodic Maintenance of Package 24 Roads Mtwapa - Mtwapa Market-Mtwapa Town Road, Mtwapa - Mtwapa Health Centre Road",
+      "country": "Kenya",
+      "buyer": "Kenya Urban Roads Authority",
+      "source": "Kenya PPIP",
+      "url": "https://tenders.go.ke/tenders/316860",
+      "published": "2026-12-08 00:00:00",
+      "deadline": "2027-01-14 10:00:00",
+      "type": "Works",
+      "description": "KURA/RMLF/COR/186/2026-2027"
+    },
+    {
+      "id": "ke-ppip-316859",
+      "title": "Periodic Maintenance of Package 23 Roads - Kilifi Kilifi Complex-Bofa-Tezo Road",
+      "country": "Kenya",
+      "buyer": "Kenya Urban Roads Authority",
+      "source": "Kenya PPIP",
+      "url": "https://tenders.go.ke/tenders/316859",
+      "published": "2026-12-08 00:00:00",
+      "deadline": "2027-01-14 10:00:00",
+      "type": "Works",
+      "description": "KURA/RMLF/COR/185/2026-2027"
+    },
+    {
+      "id": "ke-ppip-316858",
+      "title": "Periodic Maintenance of Package 22 Roads Mtwapa - Majengo_Barani Primary School, Majengo_Barani Primary School",
+      "country": "Kenya",
+      "buyer": "Kenya Urban Roads Authority",
+      "source": "Kenya PPIP",
+      "url": "https://tenders.go.ke/tenders/316858",
+      "published": "2026-12-08 00:00:00",
+      "deadline": "2027-01-14 10:00:00",
+      "type": "Works",
+      "description": "KURA/RMLF/COR/184/2026-2027"
     },
     {
       "id": "ke-ppip-316857",
@@ -5834,6 +5966,54 @@
       "description": "KURA/RMLF/SR/220/2026-2027"
     },
     {
+      "id": "ke-ppip-316854",
+      "title": "Periodic Maintenance of Package 21 Roads Mtwapa - Sun N Sand-Vipingo",
+      "country": "Kenya",
+      "buyer": "Kenya Urban Roads Authority",
+      "source": "Kenya PPIP",
+      "url": "https://tenders.go.ke/tenders/316854",
+      "published": "2026-12-08 00:00:00",
+      "deadline": "2027-01-14 10:00:00",
+      "type": "Works",
+      "description": "KURA/RMLF/COR/183/2026-2027"
+    },
+    {
+      "id": "ke-ppip-316850",
+      "title": "Periodic Maintenance of Package 20 Roads Kilifi - Pwani University- Kilifi Prison - Kilifi District Hosp Road, Kibaoni-Kilifi Stage Road Stage Road, Kilifi Road-YMCA-Ganze",
+      "country": "Kenya",
+      "buyer": "Kenya Urban Roads Authority",
+      "source": "Kenya PPIP",
+      "url": "https://tenders.go.ke/tenders/316850",
+      "published": "2026-12-08 00:00:00",
+      "deadline": "2027-01-14 10:00:00",
+      "type": "Works",
+      "description": "KURA/RMLF/COR/182/2026-2027"
+    },
+    {
+      "id": "ke-ppip-316849",
+      "title": "Periodic Maintenance of Package 19 Roads Malindi - Msabaha-Serengeti",
+      "country": "Kenya",
+      "buyer": "Kenya Urban Roads Authority",
+      "source": "Kenya PPIP",
+      "url": "https://tenders.go.ke/tenders/316849",
+      "published": "2026-12-08 00:00:00",
+      "deadline": "2027-01-14 10:00:00",
+      "type": "Works",
+      "description": "KURA/RMLF/COR/181/2026-2027"
+    },
+    {
+      "id": "ke-ppip-316843",
+      "title": "Periodic Maintenance of Package 18 Roads Malindi - Kakuyuni - Watamu, Silversand Road",
+      "country": "Kenya",
+      "buyer": "Kenya Urban Roads Authority",
+      "source": "Kenya PPIP",
+      "url": "https://tenders.go.ke/tenders/316843",
+      "published": "2026-12-08 00:00:00",
+      "deadline": "2027-01-14 10:00:00",
+      "type": "Works",
+      "description": "KURA/RMLF/COR/180/2026-2027"
+    },
+    {
       "id": "ke-ppip-316841",
       "title": "PERIODIC MAINTENANCE OF KENYATTA AVENUE AND LANE IN NAKURU CITY (PACKAGE 2 ALL)",
       "country": "Kenya",
@@ -5846,6 +6026,30 @@
       "description": "KURA/RMLF/SR/217/2026-2027"
     },
     {
+      "id": "ke-ppip-316840",
+      "title": "Periodic Maintenance of Package 17 Roads Malindi - Casuarina Road",
+      "country": "Kenya",
+      "buyer": "Kenya Urban Roads Authority",
+      "source": "Kenya PPIP",
+      "url": "https://tenders.go.ke/tenders/316840",
+      "published": "2026-12-08 00:00:00",
+      "deadline": "2027-01-14 10:00:00",
+      "type": "Works",
+      "description": "KURA/RMLF/COR/179/2026-2027"
+    },
+    {
+      "id": "ke-ppip-316834",
+      "title": "Periodic Maintenance of Package 14 Roads Mombasa - Masjid Munawar-Kashani-Kiembeni-Turkey Base Road",
+      "country": "Kenya",
+      "buyer": "Kenya Urban Roads Authority",
+      "source": "Kenya PPIP",
+      "url": "https://tenders.go.ke/tenders/316834",
+      "published": "2026-12-08 00:00:00",
+      "deadline": "2027-01-14 10:00:00",
+      "type": "Works",
+      "description": "KURA/RMLF/COR/176/2026-2027"
+    },
+    {
       "id": "ke-ppip-316831",
       "title": "ROUTINE MAINTENANCE OF PACKAGE 1 ROADS IN NAKURU CITY (PACKAGE 1 ALL)",
       "country": "Kenya",
@@ -5856,6 +6060,102 @@
       "deadline": "2027-01-14 10:00:00",
       "type": "Works",
       "description": "KURA/RMLF/SR/216/2026-2027"
+    },
+    {
+      "id": "ke-ppip-316829",
+      "title": "Periodic Maintenance of Package 13 Roads Mombasa - Ras Kisauni Road, Dr. Felix-Ratna-Old Malindi Road (Kisauni - Dr. Felix Link Road), Bombolulu-Bamburi Road (Bombolulu - Junction Dr. Felix), Vok-Mkunguni-Ziwa La Ng'ombe -A7 Junction, Bamburi-Mtamboni, Moyne Beach Link",
+      "country": "Kenya",
+      "buyer": "Kenya Urban Roads Authority",
+      "source": "Kenya PPIP",
+      "url": "https://tenders.go.ke/tenders/316829",
+      "published": "2026-12-08 00:00:00",
+      "deadline": "2027-01-14 10:00:00",
+      "type": "Works",
+      "description": "KURA/RMLF/COR/175/2026-2027"
+    },
+    {
+      "id": "ke-ppip-316825",
+      "title": "Periodic Maintenance of Package 12 Roads Mombasa - Kengeleni Road, Old Malindi Road",
+      "country": "Kenya",
+      "buyer": "Kenya Urban Roads Authority",
+      "source": "Kenya PPIP",
+      "url": "https://tenders.go.ke/tenders/316825",
+      "published": "2026-12-08 00:00:00",
+      "deadline": "2027-01-14 10:00:00",
+      "type": "Works",
+      "description": "KURA/RMLF/COR/174/2026-2027"
+    },
+    {
+      "id": "ke-ppip-316819",
+      "title": "Periodic Maintenance of Package 11 Roads Mombasa - A7 Junction-Mtongwe Navy, A14 - Ferry, Shelly Beach Road",
+      "country": "Kenya",
+      "buyer": "Kenya Urban Roads Authority",
+      "source": "Kenya PPIP",
+      "url": "https://tenders.go.ke/tenders/316819",
+      "published": "2026-12-08 00:00:00",
+      "deadline": "2027-01-14 10:00:00",
+      "type": "Works",
+      "description": "KURA/RMLF/COR/173/2026-2027"
+    },
+    {
+      "id": "ke-ppip-316814",
+      "title": "Periodic Maintenance of Package10 Roads Mombasa - Likoni Ferry-Likoni Police Station, A14 - Emmanuel Junior School",
+      "country": "Kenya",
+      "buyer": "Kenya Urban Roads Authority",
+      "source": "Kenya PPIP",
+      "url": "https://tenders.go.ke/tenders/316814",
+      "published": "2026-12-08 00:00:00",
+      "deadline": "2027-01-14 10:00:00",
+      "type": "Works",
+      "description": "KURA/RMLF/COR/172/2026-2027"
+    },
+    {
+      "id": "ke-ppip-316812",
+      "title": "Periodic Maintenance of Package 9 Roads Mombasa - A109 Junction_Mikindani Pri Sch, A8 Junction-Miritini Secondary School Road",
+      "country": "Kenya",
+      "buyer": "Kenya Urban Roads Authority",
+      "source": "Kenya PPIP",
+      "url": "https://tenders.go.ke/tenders/316812",
+      "published": "2026-12-08 00:00:00",
+      "deadline": "2027-01-14 10:00:00",
+      "type": "Works",
+      "description": "KURA/RMLF/COR/171/2026-2027"
+    },
+    {
+      "id": "ke-ppip-316796",
+      "title": "Periodic Maintenance of Package 6 Roads Mombasa - (Mvita Primary. Valentine Nursery), Narok Road, Luhar Wadha & Wajir Roads, Kwa Shibu-Joe Kadenge Road, Kaunda Avenue, Mwangeka, Sharif Abdulkadir Road, Marycliff Primary School-Msaada Avenue, Mama Ngina Drive Hosp",
+      "country": "Kenya",
+      "buyer": "Kenya Urban Roads Authority",
+      "source": "Kenya PPIP",
+      "url": "https://tenders.go.ke/tenders/316796",
+      "published": "2026-12-08 00:00:00",
+      "deadline": "2027-01-14 10:00:00",
+      "type": "Works",
+      "description": "KURA/RMLF/COR/168/2026-2027"
+    },
+    {
+      "id": "ke-ppip-316794",
+      "title": "Periodic Maintenance of Package 5 Roads Mombasa - Manyimbo, Ronald Ngala Road, Ronald Ngala Road, Mwabundu-Gatundu-Bibi Wa Shafi Road, Kisauni Road",
+      "country": "Kenya",
+      "buyer": "Kenya Urban Roads Authority",
+      "source": "Kenya PPIP",
+      "url": "https://tenders.go.ke/tenders/316794",
+      "published": "2026-12-08 00:00:00",
+      "deadline": "2027-01-14 10:00:00",
+      "type": "Works",
+      "description": "KURA/RMLF/COR/167/2026-2027"
+    },
+    {
+      "id": "ke-ppip-316790",
+      "title": "Periodic Maintenance of Package 4 Roads Mombasa - Leisure Stage_Frere Town_A7 Junction, Dr. Felix Mandi",
+      "country": "Kenya",
+      "buyer": "Kenya Urban Roads Authority",
+      "source": "Kenya PPIP",
+      "url": "https://tenders.go.ke/tenders/316790",
+      "published": "2026-12-08 00:00:00",
+      "deadline": "2027-01-14 10:00:00",
+      "type": "Works",
+      "description": "KURA/RMLF/COR/166/2026-2027"
     },
     {
       "id": "ke-ppip-316781",
@@ -8102,6 +8402,42 @@
       "description": "KE-ICTA-580413-NC-RFB"
     },
     {
+      "id": "ke-ppip-316929",
+      "title": "Periodic Maintenance of Package 31 Roads Mwatate - A6 - Roma Sch, Kenyatta High School Road, Mwatate Roma Pre - School",
+      "country": "Kenya",
+      "buyer": "Kenya Urban Roads Authority",
+      "source": "Kenya PPIP",
+      "url": "https://tenders.go.ke/tenders/316929",
+      "published": "2026-12-08 00:00:00",
+      "deadline": "2027-01-14 10:01:00",
+      "type": "Works",
+      "description": "KURA/RMLF/COR/193/2026-2027"
+    },
+    {
+      "id": "ke-ppip-316838",
+      "title": "Periodic Maintenance of Package 16 Roads Voi - Kaloleni Road 3, Mkwachunyi - Ikanga Adult Centre",
+      "country": "Kenya",
+      "buyer": "Kenya Urban Roads Authority",
+      "source": "Kenya PPIP",
+      "url": "https://tenders.go.ke/tenders/316838",
+      "published": "2026-12-08 00:00:00",
+      "deadline": "2027-01-14 10:01:00",
+      "type": "Works",
+      "description": "KURA/RMLF/COR/178/2026-2027"
+    },
+    {
+      "id": "ke-ppip-316799",
+      "title": "Periodic Maintenance of Package 7 Roads Mombasa - Mbaraki Rd. Mnazi Mmoja Rd, Tangana Road, Archbishop Makarios Road, Mwakilingo-Machakos-Pramukh Swami Maharaj-Kitumbo Road, Majengo Road-Muslim Road, Haile Selasie Avenue, Haile Selasie Avenue",
+      "country": "Kenya",
+      "buyer": "Kenya Urban Roads Authority",
+      "source": "Kenya PPIP",
+      "url": "https://tenders.go.ke/tenders/316799",
+      "published": "2026-12-08 00:00:00",
+      "deadline": "2027-01-14 10:02:00",
+      "type": "Works",
+      "description": "KURA/RMLF/COR/169/2026-2027"
+    },
+    {
       "id": "ke-ppip-315860",
       "title": "TENDER FOR SUPPLY OF GEOSCIENTIFIC EQUIPMENT FOR GEOCHEMISTRY LABORATORY. (Citizen Contractors)",
       "country": "Kenya",
@@ -8328,6 +8664,18 @@
       "deadline": "2027-07-03 00:00:00",
       "type": "Goods",
       "description": "KR-SCM-FRA-001-2024-2025"
+    },
+    {
+      "id": "ke-ppip-316808",
+      "title": "Periodic Maintenance of Package 8 Roads Mombasa - J7_Mombasa Junction_Kipevu Pry Sch, Sabaki Market - KRA Offices Road",
+      "country": "Kenya",
+      "buyer": "Kenya Urban Roads Authority",
+      "source": "Kenya PPIP",
+      "url": "https://tenders.go.ke/tenders/316808",
+      "published": "2026-12-08 00:00:00",
+      "deadline": "2027-12-14 10:00:00",
+      "type": "Works",
+      "description": "KURA/RMLF/COR/170/2026-2027"
     },
     {
       "id": "ke-ppip-274469",
