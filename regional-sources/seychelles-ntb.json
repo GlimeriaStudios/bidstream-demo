@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-13T16:40:58.365320+00:00",
+  "checkedAt": "2026-12-14T17:59:47.764650+00:00",
   "notices": [
     {
       "id": "seychelles-ntb-3f2cb161763b072fcf22",
@@ -22,6 +22,19 @@
       "source": "Seychelles NTB",
       "url": "https://www.ntb.sc/tenders/re-roofing-works-to-laboratory-at-ex-bbc-grand-anse-mahe",
       "published": "2026-12-11",
+      "deadline": "",
+      "type": "Tender notice",
+      "description": "",
+      "language": ""
+    },
+    {
+      "id": "seychelles-ntb-5cf0358fe86ce943bc98",
+      "title": "SCAA - Procurement of Two SUV’s",
+      "country": "Seychelles",
+      "buyer": "",
+      "source": "Seychelles NTB",
+      "url": "https://www.ntb.sc/tenders/scaa-procurement-of-two-suvs",
+      "published": "2026-12-10",
       "deadline": "",
       "type": "Tender notice",
       "description": "",
@@ -138,19 +151,6 @@
       "buyer": "",
       "source": "Seychelles NTB",
       "url": "https://www.ntb.sc/tenders/construction-of-footpath-at-grand-anse-mahe-phase-5",
-      "published": "2026-11-30",
-      "deadline": "",
-      "type": "Tender notice",
-      "description": "",
-      "language": ""
-    },
-    {
-      "id": "seychelles-ntb-2eb70414dc64bb03264f",
-      "title": "UPGRADING OF BRIDGE AND IMPROVEMENT AT GRAND ANSE, MAHE",
-      "country": "Seychelles",
-      "buyer": "",
-      "source": "Seychelles NTB",
-      "url": "https://www.ntb.sc/tenders/upgrading-of-bridge-and-improvement-at-grand-anse-mahe",
       "published": "2026-11-30",
       "deadline": "",
       "type": "Tender notice",
