@@ -1,6 +1,71 @@
 {
-  "checkedAt": "2026-12-14T17:59:33.478082+00:00",
+  "checkedAt": "2026-12-15T22:10:30.686506+00:00",
   "notices": [
+    {
+      "id": "malawi-ppda-4ab132602fc63f267063",
+      "title": "Demolition & Maintenance of Small Building, Maintenance of Damaged Door and Painting",
+      "country": "Malawi",
+      "buyer": "Parliament",
+      "source": "Malawi PPDA",
+      "url": "https://ppda.mw/storage/documents/opentenders/RFQ-Demolition%20and%20Maintenance%20of%20Small%20Building%20at%20Parliament%20of%20Malawi.pdf",
+      "published": "2026-12-15",
+      "deadline": "2027-01-08",
+      "type": "Tender notice",
+      "description": "POM/RFQ/PDU/W/BUILDINGS/2026-27/092",
+      "language": ""
+    },
+    {
+      "id": "malawi-ppda-a9b5e7caed6f4126e8ce",
+      "title": "Maintenance of Air conditioners at Parliament Building",
+      "country": "Malawi",
+      "buyer": "Parliament",
+      "source": "Malawi PPDA",
+      "url": "https://ppda.mw/storage/documents/opentenders/RFQ-Maintenance%20of%20Air%20Conditioners%20at%20Parliament%20Building.pdf",
+      "published": "2026-12-15",
+      "deadline": "2027-01-08",
+      "type": "Tender notice",
+      "description": "POM/RFQ/PDU/W/AIRCON/2026-27/093",
+      "language": ""
+    },
+    {
+      "id": "malawi-ppda-ba38ca1852ffc82f0155",
+      "title": "POM/RFQ/PDU/3/AUDIO/2026-27/091",
+      "country": "Malawi",
+      "buyer": "Parliament",
+      "source": "Malawi PPDA",
+      "url": "https://ppda.mw/storage/documents/opentenders/RFQ-Supply%20and%20delivery%20of%20Audio%20Visual%20Accessories%20at%20Parliament%20of%20Malawi.pdf",
+      "published": "2026-12-15",
+      "deadline": "2027-01-05",
+      "type": "Tender notice",
+      "description": "Supply and delivery of Audio Visual Accessories at Parliament of Malawi",
+      "language": ""
+    },
+    {
+      "id": "malawi-ppda-ced40750891f47ef0fa1",
+      "title": "Supply and delivery of Branding Items at Parliament of Malawi",
+      "country": "Malawi",
+      "buyer": "Parliament",
+      "source": "Malawi PPDA",
+      "url": "https://ppda.mw/storage/documents/opentenders/RFQ-Supply%20and%20delivery%20of%20Branding%20Items%20at%20Parliament%20of%20Malawi.pdf",
+      "published": "2026-12-15",
+      "deadline": "2027-01-05",
+      "type": "Tender notice",
+      "description": "POM/RFQ/PDU/3/BRANDING/2026-27/095",
+      "language": ""
+    },
+    {
+      "id": "malawi-ppda-8baca21da24e282bb3a8",
+      "title": "Supply and delivery of Shirts at Parliament of Malawi",
+      "country": "Malawi",
+      "buyer": "Parliament",
+      "source": "Malawi PPDA",
+      "url": "https://ppda.mw/storage/documents/opentenders/RFQ-Supply%20and%20delivery%20of%20Shirts%20at%20Parliament%20of%20Malawi%20(1).pdf",
+      "published": "2026-12-15",
+      "deadline": "2027-01-05",
+      "type": "Tender notice",
+      "description": "POM/RFQ/PDU/3/SHIRTS/2026-27/090",
+      "language": ""
+    },
     {
       "id": "malawi-ppda-88413edb263d3b076f8b",
       "title": "completion of a double classroom block, 2 double VIP toilets and Water reticulation system at Kabowozga primary schoool.",
@@ -67,19 +132,6 @@
       "language": ""
     },
     {
-      "id": "malawi-ppda-e2a53763b736484f3b34",
-      "title": "Supply and Delivery of Toner..",
-      "country": "Malawi",
-      "buyer": "Malawi Energy Regulatory Authority (MERA)",
-      "source": "Malawi PPDA",
-      "url": "https://ppda.mw/storage/documents/opentenders/RFQ%20for%20Goods%20STATIONERY%2010.12.2026.pdf",
-      "published": "2026-12-10",
-      "deadline": "2026-12-15",
-      "type": "Tender notice",
-      "description": "MERA2/12/EA-TON/26",
-      "language": ""
-    },
-    {
       "id": "malawi-ppda-e47d927084ef4bbd3b9a",
       "title": "Provision, Installation and repair of Minor Electrical General Works Maintenances for the Accountant General Headquarters.",
       "country": "Malawi",
@@ -103,32 +155,6 @@
       "deadline": "2027-01-14",
       "type": "Tender notice",
       "description": "ZMH/NCB/ADVERT/28/01",
-      "language": ""
-    },
-    {
-      "id": "malawi-ppda-84595d01ffa8f816a390",
-      "title": "PROCUREMENT OF FURNITURE FOR MCHINJI DISTRICT COUNCIL UNDER RCDF",
-      "country": "Malawi",
-      "buyer": "Mchinji District Council",
-      "source": "Malawi PPDA",
-      "url": "https://ppda.mw/storage/documents/opentenders/RFQ%20for%20ADMIN%20Constituency%20Staff%20Furniture%20and%20Office%20Equipment%20.pdf",
-      "published": "2026-12-08",
-      "deadline": "2026-12-15",
-      "type": "Tender notice",
-      "description": "MCDC-IPDC-HQTRS-DOF-PFOE-2627-4115",
-      "language": ""
-    },
-    {
-      "id": "malawi-ppda-b4b70f22b1d4888fd300",
-      "title": "PROCUREMENT OF OFFICE EQUIPMENT FOR MCHINJI DISTRICT COUNCIL UNDER RCDF",
-      "country": "Malawi",
-      "buyer": "Mchinji District Council",
-      "source": "Malawi PPDA",
-      "url": "https://ppda.mw/storage/documents/opentenders/RFQ%20for%20ADMIN%20Desktops%20and%20Multifunctional%20Printer.pdf",
-      "published": "2026-12-08",
-      "deadline": "2026-12-15",
-      "type": "Tender notice",
-      "description": "MCDC-IPDC-HQTRS-DOF-PFOE-2627-4115",
       "language": ""
     },
     {
@@ -194,32 +220,6 @@
       "deadline": "2026-12-17",
       "type": "Tender notice",
       "description": "CRWB/C/EAS/2027",
-      "language": ""
-    },
-    {
-      "id": "malawi-ppda-a45bcc161df3392bb5cb",
-      "title": "Procurement of Supply and Delivery of Tractors",
-      "country": "Malawi",
-      "buyer": "Mangochi District Council",
-      "source": "Malawi PPDA",
-      "url": "https://ppda.mw/storage/documents/opentenders/ADVERT%20FOR%20TRACTORS%20AND%20ACCESSORIES.pdf",
-      "published": "2026-12-01",
-      "deadline": "2026-12-15",
-      "type": "Tender notice",
-      "description": "MHDC/AGRI/RCDF/G/2026-27/001",
-      "language": ""
-    },
-    {
-      "id": "malawi-ppda-0809207ed848e0e4ad06",
-      "title": "PROCUREMENT OF SIX (6) MOTORCYCLES FOR FIELD OPERATIONS UNDERTHEREFORMEDCONSTITUENCYDEVELOPMENT FUND(RCDF)",
-      "country": "Malawi",
-      "buyer": "Mangochi District Council",
-      "source": "Malawi PPDA",
-      "url": "https://ppda.mw/storage/documents/opentenders/ADVERT%20OF%20PROCUREMENT%20OF%20MOTORCYCLES.pdf",
-      "published": "2026-12-01",
-      "deadline": "2026-12-15",
-      "type": "Tender notice",
-      "description": "MHDC/PLANNING/RCDF/G/2026-27/011",
       "language": ""
     },
     {
