@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-14",
+  "asOf": "2026-12-16",
   "preview": {
     "All industries": [
       {
@@ -21,15 +21,6 @@
         "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00485803"
       },
       {
-        "id": "OP00485614",
-        "title": "Consultancy Services for Design and Study of Irrigation and Multipurpose Water Schemes in Dawe Sarar, Qumbi, A/Rede, Midhaga Tola, Arero, G/Dola, Dhas, Rayitu and G/Oda Woredas",
-        "buyer": "Oromia Regional Project Coordination Unit (RPCU)",
-        "deadline": "2026-12-15",
-        "published": "2026-12-04",
-        "source": "World Bank",
-        "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00485614"
-      },
-      {
         "id": "OP00485415",
         "title": "Consultancy service for Feasibility Study & Detail Designs for Solar Powered Small-Scale Pumping Irrigation Scheme in Dolo bay,Dekasuftu,Mubarak, Jarti, Hadagalo,Elele and Adadle project Woredas",
         "buyer": "Somali Regional Project Coordination Unit",
@@ -46,6 +37,15 @@
         "published": "2026-12-02",
         "source": "World Bank",
         "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00485087"
+      },
+      {
+        "id": "OP00485013",
+        "title": "Consultancy Services for Construction Supervision of Belewa–Serkema–Bura-Cheme Gravel Access Road (14.129 km) in Biyoawalle Woreda (Lot 1) and Adigafelema–Hulahulul Gravel Access Road (6.007 km) in Aseliso Woreda (Lot 2)",
+        "buyer": "Diredawa RPCU",
+        "deadline": "2026-12-21",
+        "published": "2026-12-01",
+        "source": "World Bank",
+        "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00485013"
       }
     ],
     "Digital & IT": [],
@@ -70,15 +70,6 @@
       }
     ],
     "Agriculture & environment": [
-      {
-        "id": "OP00485614",
-        "title": "Consultancy Services for Design and Study of Irrigation and Multipurpose Water Schemes in Dawe Sarar, Qumbi, A/Rede, Midhaga Tola, Arero, G/Dola, Dhas, Rayitu and G/Oda Woredas",
-        "buyer": "Oromia Regional Project Coordination Unit (RPCU)",
-        "deadline": "2026-12-15",
-        "published": "2026-12-04",
-        "source": "World Bank",
-        "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00485614"
-      },
       {
         "id": "OP00485415",
         "title": "Consultancy service for Feasibility Study & Detail Designs for Solar Powered Small-Scale Pumping Irrigation Scheme in Dolo bay,Dekasuftu,Mubarak, Jarti, Hadagalo,Elele and Adadle project Woredas",
