@@ -1,6 +1,32 @@
 {
-  "checkedAt": "2026-12-15T22:11:12.797435+00:00",
+  "checkedAt": "2026-12-16T13:46:07.527802+00:00",
   "notices": [
+    {
+      "id": "boamp-indian-ocean-9aa93536111d893650e0",
+      "title": "Marchés pour les équipements du Musée Historique de Villèle dans le cadre de la réhabilitation complète du site lots 17 à 26.",
+      "country": "Réunion",
+      "buyer": "DEPARTEMENT DE LA REUNION",
+      "source": "BOAMP Indian Ocean",
+      "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-120786",
+      "published": "2026-12-16",
+      "deadline": "2027-02-01T11:00:00+00:00",
+      "type": "Tender notice",
+      "description": "BOAMP / DILA 26-120786",
+      "language": "fr"
+    },
+    {
+      "id": "boamp-indian-ocean-b2a12a33d30a19f61354",
+      "title": "PRESTATION DE PLONGE ET DE NETTOYAGE DE L'ETABLISSEMENT ALIMENTATION LOISIR DU RSMA DE MAYOTTE",
+      "country": "Réunion, Mayotte",
+      "buyer": "RSMA DE MAYOTTE",
+      "source": "BOAMP Indian Ocean",
+      "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-120798",
+      "published": "2026-12-16",
+      "deadline": "2027-02-15T16:00:00+00:00",
+      "type": "Tender notice",
+      "description": "BOAMP / DILA 26-120798",
+      "language": "fr"
+    },
     {
       "id": "boamp-indian-ocean-a31e556040068d4c9c69",
       "title": "Prestations de service de blanchisserie pour le centre de vacances et les services de la Ville",
@@ -402,19 +428,6 @@
       "deadline": "2027-01-18T08:00:00+00:00",
       "type": "Tender notice",
       "description": "BOAMP / DILA 26-116964",
-      "language": "fr"
-    },
-    {
-      "id": "boamp-indian-ocean-83e11cd322e3a9ab3164",
-      "title": "Accord-cadre de fournitures, livraison, distribution de plats uniques froids au Collège de SADA",
-      "country": "Réunion, Mayotte",
-      "buyer": "Collège de SADA",
-      "source": "BOAMP Indian Ocean",
-      "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-116972",
-      "published": "2026-12-04",
-      "deadline": "2026-12-16T08:00:00+00:00",
-      "type": "Tender notice",
-      "description": "BOAMP / DILA 26-116972",
       "language": "fr"
     },
     {
@@ -964,19 +977,6 @@
       "language": "fr"
     },
     {
-      "id": "boamp-indian-ocean-ee11ae053cd1a1d981d5",
-      "title": "REQUALIFICATION DE L'AVENUE PASTEUR TRANCHE 1 : SECTEUR SUD DANS LE CADRE DU NPNRU DU GOL",
-      "country": "Réunion",
-      "buyer": "MAIRIE DE SAINT LOUIS",
-      "source": "BOAMP Indian Ocean",
-      "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-112742",
-      "published": "2026-11-22",
-      "deadline": "2026-12-16T08:00:00+00:00",
-      "type": "Tender notice",
-      "description": "BOAMP / DILA 26-112742",
-      "language": "fr"
-    },
-    {
       "id": "boamp-indian-ocean-7b91db93edae007481d2",
       "title": "Concours restreint de maîtrise d'œuvre sur esquisse relatif à la construction du CCAS de Bandrélé et d’une crèche de 24 berceaux.",
       "country": "Réunion, Mayotte",
@@ -1107,19 +1107,6 @@
       "language": "fr"
     },
     {
-      "id": "boamp-indian-ocean-1e745e8b9795bae356aa",
-      "title": "MOE - Rectification des virages de la RN2 entre Tsararano et Ongoujou",
-      "country": "Réunion, Mayotte",
-      "buyer": "DEAL 976",
-      "source": "BOAMP Indian Ocean",
-      "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-110854",
-      "published": "2026-11-17",
-      "deadline": "2026-12-16T12:00:00+00:00",
-      "type": "Tender notice",
-      "description": "BOAMP / DILA 26-110854",
-      "language": "fr"
-    },
-    {
       "id": "boamp-indian-ocean-d6496afbe6559071c18a",
       "title": "Marché de Travaux de démolition et de reconstruction des salles d’arts plastiques et de musique avec création d’un préau au collège Célimène Gaudieux à la Saline – Commune de Saint-Paul",
       "country": "Réunion",
@@ -1247,19 +1234,6 @@
       "deadline": "2027-01-04T12:00:00+00:00",
       "type": "Tender notice",
       "description": "BOAMP / DILA 26-109461",
-      "language": "fr"
-    },
-    {
-      "id": "boamp-indian-ocean-d63a6ea4d9503f9bb231",
-      "title": "FOURNITURE ET LIVRAISON D’HELIUM POUR LA DIRECTION INTERREGIONALE OCEAN INDIEN (DIROI) DE METEO – FRANCE",
-      "country": "Réunion",
-      "buyer": "Meteo-France",
-      "source": "BOAMP Indian Ocean",
-      "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-109231",
-      "published": "2026-11-11",
-      "deadline": "2026-12-16T12:00:00+00:00",
-      "type": "Tender notice",
-      "description": "BOAMP / DILA 26-109231",
       "language": "fr"
     },
     {

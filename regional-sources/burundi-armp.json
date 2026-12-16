@@ -1,6 +1,32 @@
 {
-  "checkedAt": "2026-12-15T22:10:40.192628+00:00",
+  "checkedAt": "2026-12-16T13:45:07.802077+00:00",
   "notices": [
+    {
+      "id": "burundi-armp-04b102996714e9d04e20",
+      "title": "DOSSIER D’APPEL D’OFFRES OUVERT NATIONAL Nᵒ SADANO/MATANA/06/F/2026-2027 RELATIF À LA FOURNITURE DE 225 000 PLANTS D’AVOCATIERS GREFFÉS POUR LA SAISON CULTURALE 2026-2027 DESTINÉS À DISTRIBUER DANS TOUTES LES ZONES DE LA COMMUNE MATANA EN PROVINCE DE BURUNGA.",
+      "country": "Burundi",
+      "buyer": "",
+      "source": "Burundi ARMP",
+      "url": "https://armp.gov.bi/archives/13031",
+      "published": "2026-12-16",
+      "deadline": "",
+      "type": "Fournitures",
+      "description": "",
+      "language": "fr"
+    },
+    {
+      "id": "burundi-armp-c4c9657f2395f95fb90a",
+      "title": "AVIS D’APPEL D’OFFRES OUVERT NATIONAL Nᵒ SADANO/MATANA/07/F/2026-2027 POUR LA PRODUCTION, LA FOURNITURE, LE TRANSPORT ET LA LIVRAISON DE 150 000 PLANTS AGROFORESTIERS DESTINÉS AUX QUINZE (15) ZONES DE LA COMMUNAUTÉ",
+      "country": "Burundi",
+      "buyer": "",
+      "source": "Burundi ARMP",
+      "url": "https://armp.gov.bi/archives/13028",
+      "published": "2026-12-16",
+      "deadline": "",
+      "type": "Fournitures",
+      "description": "",
+      "language": "fr"
+    },
     {
       "id": "burundi-armp-d5f5bb543eba1442862f",
       "title": "AVIS D’APPEL D’OFFRES OUVERT NATIONAL NO DNCMP/77/S/2026-2027 Relatif aux Services de Consultance pour les études détaillées des schémas directeurs des chefs-lieux des provinces de Burunga (Makamba) et Butanyerera (Ngozi)",

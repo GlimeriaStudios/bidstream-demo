@@ -1,4 +1,18 @@
 {
-  "checkedAt": "2026-12-15T22:11:07.648308+00:00",
-  "notices": []
+  "checkedAt": "2026-12-16T13:45:38.883457+00:00",
+  "notices": [
+    {
+      "id": "comesa-consultancies-1c0c6b80b1905a759168",
+      "title": "Framework Agreement for Policy and Regulatory Advisory Services on Distributed Renewable Energy Markets (Productive Use of Energy, Electrification of Public Institutions, Clean Cooking, Mini-Grids and Solar Home Systems)",
+      "country": "COMESA region",
+      "buyer": "COMESA Secretariat",
+      "source": "COMESA Consultancies",
+      "url": "https://www.comesa.int/framework-agreement-for-policy-and-regulatory-advisory-services-on-distributed-renewable-energy-markets-productive-use-of-energy-electrification-of-public-institutions-clean-cooking-mini-grids-and/",
+      "published": "2026-12-16",
+      "deadline": "",
+      "type": "Consultancy",
+      "description": "",
+      "language": ""
+    }
+  ]
 }
