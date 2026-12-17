@@ -1,4 +1,18 @@
 {
-  "checkedAt": "2026-12-16T13:45:32.531418+00:00",
-  "notices": []
+  "checkedAt": "2026-12-17T08:54:15.390106+00:00",
+  "notices": [
+    {
+      "id": "zambia-zppa-4d65559b46626b2ac211",
+      "title": "TENDER FOR THE PROVISION OF BULK SMS SERVICES FOR THE NATIONAL PENSION SCHEME AUTHORITY (NAPSA) FOR A PERIOD OF ONE YEAR SUBJECT TO REVIEW AND RENEWAL FOR ANOTHER YEAR BASED ON SATISFACTORY PERFORMANCE - NAPSA/DICT/ONB/28/26",
+      "country": "Zambia",
+      "buyer": "",
+      "source": "Zambia ZPPA",
+      "url": "https://eprocure.zppa.org.zm/epps/notices/viewPublishedContractNotice.do?resourceId=33860015&documentId=33871133&noticeType=302&extId=33871130&lang=en&noticeId=33871130&isNational=false",
+      "published": "2026-12-16",
+      "deadline": "",
+      "type": "Tender notice",
+      "description": "",
+      "language": ""
+    }
+  ]
 }

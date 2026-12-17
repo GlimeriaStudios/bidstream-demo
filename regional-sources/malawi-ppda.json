@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-16T13:45:12.533022+00:00",
+  "checkedAt": "2026-12-17T08:53:54.772413+00:00",
   "notices": [
     {
       "id": "malawi-ppda-4ab132602fc63f267063",
@@ -106,19 +106,6 @@
       "language": ""
     },
     {
-      "id": "malawi-ppda-764671baa5038e80c2c3",
-      "title": "Supply and Delivery of refreshments and consumables for 2026-2027 season agricultural production",
-      "country": "Malawi",
-      "buyer": "Mchinji District Council",
-      "source": "Malawi PPDA",
-      "url": "https://ppda.mw/storage/documents/opentenders/RFQ%20for%20AGRICULTURE%20refreshments%20October%20for%20APES%20report.pdf",
-      "published": "2026-12-10",
-      "deadline": "2026-12-17",
-      "type": "Tender notice",
-      "description": "MCDC-IPDC-DOA-FNS-2627-01-2402",
-      "language": ""
-    },
-    {
       "id": "malawi-ppda-e47d927084ef4bbd3b9a",
       "title": "Provision, Installation and repair of Minor Electrical General Works Maintenances for the Accountant General Headquarters.",
       "country": "Malawi",
@@ -181,32 +168,6 @@
       "deadline": "2027-01-06",
       "type": "Tender notice",
       "description": "RA/DE/2026-27/TOLL/CZ/08, RA/DEV/2026-27/ TOLL/BT /07, RA/DEV/2026-27/TOLL/BLK/ 09",
-      "language": ""
-    },
-    {
-      "id": "malawi-ppda-88521676290f539dec0f",
-      "title": "PROVISION OF EXTERNAL AUDIT SERVICES",
-      "country": "Malawi",
-      "buyer": "Central Region Water Board",
-      "source": "Malawi PPDA",
-      "url": "https://ppda.mw/storage/documents/opentenders/EXTERN%20AUDIT%20PPDA.pdf",
-      "published": "2026-12-03",
-      "deadline": "2026-12-17",
-      "type": "Tender notice",
-      "description": "CRWB/C/EAS/2027",
-      "language": ""
-    },
-    {
-      "id": "malawi-ppda-9984fc355ca35da8a8ca",
-      "title": "PROVISION OF EXTERNAL AUDIT SERVICES-CLARIFICATION",
-      "country": "Malawi",
-      "buyer": "Central Region Water Board",
-      "source": "Malawi PPDA",
-      "url": "https://ppda.mw/storage/documents/opentenders/EAS%20CLARIFICATION%20PPDA.pdf",
-      "published": "2026-12-03",
-      "deadline": "2026-12-17",
-      "type": "Tender notice",
-      "description": "CRWB/C/EAS/2027",
       "language": ""
     },
     {

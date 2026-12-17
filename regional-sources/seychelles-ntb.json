@@ -1,6 +1,32 @@
 {
-  "checkedAt": "2026-12-15T22:10:41.843991+00:00",
+  "checkedAt": "2026-12-17T08:54:07.484753+00:00",
   "notices": [
+    {
+      "id": "seychelles-ntb-ec2406b2b1fc0e8fe055",
+      "title": "RD-Procurement One (1) 11-Seater Vehicle",
+      "country": "Seychelles",
+      "buyer": "",
+      "source": "Seychelles NTB",
+      "url": "https://www.ntb.sc/tenders/rd-procurement-one-1-11-seater-vehicle",
+      "published": "2026-12-15",
+      "deadline": "",
+      "type": "Tender notice",
+      "description": "",
+      "language": ""
+    },
+    {
+      "id": "seychelles-ntb-f22c569d135d544aa862",
+      "title": "RENOVATION OF WATER SPORT FACILITIES, GRAND ANSE, PRASLIN",
+      "country": "Seychelles",
+      "buyer": "",
+      "source": "Seychelles NTB",
+      "url": "https://www.ntb.sc/tenders/renovation-of-water-sport-facilities-grand-anse-praslin",
+      "published": "2026-12-15",
+      "deadline": "",
+      "type": "Tender notice",
+      "description": "",
+      "language": ""
+    },
     {
       "id": "seychelles-ntb-3f2cb161763b072fcf22",
       "title": "CONSTRUCTION OF BOUNDARY WALL FOR SFRSA AT EVE ISLAND, PRASLIN",
@@ -126,32 +152,6 @@
       "source": "Seychelles NTB",
       "url": "https://www.ntb.sc/tenders/construction-ofunderground-drainage-system-at-mont-buxton",
       "published": "2026-12-01",
-      "deadline": "",
-      "type": "Tender notice",
-      "description": "",
-      "language": ""
-    },
-    {
-      "id": "seychelles-ntb-3be3a09394670bcb4208",
-      "title": "CONSTRUCTION OF A MOTORABLE ACCESS ROAD AT GREENWICH, MT. BUXTON",
-      "country": "Seychelles",
-      "buyer": "",
-      "source": "Seychelles NTB",
-      "url": "https://www.ntb.sc/tenders/construction-of-a-motorable-access-road-at-greenwich-mt-buxton",
-      "published": "2026-11-30",
-      "deadline": "",
-      "type": "Tender notice",
-      "description": "",
-      "language": ""
-    },
-    {
-      "id": "seychelles-ntb-ad36beb2c59f0ad29759",
-      "title": "CONSTRUCTION OF FOOTPATH AT GRAND ANSE MAHE [PHASE 5]",
-      "country": "Seychelles",
-      "buyer": "",
-      "source": "Seychelles NTB",
-      "url": "https://www.ntb.sc/tenders/construction-of-footpath-at-grand-anse-mahe-phase-5",
-      "published": "2026-11-30",
       "deadline": "",
       "type": "Tender notice",
       "description": "",
