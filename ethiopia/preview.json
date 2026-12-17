@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-16",
+  "asOf": "2026-12-17",
   "preview": {
     "All industries": [
       {
@@ -87,15 +87,6 @@
         "published": "2026-12-02",
         "source": "World Bank",
         "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00485087"
-      },
-      {
-        "id": "OP00483618",
-        "title": "Consultancy service for Feasibility Study & Detail Designs for Small Dam for Water Supply and Sanitation Purpose for El-ogaden, Mubarak, Marsin, Filtu, Dollo-bay & Aware project Woredas",
-        "buyer": "Somali Regional Project Coordination Unit",
-        "deadline": "2026-12-16",
-        "published": "2026-11-25",
-        "source": "World Bank",
-        "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00483618"
       }
     ],
     "Finance & procurement": [
