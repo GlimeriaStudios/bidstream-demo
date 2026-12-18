@@ -1,6 +1,19 @@
 {
-  "checkedAt": "2026-12-17T08:53:54.772413+00:00",
+  "checkedAt": "2026-12-18T08:48:14.136536+00:00",
   "notices": [
+    {
+      "id": "malawi-ppda-c85ac15348902a536223",
+      "title": "Procurement of Hardware maintenance materials, catering, cleaning,landscaping, security and stationary (1)",
+      "country": "Malawi",
+      "buyer": "Machinga Teachers Training College",
+      "source": "Malawi PPDA",
+      "url": "https://ppda.mw/storage/documents/opentenders/202728-ADVERTISEMENT.pdf",
+      "published": "2026-12-18",
+      "deadline": "2027-01-18",
+      "type": "Tender notice",
+      "description": "MACHINGATTC2025-0016-1-27 -1",
+      "language": ""
+    },
     {
       "id": "malawi-ppda-4ab132602fc63f267063",
       "title": "Demolition & Maintenance of Small Building, Maintenance of Damaged Door and Painting",
@@ -67,19 +80,6 @@
       "language": ""
     },
     {
-      "id": "malawi-ppda-b532369875407471a3ea",
-      "title": "INVITATION TO TENDER - REQUEST FOR QUOTATIONS – PROCUREMENT OF WORKS (RCDF)",
-      "country": "Malawi",
-      "buyer": "Neno District Council",
-      "source": "Malawi PPDA",
-      "url": "https://ppda.mw/storage/documents/opentenders/NENO%20DISTRIC%20COUNCIL%20RCDF%20PHASE%202%20ADVERT.pdf",
-      "published": "2026-12-12",
-      "deadline": "2026-12-18",
-      "type": "Tender notice",
-      "description": "NNDC-PHASE 2-RCDF",
-      "language": ""
-    },
-    {
       "id": "malawi-ppda-eadfd130675976a34438",
       "title": "NOTICE OF INTENTION TO PROCURE DEFINITIVE POSTAGE STAMPS THROUGH RESTRICTED TENDERING",
       "country": "Malawi",
@@ -90,19 +90,6 @@
       "deadline": "2027-01-04",
       "type": "Tender notice",
       "description": "MPC/PS/2026/12/1",
-      "language": ""
-    },
-    {
-      "id": "malawi-ppda-27366407ba3297afed54",
-      "title": "Installation of Solar Powered street Lights along M6 Road in Mwanza District Council",
-      "country": "Malawi",
-      "buyer": "Mwanza District Council",
-      "source": "Malawi PPDA",
-      "url": "https://ppda.mw/storage/documents/opentenders/RFQ%200193%20INSTALLATION%20OF%20SOLAR%20POWERED%20STREET%20LIGHTS.pdf",
-      "published": "2026-12-11",
-      "deadline": "2026-12-18",
-      "type": "Tender notice",
-      "description": "MNDC/W/RCDF/26/27/0193.",
       "language": ""
     },
     {
@@ -181,19 +168,6 @@
       "deadline": "2026-12-30",
       "type": "Tender notice",
       "description": "(CZTTC/SS/2026-2027/NCB/001) (CZTTC/LS/2026-2027/NCB/001)(CZTTC/CS/2026-2027/NCB/001)",
-      "language": ""
-    },
-    {
-      "id": "malawi-ppda-e4b045ace5a47832dd5a",
-      "title": "SUPPLY AND DELIVERY OF MOTOR VEHICLES AND GRADER",
-      "country": "Malawi",
-      "buyer": "Dowa District Council",
-      "source": "Malawi PPDA",
-      "url": "https://ppda.mw/storage/documents/opentenders/Advert%202%20grader%20dowa.pdf",
-      "published": "2026-11-30",
-      "deadline": "2026-12-18",
-      "type": "Tender notice",
-      "description": "DADC/RCDF/MOTORVEHICLE/2627",
       "language": ""
     },
     {
