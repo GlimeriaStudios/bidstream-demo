@@ -1,6 +1,19 @@
 {
-  "checkedAt": "2026-12-18T08:48:20.573458+00:00",
+  "checkedAt": "2026-12-19T08:36:50.895484+00:00",
   "notices": [
+    {
+      "id": "ethiopia-eep-982c72f688739b3311ea",
+      "title": "Request for Expressions of Interest: Engineering & Architectural Services for EEP’s Training Institute and Capacity Building Project",
+      "country": "Ethiopia",
+      "buyer": "Ethiopian Electric Power",
+      "source": "Ethiopia EEP",
+      "url": "https://www.eep.com.et/?tender=request-for-expressions-of-interest-engineering-architectural-services-for-eeps-training-institute-and-capacity-building-project",
+      "published": "2026-12-18",
+      "deadline": "",
+      "type": "Tender notice",
+      "description": "",
+      "language": ""
+    },
     {
       "id": "ethiopia-eep-6b74d97fd858addb881c",
       "title": "REOI: Consultancy Services for the Study and Development of the Smart Grid and Digital Transformation Roadmap",

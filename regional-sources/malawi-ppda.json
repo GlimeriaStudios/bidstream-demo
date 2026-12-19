@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-18T08:48:14.136536+00:00",
+  "checkedAt": "2026-12-19T08:36:33.345549+00:00",
   "notices": [
     {
       "id": "malawi-ppda-c85ac15348902a536223",
@@ -12,6 +12,19 @@
       "deadline": "2027-01-18",
       "type": "Tender notice",
       "description": "MACHINGATTC2025-0016-1-27 -1",
+      "language": ""
+    },
+    {
+      "id": "malawi-ppda-ba4bf05d53d9c04029fa",
+      "title": "INVATATION FOR BIDS-RFQ RCDF PHASE 2 PROVISION OF WORKS",
+      "country": "Malawi",
+      "buyer": "Neno District Council",
+      "source": "Malawi PPDA",
+      "url": "https://ppda.mw/storage/documents/opentenders/RCDF%20ADVERT%20PHASE%202%20THIRD%20EDIT...._041428.pdf",
+      "published": "2026-12-17",
+      "deadline": "2026-12-21",
+      "type": "Tender notice",
+      "description": "NNDC-PHASE 2-RCDF",
       "language": ""
     },
     {
