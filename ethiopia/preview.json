@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-18",
+  "asOf": "2026-12-19",
   "preview": {
     "All industries": [
       {
@@ -28,15 +28,6 @@
         "published": "2026-12-03",
         "source": "World Bank",
         "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00485415"
-      },
-      {
-        "id": "OP00485087",
-        "title": "Consultancy Services for Environmental and Social Compliance Audit of the Lowlands Livelihood Resilience Project Phase II",
-        "buyer": "Ministry of irrigation and Lowland Development",
-        "deadline": "2026-12-18",
-        "published": "2026-12-02",
-        "source": "World Bank",
-        "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00485087"
       },
       {
         "id": "OP00485013",
@@ -78,38 +69,9 @@
         "published": "2026-12-03",
         "source": "World Bank",
         "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00485415"
-      },
-      {
-        "id": "OP00485087",
-        "title": "Consultancy Services for Environmental and Social Compliance Audit of the Lowlands Livelihood Resilience Project Phase II",
-        "buyer": "Ministry of irrigation and Lowland Development",
-        "deadline": "2026-12-18",
-        "published": "2026-12-02",
-        "source": "World Bank",
-        "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00485087"
       }
     ],
-    "Finance & procurement": [
-      {
-        "id": "OP00485087",
-        "title": "Consultancy Services for Environmental and Social Compliance Audit of the Lowlands Livelihood Resilience Project Phase II",
-        "buyer": "Ministry of irrigation and Lowland Development",
-        "deadline": "2026-12-18",
-        "published": "2026-12-02",
-        "source": "World Bank",
-        "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00485087"
-      }
-    ],
-    "Skills & employment": [
-      {
-        "id": "OP00485087",
-        "title": "Consultancy Services for Environmental and Social Compliance Audit of the Lowlands Livelihood Resilience Project Phase II",
-        "buyer": "Ministry of irrigation and Lowland Development",
-        "deadline": "2026-12-18",
-        "published": "2026-12-02",
-        "source": "World Bank",
-        "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00485087"
-      }
-    ]
+    "Finance & procurement": [],
+    "Skills & employment": []
   }
 }
