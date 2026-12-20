@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-19T09:13:33.353Z",
+  "checkedAt": "2026-12-20T09:24:32.168Z",
   "notices": [
     {
       "id": "ke-ppip-317186",
@@ -216,30 +216,6 @@
       "deadline": "2026-12-21 11:00:00",
       "type": "Works",
       "description": "2710468 -2026/2027"
-    },
-    {
-      "id": "ke-ppip-316910",
-      "title": "PROVISION   OF INSURANCE BROKERAGE SERVICES (GENERAL INSURANCE SERVICES) FOR EGERTON UNIVERSITY",
-      "country": "Kenya",
-      "buyer": "Egerton University",
-      "source": "Kenya PPIP",
-      "url": "https://tenders.go.ke/tenders/316910",
-      "published": "2026-12-09 00:00:00",
-      "deadline": "2026-12-21 11:00:00",
-      "type": "Non Consultancy Services",
-      "description": "EU/FC/04/2026-2027"
-    },
-    {
-      "id": "ke-ppip-316909",
-      "title": "PROVISION OF INSURANCE BROKERAGE SERVICES (GROUP LIFE )FOR EGERTON UNIVERSITY",
-      "country": "Kenya",
-      "buyer": "Egerton University",
-      "source": "Kenya PPIP",
-      "url": "https://tenders.go.ke/tenders/316909",
-      "published": "2026-12-09 00:00:00",
-      "deadline": "2026-12-21 11:00:00",
-      "type": "Non Consultancy Services",
-      "description": "EU/FC/05/2026-2027"
     },
     {
       "id": "ke-ppip-316703",
@@ -2510,6 +2486,30 @@
       "description": "NCWSC/43/2026"
     },
     {
+      "id": "ke-ppip-317846",
+      "title": "PROPOSED CONSTRUCTION TO COMPLETION OF 1NO. CLASSROOM AT BERUR PRIMARY SCHOOL",
+      "country": "Kenya",
+      "buyer": "NG-CDF AINABKOI",
+      "source": "Kenya PPIP",
+      "url": "https://tenders.go.ke/tenders/317846",
+      "published": "2026-12-18 00:00:00",
+      "deadline": "2026-12-28 10:00:00",
+      "type": "Works",
+      "description": "BRPS/CLRM/002/2026/2027"
+    },
+    {
+      "id": "ke-ppip-317845",
+      "title": "PROPOSED CONSTRUCTION TO COMPLETION OF 1NO. CLASSROOM AT CHEPKURMUM MIXED DAY SECONDARY SCHOOL",
+      "country": "Kenya",
+      "buyer": "NG-CDF AINABKOI",
+      "source": "Kenya PPIP",
+      "url": "https://tenders.go.ke/tenders/317845",
+      "published": "2026-12-18 00:00:00",
+      "deadline": "2026-12-28 10:00:00",
+      "type": "Works",
+      "description": "CMDSS/CLRM/002/2026/2027"
+    },
+    {
       "id": "ke-ppip-317843",
       "title": "PROPOSED DEVELOPMENT OF NON-MOTORISED TRANSPORT (NMT) FACILITIES, GREENING OF STREETS AND SOLID WASTE COLLECTION IN BONDO TOWN, BONDO MUNICIPALITY",
       "country": "Kenya",
@@ -3708,6 +3708,18 @@
       "deadline": "2026-12-28 23:00:00",
       "type": "Works",
       "description": "2709851"
+    },
+    {
+      "id": "ke-ppip-317848",
+      "title": "SUPPLY AND DELIVERY OF BRANDED UNIFORM APRONS",
+      "country": "Kenya",
+      "buyer": "COUNTY COMMISSIONER BUNGOMA",
+      "source": "Kenya PPIP",
+      "url": "https://tenders.go.ke/tenders/317848",
+      "published": "2026-12-18 00:00:00",
+      "deadline": "2026-12-29 10:00:00",
+      "type": "Goods",
+      "description": "BGM/CNTY/NGAAF/ 002/2026-2027"
     },
     {
       "id": "ke-ppip-317842",
@@ -5054,6 +5066,30 @@
       "description": "KNH/T/78/2026-2028"
     },
     {
+      "id": "ke-ppip-316910",
+      "title": "PROVISION   OF INSURANCE BROKERAGE SERVICES (GENERAL INSURANCE SERVICES) FOR EGERTON UNIVERSITY",
+      "country": "Kenya",
+      "buyer": "Egerton University",
+      "source": "Kenya PPIP",
+      "url": "https://tenders.go.ke/tenders/316910",
+      "published": "2026-12-09 00:00:00",
+      "deadline": "2026-12-30 10:00:00",
+      "type": "Non Consultancy Services",
+      "description": "EU/FC/04/2026-2027"
+    },
+    {
+      "id": "ke-ppip-316909",
+      "title": "PROVISION OF INSURANCE BROKERAGE SERVICES (GROUP LIFE )FOR EGERTON UNIVERSITY",
+      "country": "Kenya",
+      "buyer": "Egerton University",
+      "source": "Kenya PPIP",
+      "url": "https://tenders.go.ke/tenders/316909",
+      "published": "2026-12-09 00:00:00",
+      "deadline": "2026-12-30 10:00:00",
+      "type": "Non Consultancy Services",
+      "description": "EU/FC/05/2026-2027"
+    },
+    {
       "id": "ke-ppip-316169",
       "title": "PROPOSED CONSTRUCTION OF FIVE DOOR TOILET BLOCK",
       "country": "Kenya",
@@ -6396,6 +6432,18 @@
       "deadline": "2027-01-08 10:59:00",
       "type": "Goods",
       "description": "RVNP/BOG/FA/97/2026 – 2027"
+    },
+    {
+      "id": "ke-ppip-317844",
+      "title": "INVITATION TO TENDER FOR THE DISPOSAL OF OBSOLETE, UNSERVICEABLE AND SURPLUS ASSETS FY 2026-2027",
+      "country": "Kenya",
+      "buyer": "Kitui Water & Sanitation Company",
+      "source": "Kenya PPIP",
+      "url": "https://tenders.go.ke/tenders/317844",
+      "published": "2026-12-17 00:00:00",
+      "deadline": "2027-01-08 11:00:00",
+      "type": "Disposal of assets",
+      "description": "KITWASCO/OT/035/2026-2027"
     },
     {
       "id": "ke-ppip-317594",
