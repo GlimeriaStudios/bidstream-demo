@@ -1,6 +1,58 @@
 {
-  "checkedAt": "2026-12-19T08:37:21.794263+00:00",
+  "checkedAt": "2026-12-20T08:45:34.306251+00:00",
   "notices": [
+    {
+      "id": "boamp-indian-ocean-e8ded0abf9c8e6127f79",
+      "title": "Accord cadre à bons de commande d’acquisition de véhicules SUV et de berline segment C",
+      "country": "Réunion",
+      "buyer": "DEPARTEMENT DE LA REUNION",
+      "source": "BOAMP Indian Ocean",
+      "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-122542",
+      "published": "2026-12-20",
+      "deadline": "2027-01-20T11:00:00+00:00",
+      "type": "Tender notice",
+      "description": "BOAMP / DILA 26-122542",
+      "language": "fr"
+    },
+    {
+      "id": "boamp-indian-ocean-6444c5712dc5a2f23790",
+      "title": "Fourniture d'abonnements Microsoft 365 et accompagnement à la mise en service de l'environnement",
+      "country": "Réunion",
+      "buyer": "SPL O.P.E. Oser pour l'éducation",
+      "source": "BOAMP Indian Ocean",
+      "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-122543",
+      "published": "2026-12-20",
+      "deadline": "2027-01-15T10:00:00+00:00",
+      "type": "Tender notice",
+      "description": "BOAMP / DILA 26-122543",
+      "language": "fr"
+    },
+    {
+      "id": "boamp-indian-ocean-13ad102280f669217e1c",
+      "title": "Prestations de gardiennage et de surveillance des bâtiments et sites du TO",
+      "country": "Réunion",
+      "buyer": "Communauté d'Agglomération Territoire de la Côte Ouest (974)",
+      "source": "BOAMP Indian Ocean",
+      "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-122558",
+      "published": "2026-12-20",
+      "deadline": "2027-01-22T08:00:00+00:00",
+      "type": "Tender notice",
+      "description": "BOAMP / DILA 26-122558",
+      "language": "fr"
+    },
+    {
+      "id": "boamp-indian-ocean-ea7fb28af4de220326e6",
+      "title": "Accord-cadre multiattributaires à bons de commande - missions de coordination sécurité et protection de la santé pour les travaux du SIDELEC - 5 lots",
+      "country": "Réunion",
+      "buyer": "Syndicat Intercommunal d'Électricité de la Réunion (SIDÉLEC Réunion)",
+      "source": "BOAMP Indian Ocean",
+      "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-122519",
+      "published": "2026-12-19",
+      "deadline": "2027-02-15T12:00:00+00:00",
+      "type": "Tender notice",
+      "description": "BOAMP / DILA 26-122519",
+      "language": "fr"
+    },
     {
       "id": "boamp-indian-ocean-a74b3a9096674607d132",
       "title": "Mission de maitrise d’œuvre - Reconstruction post chido lycée SADA (gymnase et toitures) et création d'un zone d'ombre",
@@ -1182,6 +1234,19 @@
       "deadline": "2028-05-19T09:00:00+00:00",
       "type": "Tender notice",
       "description": "BOAMP / DILA 24-31969",
+      "language": "fr"
+    },
+    {
+      "id": "boamp-indian-ocean-67e1e036a4531de3265f",
+      "title": "Accord-cadre relatif à l’enlèvement et le traitement de déchets non dangereux",
+      "country": "Mayotte",
+      "buyer": "EPPCM - Établissement Public du Port de Commerce de Mayotte (976)",
+      "source": "BOAMP Indian Ocean",
+      "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-123233",
+      "published": "2026-12-19",
+      "deadline": "2027-01-19T12:00:00+00:00",
+      "type": "Tender notice",
+      "description": "BOAMP / DILA 26-123233",
       "language": "fr"
     },
     {
