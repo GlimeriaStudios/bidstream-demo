@@ -1,18 +1,6 @@
 {
-  "checkedAt": "2026-12-20T09:22:34.294Z",
+  "checkedAt": "2026-12-21T10:33:38.440Z",
   "notices": [
-    {
-      "id": "et-epss-17",
-      "title": "Procurement of Medical Equipment 2019",
-      "country": "Ethiopia",
-      "buyer": "Ethiopian Pharmaceutical Supply Service",
-      "source": "Ethiopia EPSS",
-      "url": "https://www.epss.gov.et/epss/tenders/17",
-      "published": "",
-      "deadline": "2026-12-21",
-      "type": "NCB",
-      "description": "Medical Equipment"
-    },
     {
       "id": "et-epss-15",
       "title": "Procurement of Pharmaceuticals for EPHI",
