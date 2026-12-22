@@ -1,6 +1,19 @@
 {
-  "checkedAt": "2026-12-21T09:40:49.502023+00:00",
+  "checkedAt": "2026-12-22T09:34:06.099101+00:00",
   "notices": [
+    {
+      "id": "malawi-ppda-428bec2a4b7d698ce53f",
+      "title": "KASUNGU AND CHIKWAWA BUIDING MATERIALS",
+      "country": "Malawi",
+      "buyer": "Malawi Prison Service",
+      "source": "Malawi PPDA",
+      "url": "https://ppda.mw/storage/documents/opentenders/RFQ%20FOR%20BUILDING%20MATERIAL-KASUNGU%20AND%20CHIKWAWA.pdf",
+      "published": "2026-12-22",
+      "deadline": "2026-12-29",
+      "type": "Tender notice",
+      "description": "RFQ/PRIS/FM/2025-2026/50",
+      "language": ""
+    },
     {
       "id": "malawi-ppda-cc581bfc40bfd2960e9e",
       "title": "refilling of Oxygen Cylindres",
@@ -142,19 +155,6 @@
       "deadline": "2027-01-19",
       "type": "Tender notice",
       "description": "ADL/NCB/Goods/2026-27/03",
-      "language": ""
-    },
-    {
-      "id": "malawi-ppda-9ba51cf9b20caf6bfb5d",
-      "title": "Supply and Delivery of Motor vehicle and Motor Cycles",
-      "country": "Malawi",
-      "buyer": "Mulanje District Council",
-      "source": "Malawi PPDA",
-      "url": "https://ppda.mw/storage/documents/opentenders/Advert%20for%20RCDF%20Projects-MJ%20%20Dec%202026%20Motorbikes.pdf",
-      "published": "2026-12-03",
-      "deadline": "2026-12-22",
-      "type": "Tender notice",
-      "description": "MJDC/IPDC/2627/04/RCDF",
       "language": ""
     },
     {
