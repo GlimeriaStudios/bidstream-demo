@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-21",
+  "asOf": "2026-12-22",
   "preview": {
     "All industries": [
       {
@@ -28,15 +28,6 @@
         "published": "2026-12-03",
         "source": "World Bank",
         "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00485415"
-      },
-      {
-        "id": "OP00485013",
-        "title": "Consultancy Services for Construction Supervision of Belewa–Serkema–Bura-Cheme Gravel Access Road (14.129 km) in Biyoawalle Woreda (Lot 1) and Adigafelema–Hulahulul Gravel Access Road (6.007 km) in Aseliso Woreda (Lot 2)",
-        "buyer": "Diredawa RPCU",
-        "deadline": "2026-12-21",
-        "published": "2026-12-01",
-        "source": "World Bank",
-        "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00485013"
       }
     ],
     "Digital & IT": [],
@@ -49,15 +40,6 @@
         "published": "2026-12-05",
         "source": "World Bank",
         "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00485810"
-      },
-      {
-        "id": "OP00485013",
-        "title": "Consultancy Services for Construction Supervision of Belewa–Serkema–Bura-Cheme Gravel Access Road (14.129 km) in Biyoawalle Woreda (Lot 1) and Adigafelema–Hulahulul Gravel Access Road (6.007 km) in Aseliso Woreda (Lot 2)",
-        "buyer": "Diredawa RPCU",
-        "deadline": "2026-12-21",
-        "published": "2026-12-01",
-        "source": "World Bank",
-        "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00485013"
       }
     ],
     "Agriculture & environment": [
