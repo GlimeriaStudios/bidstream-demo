@@ -1,6 +1,19 @@
 {
-  "checkedAt": "2026-12-22T09:34:06.099101+00:00",
+  "checkedAt": "2026-12-23T09:07:03.635918+00:00",
   "notices": [
+    {
+      "id": "malawi-ppda-23f74b309697572f89d1",
+      "title": "Procurement of Medical Services for NRWB- 2027-2028",
+      "country": "Malawi",
+      "buyer": "Northern Region Water Board",
+      "source": "Malawi PPDA",
+      "url": "https://ppda.mw/storage/documents/opentenders/IFB%20Medical%20Services%2023rd%20Dec%202026_101715.pdf",
+      "published": "2026-12-23",
+      "deadline": "2027-01-12",
+      "type": "Tender notice",
+      "description": "NRWB/10/26",
+      "language": ""
+    },
     {
       "id": "malawi-ppda-428bec2a4b7d698ce53f",
       "title": "KASUNGU AND CHIKWAWA BUIDING MATERIALS",
@@ -12,6 +25,19 @@
       "deadline": "2026-12-29",
       "type": "Tender notice",
       "description": "RFQ/PRIS/FM/2025-2026/50",
+      "language": ""
+    },
+    {
+      "id": "malawi-ppda-11f12c5f08c434fddc96",
+      "title": "RFQ-ZOMBA WORKSHOP MATERIALS",
+      "country": "Malawi",
+      "buyer": "Malawi Prison Service",
+      "source": "Malawi PPDA",
+      "url": "https://ppda.mw/storage/documents/opentenders/ZOMBA%20WORK%20SHOP%20MATERIALS-2026.pdf",
+      "published": "2026-12-22",
+      "deadline": "2026-12-29",
+      "type": "Tender notice",
+      "description": "RFQ-PRIS-FM-2026-2027-49",
       "language": ""
     },
     {

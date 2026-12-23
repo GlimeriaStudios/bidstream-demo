@@ -1,6 +1,71 @@
 {
-  "checkedAt": "2026-12-22T09:35:06.856437+00:00",
+  "checkedAt": "2026-12-23T09:07:43.625601+00:00",
   "notices": [
+    {
+      "id": "boamp-indian-ocean-3c00160683b38842f93a",
+      "title": "Marché de maîtrise d’œuvre pour la construction de la Maison Départementale de l’Entre-Deux",
+      "country": "Réunion",
+      "buyer": "DEPARTEMENT DE LA REUNION",
+      "source": "BOAMP Indian Ocean",
+      "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-123786",
+      "published": "2026-12-23",
+      "deadline": "2027-02-11T11:00:00+00:00",
+      "type": "Tender notice",
+      "description": "BOAMP / DILA 26-123786",
+      "language": "fr"
+    },
+    {
+      "id": "boamp-indian-ocean-3ff2d12563a39fbcdce4",
+      "title": "PRELEVEMENT D'EAUX CONTINENTALES ET DE SEDIMENTS",
+      "country": "Réunion",
+      "buyer": "Office de l'eau Réunion",
+      "source": "BOAMP Indian Ocean",
+      "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-123889",
+      "published": "2026-12-23",
+      "deadline": "2027-01-25T08:00:00+00:00",
+      "type": "Tender notice",
+      "description": "BOAMP / DILA 26-123889",
+      "language": "fr"
+    },
+    {
+      "id": "boamp-indian-ocean-30d5f6693be50660f046",
+      "title": "RELANCE MARCHE PUBLIC DE TRANSPORT SCOLAIRE DE LA COMMUNE DE SAINT-DENIS – LOT K",
+      "country": "Réunion",
+      "buyer": "COMMUNAUTE INTERCOMMUNALE NORD REUNION",
+      "source": "BOAMP Indian Ocean",
+      "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-124009",
+      "published": "2026-12-23",
+      "deadline": "2027-02-12T08:00:00+00:00",
+      "type": "Tender notice",
+      "description": "BOAMP / DILA 26-124009",
+      "language": "fr"
+    },
+    {
+      "id": "boamp-indian-ocean-b56f61e9bbe2053ce964",
+      "title": "ACHAT ET LIVRAISON DE DENREES ALIMENTAIRES 2027 - COMMUNE DE SAINTE-ROSE",
+      "country": "Réunion",
+      "buyer": "Mairie de Sainte-Rose",
+      "source": "BOAMP Indian Ocean",
+      "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-124018",
+      "published": "2026-12-23",
+      "deadline": "2027-01-22T08:00:00+00:00",
+      "type": "Tender notice",
+      "description": "BOAMP / DILA 26-124018",
+      "language": "fr"
+    },
+    {
+      "id": "boamp-indian-ocean-eec240a5c120a34ba11e",
+      "title": "ACCORD CADRE DE PRESTATIONS DE SEQUENCAGE (6 lots)",
+      "country": "Réunion",
+      "buyer": "Institut de Recherche pour le Développement",
+      "source": "BOAMP Indian Ocean",
+      "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-124025",
+      "published": "2026-12-23",
+      "deadline": "2027-01-25T12:00:00+00:00",
+      "type": "Tender notice",
+      "description": "BOAMP / DILA 26-124025",
+      "language": "fr"
+    },
     {
       "id": "boamp-indian-ocean-f249a6836a3aa6753ca4",
       "title": "Accord cadre mixte de location de véhicules sans chauffeurs–programme 2027-2031",
@@ -1146,19 +1211,6 @@
       "language": "fr"
     },
     {
-      "id": "boamp-indian-ocean-24db67dc71a679a61cbd",
-      "title": "Relance du lot 1 - Prestations de maintenance, de mise aux normes et de contrôles réglementaires des ouvrages et installations du Stade en Eaux Vives à Sainte-Suzanne",
-      "country": "Réunion",
-      "buyer": "COMMUNAUTE INTERCOMMUNALE NORD REUNION",
-      "source": "BOAMP Indian Ocean",
-      "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-111547",
-      "published": "2026-11-18",
-      "deadline": "2026-12-23T08:00:00+00:00",
-      "type": "Tender notice",
-      "description": "BOAMP / DILA 26-111547",
-      "language": "fr"
-    },
-    {
       "id": "boamp-indian-ocean-561e56be674fbdeaab3f",
       "title": "26DMT121_Marché des transports scolaires du Territoire de l’Ouest - Lots 1 à 19",
       "country": "Réunion",
@@ -1169,19 +1221,6 @@
       "deadline": "2027-01-18T08:00:00+00:00",
       "type": "Tender notice",
       "description": "BOAMP / DILA 26-111567",
-      "language": "fr"
-    },
-    {
-      "id": "boamp-indian-ocean-34436cff8d23bdee0d51",
-      "title": "FOURNITURE DE SERVICES DE TÉLÉPHONIE MOBILE, DE TERMINAUX ET D'ACCESSOIRES POUR LA SPL OPÉ",
-      "country": "Réunion",
-      "buyer": "Société Publique Locale OPÉ (Oser Pour l'Éducation)",
-      "source": "BOAMP Indian Ocean",
-      "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-110978",
-      "published": "2026-11-17",
-      "deadline": "2026-12-22T10:00:00+00:00",
-      "type": "Tender notice",
-      "description": "BOAMP / DILA 26-110978",
       "language": "fr"
     },
     {
@@ -1260,6 +1299,45 @@
       "deadline": "2028-05-19T09:00:00+00:00",
       "type": "Tender notice",
       "description": "BOAMP / DILA 24-31969",
+      "language": "fr"
+    },
+    {
+      "id": "boamp-indian-ocean-657c883e2d79b71cece4",
+      "title": "Acquisition de véhicules neufs et engin de TP pour les services de la Commune de Bandraboua",
+      "country": "Mayotte",
+      "buyer": "Commune de Bandraboua",
+      "source": "BOAMP Indian Ocean",
+      "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-123765",
+      "published": "2026-12-23",
+      "deadline": "2027-01-29T09:00:00+00:00",
+      "type": "Tender notice",
+      "description": "BOAMP / DILA 26-123765",
+      "language": "fr"
+    },
+    {
+      "id": "boamp-indian-ocean-f8ac1305b615877614c6",
+      "title": "Mission de maîtrise d'œuvre pour les opérations d'investissement portant sur les réseaux et ouvrages d'eaux pluviales urbaines du territoire de la CADEMA",
+      "country": "Mayotte",
+      "buyer": "Communauté d'Agglomération de Dembéni-Mamoudzou (976)",
+      "source": "BOAMP Indian Ocean",
+      "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-123787",
+      "published": "2026-12-23",
+      "deadline": "2027-01-29T09:00:00+00:00",
+      "type": "Tender notice",
+      "description": "BOAMP / DILA 26-123787",
+      "language": "fr"
+    },
+    {
+      "id": "boamp-indian-ocean-edd04609f701cc31d6a6",
+      "title": "Acquisition de véhicules pour les services de la communauté d’agglomération dembeni-mamoudzou.",
+      "country": "Mayotte",
+      "buyer": "Communauté d'Agglomération de Dembéni-Mamoudzou (976)",
+      "source": "BOAMP Indian Ocean",
+      "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-123973",
+      "published": "2026-12-23",
+      "deadline": "2027-01-25T09:00:00+00:00",
+      "type": "Tender notice",
+      "description": "BOAMP / DILA 26-123973",
       "language": "fr"
     },
     {
