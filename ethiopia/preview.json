@@ -1,16 +1,7 @@
 {
-  "asOf": "2026-12-23",
+  "asOf": "2026-12-24",
   "preview": {
     "All industries": [
-      {
-        "id": "OP00485810",
-        "title": "Consultancy Service for Construction Supervision for Construction of Jamu-Kudum-Darja-Shasha gravel road [31 Km] in Meanit Shasha , Tum-Haro gravel road [17 Km] and Tum medium span bridge (20m span) in Maji & Gara medium span bridge (16m) in Goba",
-        "buyer": "South Western Ethiopia RPCU",
-        "deadline": "2026-12-23",
-        "published": "2026-12-05",
-        "source": "World Bank",
-        "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00485810"
-      },
       {
         "id": "OP00485803",
         "title": "Consultancy Service to Conduct Mid Term Evaluation Survey (MTR) for LLRP-II",
@@ -31,17 +22,7 @@
       }
     ],
     "Digital & IT": [],
-    "Transport & infrastructure": [
-      {
-        "id": "OP00485810",
-        "title": "Consultancy Service for Construction Supervision for Construction of Jamu-Kudum-Darja-Shasha gravel road [31 Km] in Meanit Shasha , Tum-Haro gravel road [17 Km] and Tum medium span bridge (20m span) in Maji & Gara medium span bridge (16m) in Goba",
-        "buyer": "South Western Ethiopia RPCU",
-        "deadline": "2026-12-23",
-        "published": "2026-12-05",
-        "source": "World Bank",
-        "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00485810"
-      }
-    ],
+    "Transport & infrastructure": [],
     "Agriculture & environment": [
       {
         "id": "OP00485415",
