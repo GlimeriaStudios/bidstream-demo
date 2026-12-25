@@ -1,39 +1,10 @@
 {
-  "asOf": "2026-12-24",
+  "asOf": "2026-12-25",
   "preview": {
-    "All industries": [
-      {
-        "id": "OP00485803",
-        "title": "Consultancy Service to Conduct Mid Term Evaluation Survey (MTR) for LLRP-II",
-        "buyer": "Ministry of irrigation and Lowland Development",
-        "deadline": "2026-12-24",
-        "published": "2026-12-05",
-        "source": "World Bank",
-        "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00485803"
-      },
-      {
-        "id": "OP00485415",
-        "title": "Consultancy service for Feasibility Study & Detail Designs for Solar Powered Small-Scale Pumping Irrigation Scheme in Dolo bay,Dekasuftu,Mubarak, Jarti, Hadagalo,Elele and Adadle project Woredas",
-        "buyer": "Somali Regional Project Coordination Unit",
-        "deadline": "2026-12-24",
-        "published": "2026-12-03",
-        "source": "World Bank",
-        "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00485415"
-      }
-    ],
+    "All industries": [],
     "Digital & IT": [],
     "Transport & infrastructure": [],
-    "Agriculture & environment": [
-      {
-        "id": "OP00485415",
-        "title": "Consultancy service for Feasibility Study & Detail Designs for Solar Powered Small-Scale Pumping Irrigation Scheme in Dolo bay,Dekasuftu,Mubarak, Jarti, Hadagalo,Elele and Adadle project Woredas",
-        "buyer": "Somali Regional Project Coordination Unit",
-        "deadline": "2026-12-24",
-        "published": "2026-12-03",
-        "source": "World Bank",
-        "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00485415"
-      }
-    ],
+    "Agriculture & environment": [],
     "Finance & procurement": [],
     "Skills & employment": []
   }
