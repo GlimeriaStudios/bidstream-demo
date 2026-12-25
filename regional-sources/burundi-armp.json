@@ -1,6 +1,19 @@
 {
-  "checkedAt": "2026-12-24T09:23:05.475346+00:00",
+  "checkedAt": "2026-12-25T09:30:58.017075+00:00",
   "notices": [
+    {
+      "id": "burundi-armp-13524f6b095fa6610201",
+      "title": "AVIS D’APPEL D’OFFRES OUVERT NATIONAL N°DNCMP /360/ F/2026-2027 RELATIF A LA FOURNITUREDES EQUIPEMENTS INFORMATIQUES POUR LE MINISTERE",
+      "country": "Burundi",
+      "buyer": "",
+      "source": "Burundi ARMP",
+      "url": "https://armp.gov.bi/archives/13099",
+      "published": "2026-12-24",
+      "deadline": "",
+      "type": "Fournitures",
+      "description": "",
+      "language": "fr"
+    },
     {
       "id": "burundi-armp-ac3fb2fa9b7d7b30e53f",
       "title": "DOSSIERD’APPEL D’OFFRES OUVERT INTERNATIONALN°DNCMP/81/S/2026-2027 RELATIF AU RENOUVELLEMENT DUSUPPORT TECHNIQUE SUR LE SYSTEME DE TELEPHONIE IP ET PHONEX",
@@ -1532,19 +1545,6 @@
       "published": "2026-11-10",
       "deadline": "",
       "type": "Services",
-      "description": "",
-      "language": "fr"
-    },
-    {
-      "id": "burundi-armp-a8cbd753576fefd64eb1",
-      "title": "Appel d’Offres Ouvert National N° DNCMP/280/F/2026-2027 pour la fourniture de 7.000 litres de Kitazin (Iprobenfos 48 % EC) à la Société Régionale de Développement de I’IMBO, S.R.D.I.",
-      "country": "Burundi",
-      "buyer": "",
-      "source": "Burundi ARMP",
-      "url": "https://armp.gov.bi/archives/12522",
-      "published": "2026-11-09",
-      "deadline": "",
-      "type": "Fournitures",
       "description": "",
       "language": "fr"
     }
