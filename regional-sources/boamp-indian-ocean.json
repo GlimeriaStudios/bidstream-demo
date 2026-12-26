@@ -1,6 +1,32 @@
 {
-  "checkedAt": "2026-12-25T09:31:34.059366+00:00",
+  "checkedAt": "2026-12-26T09:05:42.516952+00:00",
   "notices": [
+    {
+      "id": "boamp-indian-ocean-a9520717cc440c0acfc2",
+      "title": "Fourniture et livraison de pièces mécaniques bus et remise en état des carrosseries dans le cadre d'un programme de rénovation partielle du parc",
+      "country": "Réunion",
+      "buyer": "SEMITTEL (974)",
+      "source": "BOAMP Indian Ocean",
+      "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-124814",
+      "published": "2026-12-26",
+      "deadline": "2027-02-01T12:00:00+00:00",
+      "type": "Tender notice",
+      "description": "BOAMP / DILA 26-124814",
+      "language": "fr"
+    },
+    {
+      "id": "boamp-indian-ocean-811c81d94197a5ac7a9f",
+      "title": "service réseau dans les territoires d’outre-mer français au profit du RIE",
+      "country": "Réunion, Mayotte",
+      "buyer": "SPM-DSAF",
+      "source": "BOAMP Indian Ocean",
+      "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-124686",
+      "published": "2026-12-25",
+      "deadline": "2027-01-15T12:00:00+00:00",
+      "type": "Tender notice",
+      "description": "BOAMP / DILA 26-124686",
+      "language": "fr"
+    },
     {
       "id": "boamp-indian-ocean-19b6b09eee13807596b0",
       "title": "transport maritime d'étrangers en situation irrégulière",
@@ -1897,19 +1923,6 @@
       "deadline": "2026-12-30T12:00:00+00:00",
       "type": "Tender notice",
       "description": "BOAMP / DILA 26-114915",
-      "language": "fr"
-    },
-    {
-      "id": "boamp-indian-ocean-94be9a01705e89160e43",
-      "title": "Marché de prestation de services en assurances de la Société Immobilière de Mayotte",
-      "country": "Mayotte",
-      "buyer": "Société Immobilière de Mayotte (976)",
-      "source": "BOAMP Indian Ocean",
-      "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-113247",
-      "published": "2026-11-24",
-      "deadline": "2026-12-25T20:55:00+00:00",
-      "type": "Tender notice",
-      "description": "BOAMP / DILA 26-113247",
       "language": "fr"
     },
     {

@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-25T09:30:58.017075+00:00",
+  "checkedAt": "2026-12-26T09:05:10.019596+00:00",
   "notices": [
     {
       "id": "burundi-armp-13524f6b095fa6610201",
@@ -1467,84 +1467,6 @@
       "published": "2026-11-11",
       "deadline": "",
       "type": "Fournitures",
-      "description": "",
-      "language": "fr"
-    },
-    {
-      "id": "burundi-armp-e47f213bd91f57803c67",
-      "title": "Avis d’Appel d’Offres Ouvert National N° SADANO MUKAZA/03/T/2026-2027 pour les travaux de construction d’un hangar au Marché Mugoboka",
-      "country": "Burundi",
-      "buyer": "",
-      "source": "Burundi ARMP",
-      "url": "https://armp.gov.bi/archives/12631",
-      "published": "2026-11-10",
-      "deadline": "",
-      "type": "Travaux",
-      "description": "",
-      "language": "fr"
-    },
-    {
-      "id": "burundi-armp-d2eab4577a3a085e1b3e",
-      "title": "DOSSIER D’APPEL D’OFFRES OUVERT NATIONAL Nᵒ SADANO/KYZA/01/F/2026-2027 RELATIF À LA FOURNITURE DE 180 000 PLANTS D’AVOCATIERS DE VARIÉTÉ HASSPOUR LA SÉCURITÉ ALIMENTAIRE ET LA PROTECTION DE L’ENVIRONNEMENT ENCOMMUNÉ KAYANZA DE LA PROVINCE BUTANYERERA.",
-      "country": "Burundi",
-      "buyer": "",
-      "source": "Burundi ARMP",
-      "url": "https://armp.gov.bi/archives/12626",
-      "published": "2026-11-10",
-      "deadline": "",
-      "type": "Fournitures",
-      "description": "",
-      "language": "fr"
-    },
-    {
-      "id": "burundi-armp-a6745bab61af13d9e0bb",
-      "title": "DOSSIER D’APPEL D’OFFRES OUVERT NATIONAL Nᵒ SADANO/KYZA/02/F/2026-2027 RELATIF À LA FOURNITURE DE 120 000 PLANTS AGROFORESTIERS POUR LA SAISON CULTURALE 2026-2027 DESTINÉS À LA SAUVEGARDE DE L’ENVIRONNEMENT ET DE LA BIODIVERSITÉ, ADAPTATION ET RÉSILIENCE AUX CHANGEMENTS CLIMATIQUES SITUÉS DANS TOUTES LES ZONES DE LA COMMUNE KAYANZA EN PROVINCE BUTANYERERA",
-      "country": "Burundi",
-      "buyer": "",
-      "source": "Burundi ARMP",
-      "url": "https://armp.gov.bi/archives/12624",
-      "published": "2026-11-10",
-      "deadline": "",
-      "type": "Fournitures",
-      "description": "",
-      "language": "fr"
-    },
-    {
-      "id": "burundi-armp-4d9960e7326e106744ca",
-      "title": "AVIS D’APPEL D’OFFRES OUVERT NATIONAL Nᵒ DNCMP/55/S/2026-2027 POUR L’ABONNEMENT EN INTERNET DE CAPACITÉ IP TRANSIT DÉDIE DE 5 Mbit/sec PENDANT UNE ANNÉE DANS LES TÉLÉCENTRES COMMUNAUTAIRES DE BUYE en commune NGOZI, MUTAHO en commune BUGENDANA, MURIZA en commune BUTAGANZWA, MUGANO en commune MATANA ET DE MAGEYO en commune ISARE",
-      "country": "Burundi",
-      "buyer": "",
-      "source": "Burundi ARMP",
-      "url": "https://armp.gov.bi/archives/12620",
-      "published": "2026-11-10",
-      "deadline": "",
-      "type": "Services",
-      "description": "",
-      "language": "fr"
-    },
-    {
-      "id": "burundi-armp-207c7daa54776b226c23",
-      "title": "PROJET D’INTENSIFICATION DE LA PRODUCTION AGRICOLE ET DE RÉDUCTION DE LA VULNERABILITÉ AU BURUNDI (PIPARV-B) : Appel à manifestation d’intérêt (consultants individuels) Nᵒ PIPARV. B/12/AMI/2026-2027",
-      "country": "Burundi",
-      "buyer": "",
-      "source": "Burundi ARMP",
-      "url": "https://armp.gov.bi/archives/12616",
-      "published": "2026-11-10",
-      "deadline": "",
-      "type": "Services",
-      "description": "",
-      "language": "fr"
-    },
-    {
-      "id": "burundi-armp-bb596efa9aac40c3f948",
-      "title": "DOSSIER DE DEMANDE DE PROPOSITIONS Nᵒ PIPARV-B/14/S/2026-2027 POUR LE RECRUTEMENT D’UN PRESTATAIRE CHARGE DE LA RÉALISATION DE PRODUCTIONS AUDIOVISUELLES SUR LES EFFETS ET IMPACTS DU PIPARV-B.",
-      "country": "Burundi",
-      "buyer": "",
-      "source": "Burundi ARMP",
-      "url": "https://armp.gov.bi/archives/12614",
-      "published": "2026-11-10",
-      "deadline": "",
-      "type": "Services",
       "description": "",
       "language": "fr"
     }
