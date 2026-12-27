@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-26T09:05:42.516952+00:00",
+  "checkedAt": "2026-12-27T09:27:57.210429+00:00",
   "notices": [
     {
       "id": "boamp-indian-ocean-a9520717cc440c0acfc2",
@@ -12,6 +12,19 @@
       "deadline": "2027-02-01T12:00:00+00:00",
       "type": "Tender notice",
       "description": "BOAMP / DILA 26-124814",
+      "language": "fr"
+    },
+    {
+      "id": "boamp-indian-ocean-48af50a5d76af60af3b2",
+      "title": "Accord-cadre de mise à disposition de personnel intérimaire pour le pour le compte de la SEMRRE",
+      "country": "Réunion",
+      "buyer": "SEM Réunion Recyclage Environnement",
+      "source": "BOAMP Indian Ocean",
+      "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-124950",
+      "published": "2026-12-26",
+      "deadline": "2027-01-08T13:00:00+00:00",
+      "type": "Tender notice",
+      "description": "BOAMP / DILA 26-124950",
       "language": "fr"
     },
     {
@@ -1299,6 +1312,19 @@
       "deadline": "2028-05-19T09:00:00+00:00",
       "type": "Tender notice",
       "description": "BOAMP / DILA 24-31969",
+      "language": "fr"
+    },
+    {
+      "id": "boamp-indian-ocean-547a36f72bbeb3f34697",
+      "title": "Accord-cadre Travaux d'entretien et de rénovation pour le SDIS de Mayotte _ Relance",
+      "country": "Mayotte",
+      "buyer": "SDIS (976)",
+      "source": "BOAMP Indian Ocean",
+      "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-124832",
+      "published": "2026-12-26",
+      "deadline": "2027-01-20T10:00:00+00:00",
+      "type": "Tender notice",
+      "description": "BOAMP / DILA 26-124832",
       "language": "fr"
     },
     {

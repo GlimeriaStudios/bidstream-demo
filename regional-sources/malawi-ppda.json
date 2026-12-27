@@ -1,6 +1,19 @@
 {
-  "checkedAt": "2026-12-26T09:05:08.180437+00:00",
+  "checkedAt": "2026-12-27T09:27:06.146609+00:00",
   "notices": [
+    {
+      "id": "malawi-ppda-de8e5e9235e2975f6a36",
+      "title": "ADVERT FOR MOTOR GRADER",
+      "country": "Malawi",
+      "buyer": "Mangochi District Council",
+      "source": "Malawi PPDA",
+      "url": "https://ppda.mw/storage/documents/opentenders/ADVERT%20FOR%20MOTOR%20GRADER.pdf",
+      "published": "2026-12-24",
+      "deadline": "2027-01-19",
+      "type": "Tender notice",
+      "description": "MHDC/PLANNING/RCDF/G/2026-27/002",
+      "language": ""
+    },
     {
       "id": "malawi-ppda-23f74b309697572f89d1",
       "title": "Procurement of Medical Services for NRWB- 2027-2028",
