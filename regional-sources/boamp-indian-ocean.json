@@ -1,6 +1,19 @@
 {
-  "checkedAt": "2026-12-27T09:27:57.210429+00:00",
+  "checkedAt": "2026-12-28T10:24:04.278613+00:00",
   "notices": [
+    {
+      "id": "boamp-indian-ocean-c24b073c26931def989b",
+      "title": "TRAVAUX DE CONFORT ET DE FONCTIONNEMENT DE LA SALLE SEMI COUVERTE DU COLOSSE",
+      "country": "Réunion",
+      "buyer": "VILLE DE SAINT ANDRÉ",
+      "source": "BOAMP Indian Ocean",
+      "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-125065",
+      "published": "2026-12-28",
+      "deadline": "2027-02-05T12:00:00+00:00",
+      "type": "Tender notice",
+      "description": "BOAMP / DILA 26-125065",
+      "language": "fr"
+    },
     {
       "id": "boamp-indian-ocean-a9520717cc440c0acfc2",
       "title": "Fourniture et livraison de pièces mécaniques bus et remise en état des carrosseries dans le cadre d'un programme de rénovation partielle du parc",
@@ -1315,6 +1328,32 @@
       "language": "fr"
     },
     {
+      "id": "boamp-indian-ocean-07cbae596435a02a55ca",
+      "title": "Réhabilitation de l'ancienne caserne de Pamandzi Lot 1 - Relance",
+      "country": "Mayotte",
+      "buyer": "SDIS (976)",
+      "source": "BOAMP Indian Ocean",
+      "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-125081",
+      "published": "2026-12-28",
+      "deadline": "2027-01-22T13:00:00+00:00",
+      "type": "Tender notice",
+      "description": "BOAMP / DILA 26-125081",
+      "language": "fr"
+    },
+    {
+      "id": "boamp-indian-ocean-2b4f187082b6a212a1f3",
+      "title": "Elaboration guide interne de la commande publique adapté pour la commune de Tsingoni",
+      "country": "Mayotte",
+      "buyer": "Ville de Tsingoni (976)",
+      "source": "BOAMP Indian Ocean",
+      "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-125058",
+      "published": "2026-12-27",
+      "deadline": "2027-01-18T16:00:00+00:00",
+      "type": "Tender notice",
+      "description": "BOAMP / DILA 26-125058",
+      "language": "fr"
+    },
+    {
       "id": "boamp-indian-ocean-547a36f72bbeb3f34697",
       "title": "Accord-cadre Travaux d'entretien et de rénovation pour le SDIS de Mayotte _ Relance",
       "country": "Mayotte",
@@ -1822,19 +1861,6 @@
       "language": "fr"
     },
     {
-      "id": "boamp-indian-ocean-ced575b1cd48e565360d",
-      "title": "Accord-cadre Travaux d'entretien et de rénovation pour le SDIS de Mayotte _ Relance",
-      "country": "Mayotte",
-      "buyer": "SDIS (976)",
-      "source": "BOAMP Indian Ocean",
-      "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-116825",
-      "published": "2026-12-04",
-      "deadline": "2026-12-28T10:00:00+00:00",
-      "type": "Tender notice",
-      "description": "BOAMP / DILA 26-116825",
-      "language": "fr"
-    },
-    {
       "id": "boamp-indian-ocean-470e2bd6a0a92f0e8ab1",
       "title": "RELANCE FOURNITURE INSTALLATION ET MAINTENANCE DES EXTINCTEURS DES BATIMENTS COMMUNAUX",
       "country": "Mayotte",
@@ -1900,19 +1926,6 @@
       "language": "fr"
     },
     {
-      "id": "boamp-indian-ocean-7e4a366275f4a2820a0e",
-      "title": "Travaux d'entretien et de rénovation pour le SDIS de Mayotte",
-      "country": "Mayotte",
-      "buyer": "SDIS (976)",
-      "source": "BOAMP Indian Ocean",
-      "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-114063",
-      "published": "2026-11-26",
-      "deadline": "2026-12-28T10:00:00+00:00",
-      "type": "Tender notice",
-      "description": "BOAMP / DILA 26-114063",
-      "language": "fr"
-    },
-    {
       "id": "boamp-indian-ocean-8bd687e82e9faad40103",
       "title": "FOURNITURE DE CARTES RESTAURANT ET CHEQUES CADEAUX POUR LES AGENTS DU GIPEAM",
       "country": "Mayotte",
@@ -1949,19 +1962,6 @@
       "deadline": "2026-12-30T12:00:00+00:00",
       "type": "Tender notice",
       "description": "BOAMP / DILA 26-114915",
-      "language": "fr"
-    },
-    {
-      "id": "boamp-indian-ocean-45b4efb9f149f057ecbc",
-      "title": "FOURNITURE, DEPLOIEMENT, CONFIGURATION, INTEGRATION ET MAINTENANCE DES EQUIPEMENTS ET SOLUTIONS DESTINES AU SYSTEME D’INFORMATION DE LA CAGNM",
-      "country": "Mayotte",
-      "buyer": "Communauté d'Agglomération du Grand Nord de Mayotte (976)",
-      "source": "BOAMP Indian Ocean",
-      "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-112189",
-      "published": "2026-11-20",
-      "deadline": "2026-12-28T09:00:00+00:00",
-      "type": "Tender notice",
-      "description": "BOAMP / DILA 26-112189",
       "language": "fr"
     },
     {
