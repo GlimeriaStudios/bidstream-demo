@@ -1,6 +1,45 @@
 {
-  "checkedAt": "2026-12-28T10:23:30.207666+00:00",
+  "checkedAt": "2026-12-29T10:01:29.010575+00:00",
   "notices": [
+    {
+      "id": "malawi-ppda-1936eeb48b70e7255158",
+      "title": "IMBSP BALAKA PROCUREMENTS (Seedlings, beehives and bee keeping accessories and school operational items)",
+      "country": "Malawi",
+      "buyer": "Balaka District Council",
+      "source": "Malawi PPDA",
+      "url": "https://ppda.mw/storage/documents/opentenders/BALAKA%20DISTRICT%20COUNCIL_ADVERT_.pdf",
+      "published": "2026-12-29",
+      "deadline": "2027-01-13",
+      "type": "Tender notice",
+      "description": "BLKDC/IMBSP/G/2026-2027/001",
+      "language": ""
+    },
+    {
+      "id": "malawi-ppda-f87d8c43ae390dd568b4",
+      "title": "ADDITONAL CONSTRUCTION MATERIALS FOR FEMALE BARRACK",
+      "country": "Malawi",
+      "buyer": "Malawi Prison Service",
+      "source": "Malawi PPDA",
+      "url": "https://ppda.mw/storage/documents/opentenders/FEMALE%20BARRACK%20ADDITIONAL%20MATERIALS%202.pdf",
+      "published": "2026-12-28",
+      "deadline": "2027-01-01",
+      "type": "Tender notice",
+      "description": "CHIL2/PR/Y2/03",
+      "language": ""
+    },
+    {
+      "id": "malawi-ppda-815a1f598482116adf1c",
+      "title": "ADDITONAL CONSTRUCTION MATERIALS FOR FEMALE BARRACK 2",
+      "country": "Malawi",
+      "buyer": "Malawi Prison Service",
+      "source": "Malawi PPDA",
+      "url": "https://ppda.mw/storage/documents/opentenders/FEMALE%20BARRACK%20ADDITIONAL%20MATERIALS%203.pdf",
+      "published": "2026-12-28",
+      "deadline": "2027-01-01",
+      "type": "Tender notice",
+      "description": "CHIL2/PR/Y2/04",
+      "language": ""
+    },
     {
       "id": "malawi-ppda-de8e5e9235e2975f6a36",
       "title": "ADVERT FOR MOTOR GRADER",
@@ -25,32 +64,6 @@
       "deadline": "2027-01-12",
       "type": "Tender notice",
       "description": "NRWB/10/26",
-      "language": ""
-    },
-    {
-      "id": "malawi-ppda-428bec2a4b7d698ce53f",
-      "title": "KASUNGU AND CHIKWAWA BUIDING MATERIALS",
-      "country": "Malawi",
-      "buyer": "Malawi Prison Service",
-      "source": "Malawi PPDA",
-      "url": "https://ppda.mw/storage/documents/opentenders/RFQ%20FOR%20BUILDING%20MATERIAL-KASUNGU%20AND%20CHIKWAWA.pdf",
-      "published": "2026-12-22",
-      "deadline": "2026-12-29",
-      "type": "Tender notice",
-      "description": "RFQ/PRIS/FM/2025-2026/50",
-      "language": ""
-    },
-    {
-      "id": "malawi-ppda-11f12c5f08c434fddc96",
-      "title": "RFQ-ZOMBA WORKSHOP MATERIALS",
-      "country": "Malawi",
-      "buyer": "Malawi Prison Service",
-      "source": "Malawi PPDA",
-      "url": "https://ppda.mw/storage/documents/opentenders/ZOMBA%20WORK%20SHOP%20MATERIALS-2026.pdf",
-      "published": "2026-12-22",
-      "deadline": "2026-12-29",
-      "type": "Tender notice",
-      "description": "RFQ-PRIS-FM-2026-2027-49",
       "language": ""
     },
     {
