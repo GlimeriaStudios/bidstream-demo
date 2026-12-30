@@ -1,6 +1,45 @@
 {
-  "checkedAt": "2026-12-29T10:02:15.510790+00:00",
+  "checkedAt": "2026-12-30T09:54:21.823537+00:00",
   "notices": [
+    {
+      "id": "boamp-indian-ocean-ce08fa3abc5493fd3488",
+      "title": "ACQUISITION D'ÉQUIPEMENTS PÉDAGOGIQUES ET TECHNIQUES DESTINÉS AU LYCÉE DES MÉTIERS DE LA MER",
+      "country": "Réunion",
+      "buyer": "Région Réunion",
+      "source": "BOAMP Indian Ocean",
+      "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-125343",
+      "published": "2026-12-30",
+      "deadline": "2027-02-08T08:00:00+00:00",
+      "type": "Tender notice",
+      "description": "BOAMP / DILA 26-125343",
+      "language": "fr"
+    },
+    {
+      "id": "boamp-indian-ocean-833d9248c546c90a525f",
+      "title": "Services d'assurance complémentaire santé_relance",
+      "country": "Réunion",
+      "buyer": "SAEML Cyclea",
+      "source": "BOAMP Indian Ocean",
+      "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-125365",
+      "published": "2026-12-30",
+      "deadline": "2027-02-03T08:00:00+00:00",
+      "type": "Tender notice",
+      "description": "BOAMP / DILA 26-125365",
+      "language": "fr"
+    },
+    {
+      "id": "boamp-indian-ocean-ede182a2ecc6ad46958b",
+      "title": "Accord à bons de commande relatif à l’acquisition de réactifs de laboratoire",
+      "country": "Réunion",
+      "buyer": "LABORATOIRE D'ANALYSE DE LA REUNION (LDA974)",
+      "source": "BOAMP Indian Ocean",
+      "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-125468",
+      "published": "2026-12-30",
+      "deadline": "2027-02-04T11:00:00+00:00",
+      "type": "Tender notice",
+      "description": "BOAMP / DILA 26-125468",
+      "language": "fr"
+    },
     {
       "id": "boamp-indian-ocean-f96783d8320d04f7c792",
       "title": "FOURNITURE ET LIVRAISON DE DENREES ALIMENTAIRES POUR LE SERVICE DE RESTAURATION",
@@ -51,6 +90,32 @@
       "deadline": "2027-01-20T09:00:00+00:00",
       "type": "Tender notice",
       "description": "BOAMP / DILA 26-125356",
+      "language": "fr"
+    },
+    {
+      "id": "boamp-indian-ocean-828a5ebe4074fb5de908",
+      "title": "Prestations de remorquage de véhicules sur la RN1 - Route du Littoral, en configuration de circulation basculée ou à voies réduites, et sur la RD41 en cas de fermeture de la Route du Littoral",
+      "country": "Réunion",
+      "buyer": "Syndicat Mixte Parc Routier de la Réunion",
+      "source": "BOAMP Indian Ocean",
+      "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-125439",
+      "published": "2026-12-29",
+      "deadline": "2027-01-14T12:00:00+00:00",
+      "type": "Tender notice",
+      "description": "BOAMP / DILA 26-125439",
+      "language": "fr"
+    },
+    {
+      "id": "boamp-indian-ocean-c294de08dc5b985f9709",
+      "title": "Présence de La Réunion au Salon VivaTech 2027 - Lot 1 - Coaching des entreprises réunionnaises",
+      "country": "Réunion",
+      "buyer": "Région Réunion",
+      "source": "BOAMP Indian Ocean",
+      "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-125473",
+      "published": "2026-12-29",
+      "deadline": "2027-01-29T12:00:00+00:00",
+      "type": "Tender notice",
+      "description": "BOAMP / DILA 26-125473",
       "language": "fr"
     },
     {
@@ -1338,6 +1403,45 @@
       "deadline": "2028-05-19T09:00:00+00:00",
       "type": "Tender notice",
       "description": "BOAMP / DILA 24-31969",
+      "language": "fr"
+    },
+    {
+      "id": "boamp-indian-ocean-b4d8330c674117fffbf3",
+      "title": "Relance - Accord-cadre prestation de transport terrestre et maritime pour le groupement de commande ville de Mamoudzou-Caisse des écoles et CCAS",
+      "country": "Mayotte",
+      "buyer": "Ville de Mamoudzou (976)",
+      "source": "BOAMP Indian Ocean",
+      "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-125491",
+      "published": "2026-12-30",
+      "deadline": "2027-02-05T08:00:00+00:00",
+      "type": "Tender notice",
+      "description": "BOAMP / DILA 26-125491",
+      "language": "fr"
+    },
+    {
+      "id": "boamp-indian-ocean-747a19d32566d9190962",
+      "title": "Aménagement de la place de la mosquée du vendredi dans le village de Kawéni - Relance du lot 3 Structure bois et couvertures",
+      "country": "Mayotte",
+      "buyer": "Ville de Mamoudzou (976)",
+      "source": "BOAMP Indian Ocean",
+      "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-125513",
+      "published": "2026-12-30",
+      "deadline": "2027-02-05T09:00:00+00:00",
+      "type": "Tender notice",
+      "description": "BOAMP / DILA 26-125513",
+      "language": "fr"
+    },
+    {
+      "id": "boamp-indian-ocean-e4dc1b096ae2697f86c8",
+      "title": "AC à bons de commande multi attributaires: FOURNITURE LIVRAISON MONTAGE ET INSTALLATION SUR SITE DE MOBILIER SCOLAIRE PEDAGOGIQUE DE BUREAU ET D'ENSEIGNANTS POUR LES ECOLES PUBLIQUES VILLE DE KOUNGOU",
+      "country": "Mayotte",
+      "buyer": "Ville de Koungou (976)",
+      "source": "BOAMP Indian Ocean",
+      "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-125645",
+      "published": "2026-12-30",
+      "deadline": "2027-01-22T12:00:00+00:00",
+      "type": "Tender notice",
+      "description": "BOAMP / DILA 26-125645",
       "language": "fr"
     },
     {

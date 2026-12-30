@@ -1,6 +1,19 @@
 {
-  "checkedAt": "2026-12-29T10:01:31.978383+00:00",
+  "checkedAt": "2026-12-30T09:53:51.189743+00:00",
   "notices": [
+    {
+      "id": "burundi-armp-64a1084890dbb280d1ea",
+      "title": "AVIS D’APPEL D’OFFRES OUVERT NATIONAL N DNCMP/84/S/2026-2027 MARCHE RELATIF A LA DU FOURNITURE ET L’INSTALLATION D’UN DATACENTERRENSEIGNEMENTINFORMATIQUE DANS LE NOUVEAU BATIMENT DE LA CELLULE NATINALE DE FINANCIER (CNRF)",
+      "country": "Burundi",
+      "buyer": "",
+      "source": "Burundi ARMP",
+      "url": "https://armp.gov.bi/archives/13109",
+      "published": "2026-12-30",
+      "deadline": "",
+      "type": "Services",
+      "description": "",
+      "language": "fr"
+    },
     {
       "id": "burundi-armp-13524f6b095fa6610201",
       "title": "AVIS D’APPEL D’OFFRES OUVERT NATIONAL N°DNCMP /360/ F/2026-2027 RELATIF A LA FOURNITUREDES EQUIPEMENTS INFORMATIQUES POUR LE MINISTERE",
