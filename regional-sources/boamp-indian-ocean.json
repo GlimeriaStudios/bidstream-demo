@@ -1,6 +1,19 @@
 {
-  "checkedAt": "2026-12-30T09:54:21.823537+00:00",
+  "checkedAt": "2026-12-31T09:52:34.077235+00:00",
   "notices": [
+    {
+      "id": "boamp-indian-ocean-c5c1443a02a3eb7c28b3",
+      "title": "mission d'assistance à maitrise d'ouvrage pour l'élaboration du schéma directeur immobilier et énergétique de la commune de saint-denis",
+      "country": "Réunion",
+      "buyer": "Commune de Saint-Denis",
+      "source": "BOAMP Indian Ocean",
+      "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-125737",
+      "published": "2026-12-31",
+      "deadline": "2027-02-02T11:00:00+00:00",
+      "type": "Tender notice",
+      "description": "BOAMP / DILA 26-125737",
+      "language": "fr"
+    },
     {
       "id": "boamp-indian-ocean-ce08fa3abc5493fd3488",
       "title": "ACQUISITION D'ÉQUIPEMENTS PÉDAGOGIQUES ET TECHNIQUES DESTINÉS AU LYCÉE DES MÉTIERS DE LA MER",
@@ -834,19 +847,6 @@
       "language": "fr"
     },
     {
-      "id": "boamp-indian-ocean-5dd67625aaefbcf13e0a",
-      "title": "Service de Restauration collective pour le compte des CMA FORMATION Saint-André et Sainte-Clotilde de la Chambre de Métiers et de l'Artisanat de la Réunion.",
-      "country": "Réunion",
-      "buyer": "CMAR REUNION",
-      "source": "BOAMP Indian Ocean",
-      "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-118571",
-      "published": "2026-12-09",
-      "deadline": "2026-12-31T08:00:00+00:00",
-      "type": "Tender notice",
-      "description": "BOAMP / DILA 26-118571",
-      "language": "fr"
-    },
-    {
       "id": "boamp-indian-ocean-178da9de4667e0625a68",
       "title": "Location et maintenance de photocopieurs numériques pour les écoles et l'administration (MARCHÉ N° 26PA011)",
       "country": "Réunion",
@@ -1445,6 +1445,45 @@
       "language": "fr"
     },
     {
+      "id": "boamp-indian-ocean-532297ff6f0dbf042ee5",
+      "title": "Travaux d’aménagement des bureaux de l’EPRD – Immeuble Singuizou et reprise de sol à Cavani",
+      "country": "Mayotte",
+      "buyer": "EPRD - Établissement Public de Reconstruction et de Développement de Mayotte (976)",
+      "source": "BOAMP Indian Ocean",
+      "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-125812",
+      "published": "2026-12-30",
+      "deadline": "2027-01-13T12:00:00+00:00",
+      "type": "Tender notice",
+      "description": "BOAMP / DILA 26-125812",
+      "language": "fr"
+    },
+    {
+      "id": "boamp-indian-ocean-89f563c303436047865f",
+      "title": "Maîtrise d’œuvre urbaine pour l’opération RHI du quartier Bazama à Mamoudzou",
+      "country": "Mayotte",
+      "buyer": "EPRD - Établissement Public de Reconstruction et de Développement de Mayotte (976)",
+      "source": "BOAMP Indian Ocean",
+      "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-125839",
+      "published": "2026-12-30",
+      "deadline": "2027-01-25T12:00:00+00:00",
+      "type": "Tender notice",
+      "description": "BOAMP / DILA 26-125839",
+      "language": "fr"
+    },
+    {
+      "id": "boamp-indian-ocean-bf1cfdf36e0df146cd2b",
+      "title": "Maintenance du réseau électrique du port de commerce de Longoni",
+      "country": "Mayotte",
+      "buyer": "EPPCM - Établissement Public du Port de Commerce de Mayotte (976)",
+      "source": "BOAMP Indian Ocean",
+      "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-125848",
+      "published": "2026-12-30",
+      "deadline": "2027-01-29T12:00:00+00:00",
+      "type": "Tender notice",
+      "description": "BOAMP / DILA 26-125848",
+      "language": "fr"
+    },
+    {
       "id": "boamp-indian-ocean-02d92cf1550bacf9a33a",
       "title": "Construction du siège social de la CADEMA",
       "country": "Mayotte",
@@ -1536,19 +1575,6 @@
       "language": "fr"
     },
     {
-      "id": "boamp-indian-ocean-ea31ba99247f38e738f3",
-      "title": "Prestations de service événementiel pour les vœux à la population du Département-région, édition 2027",
-      "country": "Mayotte",
-      "buyer": "Département-Région de Mayotte",
-      "source": "BOAMP Indian Ocean",
-      "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-124801",
-      "published": "2026-12-23",
-      "deadline": "2026-12-30T12:00:00+00:00",
-      "type": "Tender notice",
-      "description": "BOAMP / DILA 26-124801",
-      "language": "fr"
-    },
-    {
       "id": "boamp-indian-ocean-c5c511225f0eeec81564",
       "title": "Achat de services de formation professionnelle au bénéfice des agents du Département-Région de Mayotte",
       "country": "Mayotte",
@@ -1598,32 +1624,6 @@
       "deadline": "2027-01-04T12:00:00+00:00",
       "type": "Tender notice",
       "description": "BOAMP / DILA 26-123495",
-      "language": "fr"
-    },
-    {
-      "id": "boamp-indian-ocean-260e324b7c59ef460315",
-      "title": "Mission de maîtrise d’œuvre pour les travaux de réhabilitation de l’école élémentaire Acoua 1",
-      "country": "Mayotte",
-      "buyer": "EPRD - Établissement Public de Reconstruction et de Développement de Mayotte (976)",
-      "source": "BOAMP Indian Ocean",
-      "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-123600",
-      "published": "2026-12-21",
-      "deadline": "2026-12-30T12:00:00+00:00",
-      "type": "Tender notice",
-      "description": "BOAMP / DILA 26-123600",
-      "language": "fr"
-    },
-    {
-      "id": "boamp-indian-ocean-72ad4ecf5af946709a05",
-      "title": "Mission de maîtrise d’œuvre pour les travaux de réhabilitation de l’école maternelle d’Acoua.",
-      "country": "Mayotte",
-      "buyer": "EPRD - Établissement Public de Reconstruction et de Développement de Mayotte (976)",
-      "source": "BOAMP Indian Ocean",
-      "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-123607",
-      "published": "2026-12-21",
-      "deadline": "2026-12-30T12:00:00+00:00",
-      "type": "Tender notice",
-      "description": "BOAMP / DILA 26-123607",
       "language": "fr"
     },
     {
@@ -1926,19 +1926,6 @@
       "language": "fr"
     },
     {
-      "id": "boamp-indian-ocean-63a2c210a48d8196db09",
-      "title": "Rehabilitation Du Plateau Sportif De Mangajou Phase 2",
-      "country": "Mayotte",
-      "buyer": "Mairie De Sada",
-      "source": "BOAMP Indian Ocean",
-      "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-118538",
-      "published": "2026-12-08",
-      "deadline": "2026-12-30T12:00:00+00:00",
-      "type": "Tender notice",
-      "description": "BOAMP / DILA 26-118538",
-      "language": "fr"
-    },
-    {
       "id": "boamp-indian-ocean-77ee43663793fc14c70f",
       "title": "Achat D'Un Camion 3,5t Pour Les Services Techniques De La Commune De Sada",
       "country": "Mayotte",
@@ -2040,19 +2027,6 @@
       "deadline": "2027-01-05T09:00:00+00:00",
       "type": "Tender notice",
       "description": "BOAMP / DILA 26-114191",
-      "language": "fr"
-    },
-    {
-      "id": "boamp-indian-ocean-15c2d2f67bb085c61dce",
-      "title": "TRAVAUX DE REPARATION DU MARCHE COUVERT DE MAMOUDZOU",
-      "country": "Mayotte",
-      "buyer": "Département-Région de Mayotte",
-      "source": "BOAMP Indian Ocean",
-      "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-114915",
-      "published": "2026-11-26",
-      "deadline": "2026-12-30T12:00:00+00:00",
-      "type": "Tender notice",
-      "description": "BOAMP / DILA 26-114915",
       "language": "fr"
     },
     {
