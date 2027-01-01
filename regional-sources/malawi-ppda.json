@@ -1,6 +1,32 @@
 {
-  "checkedAt": "2026-12-30T09:53:42.532139+00:00",
+  "checkedAt": "2027-01-01T10:14:27.544770+00:00",
   "notices": [
+    {
+      "id": "malawi-ppda-d0224a69eb51819329c9",
+      "title": "Advert for Framework Agreements for Various goods, works and services",
+      "country": "Malawi",
+      "buyer": "University of Malawi",
+      "source": "Malawi PPDA",
+      "url": "https://ppda.mw/storage/documents/opentenders/Advert%20for%20framework%20agreements.pdf",
+      "published": "2026-12-30",
+      "deadline": "2027-12-20",
+      "type": "Tender notice",
+      "description": "S01-01-27; G01-01-27; G02-01-27",
+      "language": ""
+    },
+    {
+      "id": "malawi-ppda-fde0b1b88b4d67674642",
+      "title": "Invitation for Bids for Provision of Security Services",
+      "country": "Malawi",
+      "buyer": "University of Malawi",
+      "source": "Malawi PPDA",
+      "url": "https://ppda.mw/storage/documents/opentenders/Advert-INVITATION%20TO%20BID-Security%20Services.pdf",
+      "published": "2026-12-30",
+      "deadline": "2027-12-20",
+      "type": "Tender notice",
+      "description": "S02-02-27",
+      "language": ""
+    },
     {
       "id": "malawi-ppda-1936eeb48b70e7255158",
       "title": "IMBSP BALAKA PROCUREMENTS (Seedlings, beehives and bee keeping accessories and school operational items)",
@@ -12,32 +38,6 @@
       "deadline": "2027-01-13",
       "type": "Tender notice",
       "description": "BLKDC/IMBSP/G/2026-2027/001",
-      "language": ""
-    },
-    {
-      "id": "malawi-ppda-f87d8c43ae390dd568b4",
-      "title": "ADDITONAL CONSTRUCTION MATERIALS FOR FEMALE BARRACK",
-      "country": "Malawi",
-      "buyer": "Malawi Prison Service",
-      "source": "Malawi PPDA",
-      "url": "https://ppda.mw/storage/documents/opentenders/FEMALE%20BARRACK%20ADDITIONAL%20MATERIALS%202.pdf",
-      "published": "2026-12-28",
-      "deadline": "2027-01-01",
-      "type": "Tender notice",
-      "description": "CHIL2/PR/Y2/03",
-      "language": ""
-    },
-    {
-      "id": "malawi-ppda-815a1f598482116adf1c",
-      "title": "ADDITONAL CONSTRUCTION MATERIALS FOR FEMALE BARRACK 2",
-      "country": "Malawi",
-      "buyer": "Malawi Prison Service",
-      "source": "Malawi PPDA",
-      "url": "https://ppda.mw/storage/documents/opentenders/FEMALE%20BARRACK%20ADDITIONAL%20MATERIALS%203.pdf",
-      "published": "2026-12-28",
-      "deadline": "2027-01-01",
-      "type": "Tender notice",
-      "description": "CHIL2/PR/Y2/04",
       "language": ""
     },
     {

@@ -1,6 +1,45 @@
 {
-  "checkedAt": "2026-12-31T09:52:14.151461+00:00",
+  "checkedAt": "2027-01-01T10:14:44.381936+00:00",
   "notices": [
+    {
+      "id": "zambia-zppa-f11a384f6a05d9250301",
+      "title": "TENDER FOR THE SUPPLY, DELIVERY AND INSTALLATION OF 132/34.5/11kV 63 MVA POWER TRANSFORMER AT 132/33/11kV COVENTRY SUBSTATAION - ZESCO/ONB/142/2026",
+      "country": "Zambia",
+      "buyer": "",
+      "source": "Zambia ZPPA",
+      "url": "https://eprocure.zppa.org.zm/epps/notices/viewPublishedContractNotice.do?resourceId=34327455&documentId=34328379&noticeType=302&extId=34328376&lang=en&noticeId=34328376&isNational=false",
+      "published": "2026-12-31",
+      "deadline": "",
+      "type": "Tender notice",
+      "description": "",
+      "language": ""
+    },
+    {
+      "id": "zambia-zppa-fbb01126675f7a400c69",
+      "title": "TENDER FOR THE PROVISION OF AUCTIONING SERVICES OF OBSOLETE ASSETS ON BEHALF OF THE NATIONAL PENSION SCHEME AUTHORITY (NAPSA), ON A ONE-YEAR RUNNING CONTRACT, SUBJECT TO REVIEW AND RENEWAL, BASED ON SATISFACTORY PERFORMANCE - NAPSA/DFIN/ONB/03/26",
+      "country": "Zambia",
+      "buyer": "",
+      "source": "Zambia ZPPA",
+      "url": "https://eprocure.zppa.org.zm/epps/notices/viewPublishedContractNotice.do?resourceId=34322963&documentId=34324895&noticeType=302&extId=34324892&lang=en&noticeId=34324892&isNational=false",
+      "published": "2026-12-31",
+      "deadline": "",
+      "type": "Tender notice",
+      "description": "",
+      "language": ""
+    },
+    {
+      "id": "zambia-zppa-9ee75ccec511085e0065",
+      "title": "TENDER FOR SUPPLY AND DELIVERY OF PHASE THREE (3) COURSE BOOKS (LEARNERS’ BOOKS AND TEACHERS’ GUIDES) FOR THE 2027 IMPLEMENTATION OF COMPETENCE-BASED CURRICULUM",
+      "country": "Zambia",
+      "buyer": "",
+      "source": "Zambia ZPPA",
+      "url": "https://eprocure.zppa.org.zm/epps/notices/viewPublishedContractNotice.do?resourceId=34309664&documentId=34320488&noticeType=302&extId=34320485&lang=en&noticeId=34320485&isNational=false",
+      "published": "2026-12-31",
+      "deadline": "",
+      "type": "Tender notice",
+      "description": "",
+      "language": ""
+    },
     {
       "id": "zambia-zppa-69334c3bfcf0ba72b842",
       "title": "Tender for the Provision of Local Advertising Agency Services",

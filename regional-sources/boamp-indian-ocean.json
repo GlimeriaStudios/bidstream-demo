@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-31T09:52:34.077235+00:00",
+  "checkedAt": "2027-01-01T10:15:18.219333+00:00",
   "notices": [
     {
       "id": "boamp-indian-ocean-c5c1443a02a3eb7c28b3",
@@ -1224,19 +1224,6 @@
       "language": "fr"
     },
     {
-      "id": "boamp-indian-ocean-1b2ee747b2e6fdc29149",
-      "title": "MARCHE DE COLLECTE, TRI, EVACUATION ET ELIMINATION DES DECHETS DIVERS SUPERFICIELS - ANCIENNE USINE SUCRIERE DE PIERREFONDS",
-      "country": "Réunion",
-      "buyer": "SPL Grand Sud",
-      "source": "BOAMP Indian Ocean",
-      "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-113800",
-      "published": "2026-11-25",
-      "deadline": "2026-12-31T11:00:00+00:00",
-      "type": "Tender notice",
-      "description": "BOAMP / DILA 26-113800",
-      "language": "fr"
-    },
-    {
       "id": "boamp-indian-ocean-50098b97cfd32e87c19d",
       "title": "ACHAT DE DENREES ALIMENTAIRES ET DE BOISSONS POUR LA COMMUNE DE SAINT-JOSEPH - ANNEE 2027 (MARCHÉ N° 26AO022)",
       "country": "Réunion",
@@ -1403,6 +1390,19 @@
       "deadline": "2028-05-19T09:00:00+00:00",
       "type": "Tender notice",
       "description": "BOAMP / DILA 24-31969",
+      "language": "fr"
+    },
+    {
+      "id": "boamp-indian-ocean-bea0b222f8f8df079893",
+      "title": "Requalification des allées piétonnes à Tsoundzou 2 (relance)",
+      "country": "Mayotte",
+      "buyer": "Ville de Mamoudzou (976)",
+      "source": "BOAMP Indian Ocean",
+      "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-125941",
+      "published": "2026-12-31",
+      "deadline": "2027-01-20T12:00:00+00:00",
+      "type": "Tender notice",
+      "description": "BOAMP / DILA 26-125941",
       "language": "fr"
     },
     {
@@ -1923,19 +1923,6 @@
       "deadline": "2027-01-08T09:00:00+00:00",
       "type": "Tender notice",
       "description": "BOAMP / DILA 26-118146",
-      "language": "fr"
-    },
-    {
-      "id": "boamp-indian-ocean-77ee43663793fc14c70f",
-      "title": "Achat D'Un Camion 3,5t Pour Les Services Techniques De La Commune De Sada",
-      "country": "Mayotte",
-      "buyer": "Mairie De Sada",
-      "source": "BOAMP Indian Ocean",
-      "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-118575",
-      "published": "2026-12-08",
-      "deadline": "2026-12-31T12:00:00+00:00",
-      "type": "Tender notice",
-      "description": "BOAMP / DILA 26-118575",
       "language": "fr"
     },
     {
